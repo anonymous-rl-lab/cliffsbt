@@ -1,0 +1,84 @@
+\begin{table}[!htbp]\centering\normalsize
+\caption{\textbf{Fixed-total support allocation in the HIS7 measured landscape.} Total initial labels (300 or 500), a 1:1 functional/non-functional balance and query budget $B=48$ are fixed within each protocol. Every row averages five cyclic block rotations within each of ten independent seeds (73, 79, 83, 89, 97, 101, 103, 107, 109 and 113). The no-partition count policy pools candidates into one cell; the block-uniform count policy retains the five blocks but assumes uniform initial counts. Known-block support uses actual local counts in both the objective weight and occupancy prior. K5 clusters block-encoded descriptors and model features. It is a feature-partition comparison rather than a zero-metadata experiment.}\label{tab:s46}
+\textbf{a. Test error (\%): mean $\pm$ s.d. across ten seed means}\par\smallskip
+\setlength{\tabcolsep}{3.2pt}\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.048140\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.185020\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.158088\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.170815\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.212613\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.225324\PublicationTableWidth}@{}}
+\toprule
+$N_0$ & Labels in five blocks & \parbox[t]{\linewidth}{\raggedleft Count\\no partition} & \parbox[t]{\linewidth}{\raggedleft Count\\block uniform} & \parbox[t]{\linewidth}{\raggedleft Known-block\\local support} & \parbox[t]{\linewidth}{\raggedleft Block-feature\\clustering (K5)} \\
+\midrule
+300 & (300,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0) & 29.139 $\pm$ 2.522 & 25.727 $\pm$ 1.290 & 24.201 $\pm$ 1.386 & 24.368 $\pm$ 1.313 \\
+300 & (150,\allowbreak 150,\allowbreak 0,\allowbreak 0,\allowbreak 0) & 28.737 $\pm$ 2.883 & 22.851 $\pm$ 1.219 & 21.504 $\pm$ 1.425 & 21.657 $\pm$ 1.370 \\
+300 & (100,\allowbreak 100,\allowbreak 100,\allowbreak 0,\allowbreak 0) & 25.282 $\pm$ 2.934 & 20.471 $\pm$ 0.807 & 19.627 $\pm$ 1.163 & 19.679 $\pm$ 1.188 \\
+300 & (108,\allowbreak 76,\allowbreak 74,\allowbreak 30,\allowbreak 12) & 18.751 $\pm$ 0.902 & 18.774 $\pm$ 0.849 & 18.920 $\pm$ 1.029 & 18.929 $\pm$ 1.133 \\
+300 & (60,\allowbreak 60,\allowbreak 60,\allowbreak 60,\allowbreak 60) & 17.474 $\pm$ 1.182 & 17.771 $\pm$ 1.198 & 17.771 $\pm$ 1.198 & 17.858 $\pm$ 1.201 \\
+500 & (500,\allowbreak 0,\allowbreak 0,\allowbreak 0,\allowbreak 0) & 31.466 $\pm$ 3.435 & 26.566 $\pm$ 1.560 & 24.074 $\pm$ 1.575 & 24.425 $\pm$ 1.751 \\
+500 & (250,\allowbreak 250,\allowbreak 0,\allowbreak 0,\allowbreak 0) & 29.118 $\pm$ 4.628 & 24.150 $\pm$ 1.408 & 20.431 $\pm$ 1.849 & 20.341 $\pm$ 1.716 \\
+500 & (168,\allowbreak 166,\allowbreak 166,\allowbreak 0,\allowbreak 0) & 24.243 $\pm$ 2.043 & 23.386 $\pm$ 2.382 & 17.925 $\pm$ 0.885 & 17.806 $\pm$ 1.339 \\
+500 & (160,\allowbreak 130,\allowbreak 110,\allowbreak 70,\allowbreak 30) & 15.687 $\pm$ 0.655 & 15.593 $\pm$ 0.650 & 15.389 $\pm$ 0.744 & 15.587 $\pm$ 0.871 \\
+500 & (100,\allowbreak 100,\allowbreak 100,\allowbreak 100,\allowbreak 100) & 14.394 $\pm$ 1.066 & 14.389 $\pm$ 1.304 & 14.389 $\pm$ 1.304 & 14.469 $\pm$ 1.215 \\
+\bottomrule\end{tabular}
+\medskip\par\textbf{b. Paired error reductions relative to the block-uniform count policy}\par\smallskip
+\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.054778\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.186918\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.286340\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.121284\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.229396\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.121284\PublicationTableWidth}@{}}
+\toprule
+$N_0$ & Support pattern & \parbox[t]{\linewidth}{\raggedleft Known-block gain\\{}[95\% CI], pp} & $p$ & \parbox[t]{\linewidth}{\raggedleft K5 gain\\{}[95\% CI], pp} & $p$ \\
+\midrule
+300 & 4 empty & $+1.526\;\allowbreak[0.545,\allowbreak 2.507]$ & 0.0065 & $+1.359\;\allowbreak[0.146,\allowbreak 2.571]$ & 0.0319 \\
+300 & 3 empty & $+1.347\;\allowbreak[0.233,\allowbreak 2.462]$ & 0.0231 & $+1.194\;\allowbreak[0.128,\allowbreak 2.261]$ & 0.0321 \\
+300 & 2 empty & $+0.843\;\allowbreak[0.354,\allowbreak 1.333]$ & 0.0036 & $+0.792\;\allowbreak[0.289,\allowbreak 1.295]$ & 0.0061 \\
+300 & Covered, skewed & $-0.146\;\allowbreak[-0.548,\allowbreak 0.256]$ & 0.4315 & $-0.155\;\allowbreak[-0.614,\allowbreak 0.303]$ & 0.4625 \\
+300 & Covered, uniform & $+0.000\;\allowbreak[0.000,\allowbreak 0.000]$ & \textit{identity} & $-0.087\;\allowbreak[-0.249,\allowbreak 0.076]$ & 0.2573 \\
+500 & 4 empty & $+2.491\;\allowbreak[1.202,\allowbreak 3.781]$ & 0.0018 & $+2.141\;\allowbreak[0.529,\allowbreak 3.752]$ & 0.0148 \\
+500 & 3 empty & $+3.719\;\allowbreak[1.645,\allowbreak 5.793]$ & 0.0029 & $+3.809\;\allowbreak[1.814,\allowbreak 5.805]$ & 0.0019 \\
+500 & 2 empty & $+5.462\;\allowbreak[3.436,\allowbreak 7.487]$ & $1.79\!\times\!10^{-4}$ & $+5.581\;\allowbreak[3.368,\allowbreak 7.793]$ & $2.92\!\times\!10^{-4}$ \\
+500 & Covered, skewed & $+0.205\;\allowbreak[0.027,\allowbreak 0.382]$ & 0.0282 & $+0.006\;\allowbreak[-0.374,\allowbreak 0.385]$ & 0.9736 \\
+500 & Covered, uniform & $+0.000\;\allowbreak[0.000,\allowbreak 0.000]$ & \textit{identity} & $-0.080\;\allowbreak[-0.229,\allowbreak 0.069]$ & 0.2543 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Intervals and two-sided $t$ tests use ten paired seed means, not 50 rotations. All displayed $p$ values are nominal. Uniform known-block and block-uniform policies coincide by construction; their exact zero difference is an identity. K5 remains a distinct policy. Full contrasts against the no-partition count policy and seed-level values are supplied as Source Data.
+\end{table}\begin{table}[!htbp]\ContinuedFloat\centering\normalsize
+\caption[]{\textbf{Fixed-total support allocation in the HIS7 measured landscape (continued).} Secondary budget comparisons use the same ten paired seed means, after averaging the five cyclic block rotations within each seed.}
+\textbf{c. Secondary paired budget-by-support interaction}\par\smallskip
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.150289\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.217228\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.217228\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.291700\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.123555\PublicationTableWidth}@{}}
+\toprule
+Empty blocks & \parbox[t]{\linewidth}{\raggedleft Gain at\\$N_0=300$, pp} & \parbox[t]{\linewidth}{\raggedleft Gain at\\$N_0=500$, pp} & \parbox[t]{\linewidth}{\raggedleft Increase in gain\\{}[95\% CI], pp} & Nominal $p$ \\
+\midrule
+4/5 & 1.526 & 2.491 & $+0.966\;\allowbreak[0.307,\allowbreak 1.624]$ & 0.0090 \\
+3/5 & 1.347 & 3.719 & $+2.371\;\allowbreak[0.720,\allowbreak 4.023]$ & 0.0100 \\
+2/5 & 0.843 & 5.462 & $+4.618\;\allowbreak[2.571,\allowbreak 6.665]$ & $6.42\!\times\!10^{-4}$ \\
+\bottomrule\end{tabular}
+\medskip\par\textbf{d. Absolute error changes with two empty blocks: 300 to 500 initial labels}\par\smallskip
+\setlength{\tabcolsep}{3.2pt}\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.243221\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.222078\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.222078\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.219893\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.092730\PublicationTableWidth}@{}}
+\toprule
+Policy & \parbox[t]{\linewidth}{\raggedleft Error at $N_0=300$\\(\%): mean $\pm$ s.d.} & \parbox[t]{\linewidth}{\raggedleft Error at $N_0=500$\\(\%): mean $\pm$ s.d.} & \parbox[t]{\linewidth}{\raggedleft Change: 500 minus 300\\{}[95\% CI], pp} & Nominal $p$ \\
+\midrule
+Count: no partition & 25.282 $\pm$ 2.934 & 24.243 $\pm$ 2.043 & $-1.039\;\allowbreak[-2.793,\allowbreak 0.715]$ & 0.2132 \\
+Count: block-uniform prior & 20.471 $\pm$ 0.807 & 23.386 $\pm$ 2.382 & $+2.915\;\allowbreak[1.017,\allowbreak 4.813]$ & 0.0070 \\
+Known-block local support & 19.627 $\pm$ 1.163 & 17.925 $\pm$ 0.885 & $-1.703\;\allowbreak[-2.605,\allowbreak -0.801]$ & 0.0021 \\
+Block-feature clustering (K5) & 19.679 $\pm$ 1.188 & 17.806 $\pm$ 1.339 & $-1.873\;\allowbreak[-3.120,\allowbreak -0.626]$ & 0.0079 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Panel c compares each seed's (block-uniform count minus known-block support) error reduction at 500 and 300 labels. Panel d shows the absolute error change for every policy in the two-empty-block condition. Positive changes mean increased error; negative changes mean reduced error. Panels c and d are post hoc secondary analyses with nominal two-sided paired $t$ tests and 95\% intervals. The count-policy error increase is specific to its block-uniform prior: the no-partition count policy has a negative mean change with an interval spanning zero. These contrasts distinguish changes in the comparator from changes in local-support performance.
+\end{table}
+% v13 support update panel
+\begin{table}[!htbp]\ContinuedFloat\centering\normalsize
+\caption[]{\textbf{Fixed-total support allocation in the HIS7 measured landscape (continued).} Initial-model and post-acquisition errors are evaluated on the same test set. Five rotations are averaged within each of ten seeds before pairing.}
+\textbf{e. Benefit of the next 48 labels with two empty blocks}\par\smallskip
+\setlength{\tabcolsep}{3.4pt}
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.048901\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.279157\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.213097\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.203227\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.255618\PublicationTableWidth}@{}}
+\toprule
+$N_0$ & Policy & \parbox[t]{\linewidth}{\raggedleft Before query\\error (\%)} & \parbox[t]{\linewidth}{\raggedleft After query\\error (\%)} & \parbox[t]{\linewidth}{\raggedleft Before minus after\\{}[95\% CI], pp} \\
+\midrule
+300 & Count: no partition & 22.630 $\pm$ 1.024 & 25.282 $\pm$ 2.934 & $-2.653\;\allowbreak[-4.917,\allowbreak -0.388]$ \\
+300 & Count: block-uniform prior & 22.630 $\pm$ 1.024 & 20.471 $\pm$ 0.807 & $+2.159\;\allowbreak[1.727,\allowbreak 2.590]$ \\
+300 & Known-block local support & 22.630 $\pm$ 1.024 & 19.627 $\pm$ 1.163 & $+3.002\;\allowbreak[2.644,\allowbreak 3.360]$ \\
+300 & Block-feature clustering (K5) & 22.630 $\pm$ 1.024 & 19.679 $\pm$ 1.188 & $+2.951\;\allowbreak[2.624,\allowbreak 3.277]$ \\
+\midrule
+500 & Count: no partition & 20.935 $\pm$ 0.719 & 24.243 $\pm$ 2.043 & $-3.309\;\allowbreak[-4.902,\allowbreak -1.715]$ \\
+500 & Count: block-uniform prior & 20.935 $\pm$ 0.719 & 23.386 $\pm$ 2.382 & $-2.451\;\allowbreak[-4.340,\allowbreak -0.563]$ \\
+500 & Known-block local support & 20.935 $\pm$ 0.719 & 17.925 $\pm$ 0.885 & $+3.010\;\allowbreak[2.625,\allowbreak 3.396]$ \\
+500 & Block-feature clustering (K5) & 20.935 $\pm$ 0.719 & 17.806 $\pm$ 1.339 & $+3.129\;\allowbreak[2.299,\allowbreak 3.960]$ \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Errors are mean $\pm$ s.d. across ten seed means. Positive before-minus-after values mean that the acquired labels improve the initial model. The before-query model is shared by all four policies within each seed, allocation and rotation; its repeated table entries are not additional observations. More initial labels improve this common baseline, while the benefit of the subsequent acquired batch depends on the selection rule. These post hoc contrasts reuse the records in panels a--d; their complete nominal tests, budget changes and paired seed values are provided in Source Data.
+\end{table}

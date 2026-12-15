@@ -1,0 +1,7 @@
+calibration,comparator,target,unit,n_units,mean_difference_J,sd_difference_J,ci95_low,ci95_high,nominal_p,wins,ties,losses,identity
+labelled_paths,Q10,Frozen_route,task_family,4,0.0909226190476,0.0520560926495,0.00808975918764,0.173755478908,0.0396734974849,4,0,0,False
+labelled_paths,Global_PHCM,Frozen_route,task_family,4,0.0760836671517,0.1762983911,-0.20444641454,0.356613748843,0.451551803347,2,0,2,False
+labelled_paths,Stratified_PHCM,Frozen_route,task_family,4,0.123265052513,0.307923464156,-0.366709892894,0.613239997919,0.481888767825,2,0,2,False
+control_only,Q10,Frozen_route,task_family,4,0.0710254329004,0.0611033716047,-0.0262036667015,0.168254532502,0.102636884119,3,0,1,False
+control_only,Global_PHCM,Frozen_route,task_family,4,0.067437706774,0.182234172552,-0.222537527794,0.357412941342,0.512885635197,2,0,2,False
+control_only,Stratified_PHCM,Frozen_route,task_family,4,0.119251894618,0.310868513347,-0.375409281247,0.613913070483,0.498804255667,2,0,2,False

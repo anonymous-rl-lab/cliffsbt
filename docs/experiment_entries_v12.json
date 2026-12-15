@@ -1,0 +1,17 @@
+{
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v12",
+  "entries": [
+    {
+      "id": "budget_response_and_query_composition",
+      "script": "scripts/derive_v12_statistics.py",
+      "default_arguments": [],
+      "scope": "Reanalyse all four HIS7 policy responses from 300 to 500 labels with two blocks empty, and RF half-empty query composition; nominal post hoc paired statistics, no model training",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "command_run": "python scripts/derive_v12_statistics.py --output-dir outputs/budget_response"
+    }
+  ]
+}

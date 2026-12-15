@@ -1,0 +1,44 @@
+{
+  "dataset": "rf",
+  "smoke": false,
+  "started_utc": "2026-12-14T06:10:33Z",
+  "script_sha256": "3288303089d4957f188e64723c58ea024bbd66964cb69f4fa299967c7f8c9584",
+  "primary_policy": "Support_only",
+  "repo": ".",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "torch": "2.5.1+cpu",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "source_files": {
+    "experiments/reproduction/_impl/run_waveform_2d_phase_diagram.py": "92c9e4b9502e37aec486edb3f4678ad657cf6f2638cd267d7cce302f8fb7b4ea",
+    "experiments/reproduction/_impl/run_stage3_genetics_2x2_decodability_and_rotated_his7.py": "9841c7b9a4b90aefb38087eaa7b1465420463671caa87e9c1e46e5139d0c6706"
+  },
+  "sbt_phase_space_sha256": "164deaaaf45ea30b83a1e779ecea881898cbce484889e9c2f502e9ed99567f2c",
+  "arrays": {
+    "ST_BIAS": "78d4b6d57f6b35cf741595858a2b79ffb735c74509aa461f2b5d62a0b5854eaa",
+    "PROTO": "a9d8cd62742ea16284c611ccdc90968d351a850ee5bb40c4d807dcb9f33cf7f3",
+    "X_ev": "ea623a256ca648a4aa2dd7f96f8607ab5acb212ca1d321d74393e5a72ad47343",
+    "y_ev": "fb1c4fd9d8b67f3bdfc0a84889ca4d75ef328c62ac68aaf9b56c710a13264bcd",
+    "X_pl": "27d0b2b45bffd0c02d6991f766e04666c356190c17bc8d571b4de5d8442b8f8c",
+    "y_pl": "d744a6a75fc0ff5f26fedc86f10652871c6148196eb2d5dad9dde016c727278a",
+    "c_pl": "e775eeeec282a163ed176c39612a6bdf927014550b0d08071318766cc5d4e845",
+    "RMU": "6785bd267cf7aa4eae981cd903acfc29c0a80dc9a3fd98570e564ba2824f30b2",
+    "RSD": "75ed693f09d0816ffcbc31ff6ff079d2d90f69c7461906600f28af8eb75edb50",
+    "Xpn": "b308995110947b5f7aaedbf3dfab70f8725dfd3f3c162bc99d76f081e0b69527",
+    "Xev_n_np": "b0ec7c337b28c88d2cb61d96a44fa0d2806a5f3dd9bf46090fd54195c828ddf0",
+    "X_amb": "5bf87240e2354cbe3c670501c45dcda34ffcf9ada771cbabf8aeb0db842384c9",
+    "y_amb": "a25f70ce2d801d87107dbd52434e2888bebe7307c3cacfe7b52b5f379d6b024f",
+    "STATION_CENTERS": "07d47d6f924d193ed104383a9c2efd32c76ef4c5fe3a598aedfa070fe9e9d898"
+  },
+  "jobs": [
+    331,
+    332,
+    333,
+    334,
+    335
+  ],
+  "elapsed_seconds": 48.10954284667969,
+  "rows": 500,
+  "completed_utc": "2026-12-14T06:11:22Z"
+}

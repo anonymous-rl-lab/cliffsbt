@@ -1,0 +1,561 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "physical_rf_arrival",
+      "title": "Physical RF local-moment arrival",
+      "script": "experiments/reproduction/run_physical_rf_local_moment_arrival.py",
+      "implementation": "experiments.reproduction._impl.run_physical_rf_local_moment_arrival",
+      "paper_assets": [
+        "Fig. 2",
+        "Supplementary Note 4"
+      ],
+      "required_inputs": [],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "ready_to_run",
+        "check_exit_code": 0,
+        "check_issues": [],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v6_Source_Data/code/experiments/run_physical_rf_local_moment_arrival.py",
+      "source_sha256": "f6786d2acb382d425119c060a4637e1fb44f905ae0f311c5535ff9449db3ee06",
+      "implementation_sha256": "83720126349c36bfb58a495b3ea8666968059248e4d0a209b45a1ad27d6f1ba9",
+      "infrastructure_changes": [
+        "Use syntax-corrected v6 source; original v5 unmatched parenthesis already repaired in that source.",
+        "Use shared attributed runtime and core package, explicit output configuration.",
+        "Retain numerical algorithm, schedules, seeds and training parameters."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch"
+      ],
+      "requires_fork": false,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_physical_rf_local_moment_arrival.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py",
+        "vendor/torchsig_source_runtime/__init__.py",
+        "vendor/torchsig_source_runtime/torchsig_official_source_numpy_runtime.py"
+      ],
+      "output_directory": "outputs/experiments/physical_rf_arrival",
+      "output_files": [
+        "physical_rf_local_moment_arrival.csv",
+        "physical_rf_local_moment_summary.json"
+      ],
+      "command_help": "python experiments/reproduction/run_physical_rf_local_moment_arrival.py --help",
+      "command_check": "python experiments/reproduction/run_physical_rf_local_moment_arrival.py --check",
+      "command_run": "python experiments/reproduction/run_physical_rf_local_moment_arrival.py --run",
+      "v5_original_sha256": "e0bbde34715f9324a69a8d09b5b6662e5b65d571744ed234a54ecf331f2eb8ef"
+    },
+    {
+      "id": "rf_acquisition",
+      "title": "RF support-by-budget acquisition",
+      "script": "experiments/reproduction/run_waveform_2d_phase_diagram.py",
+      "implementation": "experiments.reproduction._impl.run_waveform_2d_phase_diagram",
+      "paper_assets": [
+        "Fig. 5c,d",
+        "Extended Data Table 4a",
+        "Supplementary Note 8"
+      ],
+      "required_inputs": [],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "ready_to_run",
+        "check_exit_code": 0,
+        "check_issues": [],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v5/experiments/reproduction/run_waveform_2d_phase_diagram.py",
+      "source_sha256": "7bfa569643dce912dd3d7955405e74725e97eb615ba883e64698429dd31a627a",
+      "implementation_sha256": "92c9e4b9502e37aec486edb3f4678ad657cf6f2638cd267d7cce302f8fb7b4ea",
+      "infrastructure_changes": [
+        "Move all signal simulation, pool-array generation and runtime installation out of module import.",
+        "Retain fork worker semantics and all numerical/training/selection parameters.",
+        "Write only to configured experiment output directory."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch"
+      ],
+      "requires_fork": true,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_waveform_2d_phase_diagram.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py",
+        "vendor/torchsig_source_runtime/__init__.py",
+        "vendor/torchsig_source_runtime/torchsig_official_source_numpy_runtime.py"
+      ],
+      "output_directory": "outputs/experiments/rf_acquisition",
+      "output_files": [
+        "waveform_phase_diagram_2d_rows.csv",
+        "waveform_lambda_c_sensitivity.csv",
+        "waveform_phase_diagram_paired_stats.csv"
+      ],
+      "command_help": "python experiments/reproduction/run_waveform_2d_phase_diagram.py --help",
+      "command_check": "python experiments/reproduction/run_waveform_2d_phase_diagram.py --check",
+      "command_run": "python experiments/reproduction/run_waveform_2d_phase_diagram.py --run"
+    },
+    {
+      "id": "warning_development",
+      "title": "Development warning and CURE summary replay",
+      "script": "experiments/reproduction/run_stage2_regime_conditions_and_aligned_sota.py",
+      "implementation": "experiments.reproduction._impl.run_stage2_regime_conditions_and_aligned_sota",
+      "paper_assets": [
+        "Figs. 3-4",
+        "Supplementary Notes 5-6"
+      ],
+      "required_inputs": [
+        {
+          "kind": "external_raw",
+          "path": "data/external/proteingym/proteingym_dms_*.parquet",
+          "config": "data_root",
+          "relative_pattern": "proteingym/proteingym_dms_*.parquet",
+          "datasets": [
+            "GFP_AEQVI_Sarkisyan_2016"
+          ],
+          "required_columns": [
+            "DMS_id",
+            "mutant",
+            "DMS_score",
+            "DMS_score_bin"
+          ],
+          "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1"
+        },
+        {
+          "kind": "cached_summary",
+          "path": "data/cached/original/cure/reconstructed_paths.json.gz",
+          "config": "cure_cache",
+          "source": "Supplied v5 evidence/locked/cure_or_archived_paths.pkl, safely converted; not raw images."
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [
+        "cached_summary_replay"
+      ],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "not_ready",
+        "check_exit_code": 2,
+        "check_issues": [
+          "Missing dependency: pyarrow; install the repository experiments extra.",
+          "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+        ],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v5/experiments/reproduction/run_stage2_regime_conditions_and_aligned_sota.py",
+      "source_sha256": "79df992ee8cd252e4d62ce0f22160ba43777348599c10f5a5efcc8248354523d",
+      "implementation_sha256": "aaf93af7041850a2415e4afcc38a37ab1b057365e67df2dcf36ebe7c8b80c01b",
+      "infrastructure_changes": [
+        "Move runtime and filesystem setup to explicit run configuration.",
+        "Load CURE summaries from attributed safe JSON.gz cache instead of executable pickle.",
+        "Rename empirical-FDP/e-CUSUM comparator as adaptation; calculations unchanged.",
+        "Use configured external ProteinGym input and dedicated output directory."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch",
+        "pyarrow"
+      ],
+      "requires_fork": true,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_stage2_regime_conditions_and_aligned_sota.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py",
+        "vendor/torchsig_source_runtime/__init__.py",
+        "vendor/torchsig_source_runtime/torchsig_official_source_numpy_runtime.py"
+      ],
+      "output_directory": "outputs/experiments/warning_development",
+      "output_files": [
+        "stage2_controlled_2x2_phcm_vs_tail.csv",
+        "stage2_inband_cross_stratum_knockout.csv",
+        "stage2_rf_eulerian_forecast.csv",
+        "stage2_rf_eulerian_warning.csv",
+        "stage2_avgfp_raw_softmax_regime_warning.csv",
+        "stage2_cure_or_reproducible_ablation_and_sota.csv",
+        "stage2_cure_or_paired_lead_audit.json",
+        "stage2_cure_or_small_sample_efficiency.csv",
+        "stage2_cure_or_exact_mcnemar.csv"
+      ],
+      "command_help": "python experiments/reproduction/run_stage2_regime_conditions_and_aligned_sota.py --help",
+      "command_check": "python experiments/reproduction/run_stage2_regime_conditions_and_aligned_sota.py --check",
+      "command_run": "python experiments/reproduction/run_stage2_regime_conditions_and_aligned_sota.py --run",
+      "archived_label_mapping": {
+        "Amoukou_NeurIPS24_Faithful_FDP_eCUSUM": "Amoukou_NeurIPS24_FDP_eCUSUM_Adaptation",
+        "Amoukou_Faithful_FDP_3Lag": "Amoukou_FDP_3Lag_Adaptation"
+      }
+    },
+    {
+      "id": "warning_holdout",
+      "title": "Held-out warning and combined environment summary",
+      "script": "experiments/reproduction/run_stage2_blind_holdout_confirmation.py",
+      "implementation": "experiments.reproduction._impl.run_stage2_blind_holdout_confirmation",
+      "paper_assets": [
+        "Fig. 4",
+        "Supplementary Note 6"
+      ],
+      "required_inputs": [
+        {
+          "kind": "external_raw",
+          "path": "data/external/proteingym/proteingym_dms_*.parquet",
+          "config": "data_root",
+          "relative_pattern": "proteingym/proteingym_dms_*.parquet",
+          "datasets": [
+            "D7PM05_CLYGR_Somermeyer_2022",
+            "CAPSD_AAV2S_Sinai_2021"
+          ],
+          "required_columns": [
+            "DMS_id",
+            "mutant",
+            "DMS_score",
+            "DMS_score_bin"
+          ],
+          "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1"
+        },
+        {
+          "kind": "archived_results",
+          "path": "data/v5",
+          "config": "development_results",
+          "files": [
+            "stage2_controlled_2x2_phcm_vs_tail.csv",
+            "stage2_rf_eulerian_warning.csv",
+            "stage2_avgfp_raw_softmax_regime_warning.csv",
+            "stage2_cure_or_reproducible_ablation_and_sota.csv",
+            "stage2_cure_or_exact_mcnemar.csv",
+            "stage2_cure_or_paired_lead_audit.json"
+          ],
+          "source": "Archived v5 development outputs, or an explicitly selected fresh development run."
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "not_ready",
+        "check_exit_code": 2,
+        "check_issues": [
+          "Missing dependency: pyarrow; install the repository experiments extra.",
+          "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+        ],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v5/experiments/reproduction/run_stage2_blind_holdout_confirmation.py",
+      "source_sha256": "e666cf9d228089f2ad0874431ad207328fab0de1e46bcb6d0e3059c7c146a43e",
+      "implementation_sha256": "6e44ccffb7d66b5524e8b81463205a41b9614583a1cd03f7abe3835272bb3da2",
+      "infrastructure_changes": [
+        "Use shared import-safe development helper and signal runtime.",
+        "Make development result directory explicit and read-only; new results remain separate.",
+        "Rename matching comparator labels as adaptations without numerical changes."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch",
+        "pyarrow"
+      ],
+      "requires_fork": true,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_stage2_blind_holdout_confirmation.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py",
+        "experiments/reproduction/_impl/run_stage2_regime_conditions_and_aligned_sota.py",
+        "vendor/torchsig_source_runtime/__init__.py",
+        "vendor/torchsig_source_runtime/torchsig_official_source_numpy_runtime.py"
+      ],
+      "output_directory": "outputs/experiments/warning_holdout",
+      "output_files": [
+        "stage2_blind_holdout_confirmation.csv",
+        "stage2_pre_outcome_regime_master_summary.csv",
+        "stage2_regime_continuous_and_sensitivity_audit.json"
+      ],
+      "command_help": "python experiments/reproduction/run_stage2_blind_holdout_confirmation.py --help",
+      "command_check": "python experiments/reproduction/run_stage2_blind_holdout_confirmation.py --check",
+      "command_run": "python experiments/reproduction/run_stage2_blind_holdout_confirmation.py --run",
+      "archived_label_mapping": {
+        "Amoukou_NeurIPS24_Faithful_FDP_eCUSUM": "Amoukou_NeurIPS24_FDP_eCUSUM_Adaptation"
+      }
+    },
+    {
+      "id": "protein_ge",
+      "title": "Observed-variant neural recipes and GE reference",
+      "script": "experiments/reproduction/run_genetics_natural_shell_and_ge.py",
+      "implementation": "experiments.reproduction._impl.run_genetics_natural_shell_and_ge",
+      "paper_assets": [
+        "Extended Data Fig. 4",
+        "Supplementary Note 3"
+      ],
+      "required_inputs": [
+        {
+          "kind": "external_raw",
+          "path": "data/external/proteingym/proteingym_dms_*.parquet",
+          "config": "data_root",
+          "relative_pattern": "proteingym/proteingym_dms_*.parquet",
+          "datasets": [
+            "GFP_AEQVI_Sarkisyan_2016",
+            "CAPSD_AAV2S_Sinai_2021",
+            "SPG1_STRSG_Wu_2016",
+            "D7PM05_CLYGR_Somermeyer_2022"
+          ],
+          "required_columns": [
+            "DMS_id",
+            "mutant",
+            "DMS_score",
+            "DMS_score_bin"
+          ],
+          "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1"
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "not_ready",
+        "check_exit_code": 2,
+        "check_issues": [
+          "Missing dependency: pyarrow; install the repository experiments extra.",
+          "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+        ],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v5/experiments/reproduction/run_genetics_natural_shell_and_ge.py",
+      "source_sha256": "5c2893b86720323a72b2e92cadeb864257c2919f984d898ddd1a70e0336ab054",
+      "implementation_sha256": "71c718597f196f7bb7f9906f3ba60ceec8c4e585efffe9b6ae7589380db83f53",
+      "infrastructure_changes": [
+        "Retain G3-1 and its shared helper definitions; omit superseded G3-2/G3-3 and old consolidator.",
+        "Read explicit external ProteinGym shards; output canonical v6 filename.",
+        "Move filesystem initialization to explicit run configuration."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch",
+        "pyarrow"
+      ],
+      "requires_fork": false,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_genetics_natural_shell_and_ge.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py"
+      ],
+      "output_directory": "outputs/experiments/protein_ge",
+      "output_files": [
+        "genetics_natural_discrete_shell_ge.csv"
+      ],
+      "command_help": "python experiments/reproduction/run_genetics_natural_shell_and_ge.py --help",
+      "command_check": "python experiments/reproduction/run_genetics_natural_shell_and_ge.py --check",
+      "command_run": "python experiments/reproduction/run_genetics_natural_shell_and_ge.py --run",
+      "archived_filename_mapping": {
+        "stage3_g3_1_legal_discrete_shell_and_ge_comparison.csv": "genetics_natural_discrete_shell_ge.csv"
+      }
+    },
+    {
+      "id": "protein_factorial_transfer_his7",
+      "title": "LN by k, bounded transfer and rotated HIS7",
+      "script": "experiments/reproduction/run_stage3_genetics_2x2_decodability_and_rotated_his7.py",
+      "implementation": "experiments.reproduction._impl.run_stage3_genetics_2x2_decodability_and_rotated_his7",
+      "paper_assets": [
+        "Extended Data Fig. 4",
+        "Extended Data Table 4b",
+        "Supplementary Notes 3, 6, 8"
+      ],
+      "required_inputs": [
+        {
+          "kind": "external_raw",
+          "path": "data/external/proteingym/proteingym_dms_*.parquet",
+          "config": "data_root",
+          "relative_pattern": "proteingym/proteingym_dms_*.parquet",
+          "datasets": [
+            "GFP_AEQVI_Sarkisyan_2016",
+            "CAPSD_AAV2S_Sinai_2021",
+            "SPG1_STRSG_Wu_2016",
+            "D7PM05_CLYGR_Somermeyer_2022",
+            "HIS7_YEAST_Pokusaeva_2019"
+          ],
+          "required_columns": [
+            "DMS_id",
+            "mutant",
+            "DMS_score",
+            "DMS_score_bin"
+          ],
+          "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1"
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "not_ready",
+        "check_exit_code": 2,
+        "check_issues": [
+          "Missing dependency: pyarrow; install the repository experiments extra.",
+          "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+        ],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v5/experiments/reproduction/run_stage3_genetics_2x2_decodability_and_rotated_his7.py",
+      "source_sha256": "71d87110274a04104fa63f3f84f45ee85de2459c55d1b1bd98cc395bc5b95a08",
+      "implementation_sha256": "9841c7b9a4b90aefb38087eaa7b1465420463671caa87e9c1e46e5139d0c6706",
+      "infrastructure_changes": [
+        "Move directory/shard initialization to explicit run; no parent-directory outputs.",
+        "Retain supplied local factorial cache behavior, exposed as --force-all for fresh factorial training.",
+        "Make existing fork-based shared-array dependency explicit for portability across Python defaults.",
+        "Correct narrative scope of mixed-k probes, target-protein fitting and offline replay."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch",
+        "pyarrow"
+      ],
+      "requires_fork": true,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_stage3_genetics_2x2_decodability_and_rotated_his7.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py"
+      ],
+      "output_directory": "outputs/experiments/protein_factorial_transfer_his7",
+      "output_files": [
+        "stage3_layernorm_2x2_and_k_decodability.csv",
+        "stage3_his7_all496108_disjoint_audit.csv",
+        "stage3_his7_all496108_audit_summary.json",
+        "stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+        "stage3_his7_rotated_isobudget_paired_tests.csv",
+        "stage3_bounded_cross_protein_transfer.csv",
+        "stage3_bounded_cross_protein_transfer_paired_tests.csv"
+      ],
+      "command_help": "python experiments/reproduction/run_stage3_genetics_2x2_decodability_and_rotated_his7.py --help",
+      "command_check": "python experiments/reproduction/run_stage3_genetics_2x2_decodability_and_rotated_his7.py --check",
+      "command_run": "python experiments/reproduction/run_stage3_genetics_2x2_decodability_and_rotated_his7.py --run"
+    },
+    {
+      "id": "protein_natural_replay",
+      "title": "Measured-landscape four-protein support-prior acquisition replay",
+      "script": "experiments/reproduction/run_genetics_natural_his7_replay.py",
+      "implementation": "experiments.reproduction._impl.run_genetics_natural_his7_replay",
+      "paper_assets": [
+        "Extended Data Fig. 6d",
+        "Extended Data Table 4c,d",
+        "Supplementary Note 8.5"
+      ],
+      "required_inputs": [
+        {
+          "kind": "external_raw",
+          "path": "data/external/proteingym/proteingym_dms_*.parquet",
+          "config": "data_root",
+          "relative_pattern": "proteingym/proteingym_dms_*.parquet",
+          "datasets": [
+            "GFP_AEQVI_Sarkisyan_2016",
+            "CAPSD_AAV2S_Sinai_2021",
+            "SPG1_STRSG_Wu_2016",
+            "HIS7_YEAST_Pokusaeva_2019"
+          ],
+          "required_columns": [
+            "DMS_id",
+            "mutant",
+            "DMS_score",
+            "DMS_score_bin"
+          ],
+          "source_url": "https://huggingface.co/datasets/OATML-Markslab/ProteinGym_v1"
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "subscopes": [],
+      "validation": {
+        "syntax": "passed",
+        "help": "passed_exit_0",
+        "check": "not_ready",
+        "check_exit_code": 2,
+        "check_issues": [
+          "Missing dependency: pyarrow; install the repository experiments extra.",
+          "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+        ],
+        "implementation_import": "passed_with_training_and_input_read_guards",
+        "core_symbols": "all_referenced_symbols_present",
+        "training_executed": false,
+        "numerical_reproduction": "not_rerun"
+      },
+      "source_file": "v5/experiments/reproduction/run_genetics_natural_his7_replay.py",
+      "source_sha256": "43aa74c522e665cab85c064e7eca4c8df340128e2069b033744333379ac2442d",
+      "implementation_sha256": "3353757a316b84f8fd7ec0c87b809582873d4e173fb5d44ff3b856862f4f9b2f",
+      "infrastructure_changes": [
+        "Keep all four proteins and existing paired tests.",
+        "Remove obsolete cross-experiment consolidator and its extra AAV diagnostic fit.",
+        "Use side-effect-free local helper import and canonical v6 output names."
+      ],
+      "dependencies": [
+        "numpy",
+        "scipy",
+        "pandas",
+        "torch",
+        "pyarrow"
+      ],
+      "requires_fork": false,
+      "static_sources": [
+        "experiments/reproduction/_impl/run_genetics_natural_his7_replay.py",
+        "experiments/reproduction/_common.py",
+        "experiments/reproduction/_entrypoint.py",
+        "experiments/reproduction/_impl/run_genetics_natural_shell_and_ge.py"
+      ],
+      "output_directory": "outputs/experiments/protein_natural_replay",
+      "output_files": [
+        "genetics_his7_natural_prior_replay.csv",
+        "genetics_his7_natural_prior_replay_paired_tests.csv"
+      ],
+      "command_help": "python experiments/reproduction/run_genetics_natural_his7_replay.py --help",
+      "command_check": "python experiments/reproduction/run_genetics_natural_his7_replay.py --check",
+      "command_run": "python experiments/reproduction/run_genetics_natural_his7_replay.py --run",
+      "archived_filename_mapping": {
+        "stage3_g3_3_offline_active_learning_replay.csv": "genetics_his7_natural_prior_replay.csv",
+        "stage3_g3_3_paired_tests.csv": "genetics_his7_natural_prior_replay_paired_tests.csv"
+      }
+    }
+  ],
+  "excluded_source": [
+    "run_stage1_theory_and_regret_audit.py"
+  ],
+  "exclusion_reason": "Superseded theory audit; current scoped theory belongs to the canonical core/tests, not this historical audit."
+}

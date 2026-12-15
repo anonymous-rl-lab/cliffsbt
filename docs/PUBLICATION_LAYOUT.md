@@ -1,0 +1,5 @@
+# Publication presentation
+
+The quick workflow applies `build_v16_figures.py` after the scientific display builders. It renders the v18 order of Fig. 1 and then runs `build_his7_mechanism_figure.py` for Supplementary Fig. 2 from the four HIS7 source tables. It preserves numerical artists and unifies method colours, recipe names, axis units and legend placement. `format_v14_tables.py` sets full-line-width, content-weighted columns at the document body font, with the first column left-aligned and the last right-aligned. `format_v16_flow.py` removes forced page breaks and keeps split-table captions with their bodies. Both formatters check scientific table cells and captions before writing.
+
+The manuscript package supplies the editable LaTeX, generated tables and final vector figures. Compile `main.tex`, `supplementary.tex` and `reporting_summary_nmi.tex` from the LaTeX directory with a standard current TeX distribution. Figure and caption positions are separate from scientific data provenance.

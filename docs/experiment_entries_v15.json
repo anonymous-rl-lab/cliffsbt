@@ -1,0 +1,34 @@
+{
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v15",
+  "entries": [
+    {
+      "id": "matched_physical_formation",
+      "script": "scripts/run_v15_matched_formation.py",
+      "scope": "Five fixed RF model seeds; anchor-only matched cohorts, frozen initial predictions, and complete nonlinear physical paths",
+      "inputs": [
+        "experiments/reproduction/_impl/run_physical_rf_local_moment_arrival.py"
+      ],
+      "documentation": "data/v15/matched_formation/README.md"
+    },
+    {
+      "id": "matched_formation_analysis",
+      "script": "scripts/derive_v15_matched_formation.py",
+      "scope": "Read-only reconstruction of instantaneous-risk curves and seed-level endpoints from frozen model-path caches",
+      "inputs": [
+        "data/v15/matched_formation/protocol_freeze.json",
+        "data/v15/matched_formation/physical_paths.npz"
+      ],
+      "documentation": "data/v15/matched_formation/README.md"
+    },
+    {
+      "id": "component_inference_sensitivity",
+      "script": "scripts/derive_v15_component_sensitivity.py",
+      "scope": "Complete ten-comparison sign-flip sensitivity; no training",
+      "inputs": [
+        "data/v14/his7_factorial/primary_component_seed_differences.csv"
+      ],
+      "documentation": "data/v15/component_sensitivity/method.json"
+    }
+  ]
+}

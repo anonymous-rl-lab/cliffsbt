@@ -1,0 +1,21 @@
+{
+  "status": "Re-execution of existing RF protocols; not a new experiment",
+  "scope": "all",
+  "source_sha256": {
+    "experiments/reproduction/_impl/run_stage2_regime_conditions_and_aligned_sota.py": "cae7d7a6c1d5af9f27ad8ca2cf043b45faa2a888402be392ba7ba9c5ff6741ab",
+    "experiments/reproduction/_impl/run_stage2_blind_holdout_confirmation.py": "008e3eb2b3fcbc1fa109375dc9ea928bbdb179e446f5a3772584724d816f3e90",
+    "src/bt_monitor/phase_space.py": "5ce79bffe62b27954b8d7413df6bb44038d10e88188cef763769b9041dcc49e8"
+  },
+  "n_path_monitor_rows": 7200,
+  "n_seed_monitor_splits": 540,
+  "scalar_recall_and_estimable_FPR_match_archive": true,
+  "missing_denominator_rule": "Recall undefined with no events; FPR undefined with no realised controls; J requires both.",
+  "calibration_note": "Original threshold selection is retained even if a calibration class is absent; its nominal FPR cap is then unassessable.",
+  "control_only_limit": "This CLI reconstructs labelled-path RF thresholds only. The v10 control-only archive has no path scores or fitted thresholds and is not claimed to be regenerated.",
+  "executed_source_snapshots_sha256": {
+    "executed_sources/run_stage2_regime_conditions_and_aligned_sota.py": "cae7d7a6c1d5af9f27ad8ca2cf043b45faa2a888402be392ba7ba9c5ff6741ab",
+    "executed_sources/run_stage2_blind_holdout_confirmation.py": "008e3eb2b3fcbc1fa109375dc9ea928bbdb179e446f5a3772584724d816f3e90",
+    "executed_sources/phase_space.py": "5ce79bffe62b27954b8d7413df6bb44038d10e88188cef763769b9041dcc49e8"
+  },
+  "post_reexecution_code_changes": "Public entry points subsequently gained explicit output denominator fields and missingness-aware aggregate handling; the retained snapshots match the code fingerprints captured at completion. Stream generation, model fitting, scores, and selected thresholds are unchanged."
+}

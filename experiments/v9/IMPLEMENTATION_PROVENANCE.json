@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "repository_file": "experiments/v9/_impl/compare_all_monitors.py",
+      "experiment_source_file": "compare_all_monitors.py",
+      "experiment_source_sha256": "6c89802cf6ec9ae94df96b0f845fb306efc589542395d921c1cf001bf5f80a20",
+      "repository_sha256": "4eeb1076003145259e6f4299a55f3ebe215e1ecc4ada2dff5276cb009fe51f32",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged"
+      ]
+    },
+    {
+      "repository_file": "experiments/v9/_impl/run_gate_identification.py",
+      "experiment_source_file": "run_gate_identification.py",
+      "experiment_source_sha256": "3288303089d4957f188e64723c58ea024bbd66964cb69f4fa299967c7f8c9584",
+      "repository_sha256": "6b149581b66534d187e127cc04a24c19be808bda040ff3b280730ec3eae45a26",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged"
+      ]
+    },
+    {
+      "repository_file": "experiments/v9/_impl/build_gate_tables.py",
+      "experiment_source_file": "build_gate_tables.py",
+      "experiment_source_sha256": "e7e116f8f55eb0500d1e18e0adfa5e4c65f0513f9059d67bfcc85a35aba4cc93",
+      "repository_sha256": "f664944004b4a7ef242a18e80ddd45e2b5e8be680e374520b4c09389a21ef26e",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged"
+      ]
+    },
+    {
+      "repository_file": "experiments/v9/_impl/check_native_controls.py",
+      "experiment_source_file": "check_native_controls.py",
+      "experiment_source_sha256": "d166f98c38c2848ec46cd505d33bbf9319431065de8bf14a47de99746b590df0",
+      "repository_sha256": "61866d1850aab92820f1e75f547aea906c96bf7b646da0a9ec9af8a6817d4b3a",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged"
+      ]
+    },
+    {
+      "repository_file": "experiments/v9/_impl/reexecute_transfer_with_cohorts.py",
+      "experiment_source_file": "reexecute_transfer_with_cohorts.py",
+      "experiment_source_sha256": "cef31caa323c9cc3a9a997527a0b240015ce940a445e3a40738f473c0cae99c8",
+      "repository_sha256": "8189eb671a00ee3ceeb8de8cc0253d6809db449c08df485fa929fdfa250ea62c",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged"
+      ]
+    },
+    {
+      "repository_file": "experiments/v9/_impl/complete_transfer_records.py",
+      "experiment_source_file": "complete_transfer_records.py",
+      "experiment_source_sha256": "04441b645ca906bd8d6fb63558d2f16fdcbf1e657c6625688888108c58636486",
+      "repository_sha256": "e23c0b2715588661aa2ea61821befb1317e8921a6c6953942e91737cbc21649e",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged",
+        "Optional separate --cache-dir for immutable base-prediction inputs"
+      ]
+    },
+    {
+      "repository_file": "experiments/v9/_impl/recover_protein_counts.py",
+      "experiment_source_file": "recover_protein_counts.py",
+      "experiment_source_sha256": "f0cb895f99e6aba0790a702d2730f245474636af7e33ab9413c15743c204acd0",
+      "repository_sha256": "93e3759a6b0c02bd563d3cb26d853366131e86b7e7623226255d79663aa48f01",
+      "changes": [
+        "Explicit UTF-8 text and LF record output; numerical algorithm unchanged"
+      ]
+    }
+  ],
+  "wrapper": "run.py uses standard-library readiness and launches explicit workflows in separate processes",
+  "numerical_validation": "See docs/experiment_entries_v9.json"
+}

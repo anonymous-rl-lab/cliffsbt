@@ -1,0 +1,105 @@
+{
+  "protocol": "Matched boundary-distance concentration under a fixed physical RF path",
+  "frozen_at_utc": "2026-12-14T15:50:09.619679+00:00",
+  "source_sha256": "f450fc6c0b230f922beccfc039ddd6b91255e1b4eacbad0a70212b8cc4033660",
+  "script_sha256": "d063eeaee0c6bb172d7d32d3c1ee94d5921061e464268f34125c256bbc33b115",
+  "preparation": {
+    "stage": "anchor_only_preparation",
+    "source_sha256": "f450fc6c0b230f922beccfc039ddd6b91255e1b4eacbad0a70212b8cc4033660",
+    "script_sha256": "27a46e58f4fdbdc9fff78ad4be6b6d983f21961980d8ae8b39b90eae19d71955",
+    "model_seeds": [
+      2401,
+      2402,
+      2403,
+      2404,
+      2405
+    ],
+    "waveform_seed_start": 95100000,
+    "waveforms_per_class": 512,
+    "schedule": "Pwr_2_Med_All",
+    "schedule_vector": [
+      0.0078,
+      0.0019,
+      0.015
+    ],
+    "theta0": [
+      0.015,
+      0.004,
+      0.16
+    ],
+    "symmetric_probe_dt": 0.05,
+    "class_composition": [
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "eligibility": "positive true signed anchor margin and positive projected inward speed",
+    "feature_scaling": "training sample only",
+    "initial_class_labels_used": true,
+    "future_path_evaluated": false,
+    "velocity_bins": 5,
+    "max_weight_multiplier": 4.0,
+    "matching": "class-by-velocity-bin masses, first two velocity moments, conditional mean distance, class/global distance median-side masses and positive mass on the common median anchors",
+    "objectives": "min/max mean class-standardized squared anchor distance deviation",
+    "elapsed_seconds": 2.626582638004038,
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "torch": "2.5.1+cpu"
+  },
+  "anchor_matching_quality_thresholds": {
+    "relative_distance_mean_difference_max": 1e-08,
+    "relative_distance_median_difference_max": 1e-08,
+    "velocity_ks_max": 0.05,
+    "classwise_velocity_ks_max": 0.08,
+    "minimum_effective_sample_size_fraction": 0.25,
+    "distance_sd_ratio_broad_over_narrow_min": 1.4,
+    "max_constraint_residual": 1e-07
+  },
+  "anchor_matching_quality_origin": "Fixed following anchor-only feasibility, before any future path risk.",
+  "anchor_only_refinement": "The initial anchor-only feasibility fit constrained median-side mass but could leave a zero-weight plateau. Before any future-risk evaluation, positive minimum mass on each common median anchor was added; the resulting CDF crosses 0.5 at the shared anchor. Original anchor-only feasibility records are retained.",
+  "anchors_prepared": true,
+  "future_path_outcome_files_present": 0,
+  "seeds": [
+    2401,
+    2402,
+    2403,
+    2404,
+    2405
+  ],
+  "horizon": 24.0,
+  "grid_step": 0.1,
+  "risk": "Weighted instantaneous classification error on the same physical-waveform identities; prediction state is recomputed at every time.",
+  "prediction": "Anchor local first-order risk sum_i w_i 1[d_i-v_i t<=0]; no fitted future-risk parameters.",
+  "primary_estimand": "Mean across five model seeds of broad minus narrow actual t50-t10 width.",
+  "positive_primary_direction": "Broad cohort has a longer transition width.",
+  "crossing_rule": "First upcrossing of each fixed 10%,25%,50% instantaneous-risk level; linear interpolation between adjacent 0.1-window samples.",
+  "censoring": "A level not attained by 24 windows is right-censored. No substitution of 24 as a crossing. If any required endpoint is censored, no uncensored-five-seed primary t test is reported; available seed descriptions and censoring are retained.",
+  "secondary_estimands": [
+    "Actual t25 arrival and broad-minus-narrow arrival difference",
+    "Absolute frozen-prediction error for each attained t10,t25,t50 and width",
+    "Mean absolute error over all prespecified time points between local predicted risk and actual instantaneous risk",
+    "Relative transition width (t50-t10)/t25"
+  ],
+  "inference": "Five model seeds are the units; paired two-sided t interval and test for the single primary contrast, if all five widths are observed. Secondary analyses are descriptive; no independent waveform or window pseudo-replication.",
+  "information_access": "True class labels used for correct-at-anchor eligibility and true-margin geometry. Matching observes only t=0 and the symmetric +/-0.05-window physical probes.",
+  "design_scope": "The center, class composition and local speed moments/distributions are matched. The full distance-distribution shape and future curvature are not held invariant; the fixed-shape homogeneous-transport theorem is not thereby assumed to apply exactly.",
+  "stopping": "All five fixed seeds and the complete fixed time grid are evaluated. No future-outcome filtering or alternative schedule selection.",
+  "hashes": {
+    "anchor_inputs.npz": "7cba812ed267735a8709eeb78f49f6df9e26bfa82ef60a6ed5e91de7d388b5c3",
+    "anchor_cohort_summary.csv": "014513cd096ddbe267aadfdf14053d9dce58c30b202bbaa0421897bd3b179761",
+    "anchor_matching_diagnostics.json": "7f16d5947d11ca08d515f61005e8c32bbe27dc13cccfb05de3422f481fcb35cb",
+    "preparation.json": "af7d3ce0c6ee89d9456b1d111bd2ad9075f0d5a0e0451b1edef607a00b7d93b8",
+    "frozen_local_risk_predictions.csv": "ff9a0d2098cc0377e3f5516732704a2735f1478a24241202076f4dcdaeef7723",
+    "models/seed2401.pt": "523d32e2d57aa494e8cf4b89645af0ccacce4bc42d85c4ad2abe82c567ee4f8c",
+    "models/seed2402.pt": "45cb81ed744c282a1215a0ab7abd0f6f15d2a5c413a67f0768737c711bf1dd1d",
+    "models/seed2403.pt": "76856704357e8a9a4fd2a7a38f2004c659b96cc3869a9002749f1034e45f9e58",
+    "models/seed2404.pt": "361170672dc5d85184db961a12821f56509206b22e39bb6d6b86ce46db18e32d",
+    "models/seed2405.pt": "c4ca446c7611fc4732c44706db84df5ade40c8f3f020c2c5d20d19181d1184b3",
+    "cohorts/seed2401.npz": "33e3c305e68fadb0bacd1cc08d9923f04f68f8f4e6dfd076c3d4d0a6e6c742bf",
+    "cohorts/seed2402.npz": "7ad7aec7f94afccc3b376c73f9e300af2ac0a4ed064c764695a805b13cabeea0",
+    "cohorts/seed2403.npz": "5716f8d0f88b8d51574b846d89321fcb3c7f934754254fd9f750296ca2bef308",
+    "cohorts/seed2404.npz": "7f539df5ec52dbd4191cfff644dc2f6a3b3c1d533a7ddb1458c4a536e36a13a7",
+    "cohorts/seed2405.npz": "aa4b2237c8b1e5b1bb0bc2c3cf31f6f3423e81b13cc1d494d0f2713751677326"
+  }
+}

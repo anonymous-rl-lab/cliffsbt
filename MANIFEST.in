@@ -1,0 +1,8 @@
+include LICENSE NOTICE README.md pyproject.toml
+graft src
+# Repository-level regressions use scripts and inputs supplied in the full ZIP.
+prune tests
+include tests/test_certificate_boundaries.py tests/test_certificates.py tests/test_diagnostics.py
+include tests/test_events.py tests/test_ledger.py tests/test_phase_space.py tests/test_proxy.py tests/test_report_cli.py
+graft examples
+global-exclude __pycache__ *.py[cod]

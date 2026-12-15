@@ -1,10 +1,21 @@
-cff-version: 1.2.0
-message: "Please cite the accompanying manuscript and the archived software release."
-title: "Cliff SBT reproducibility repository"
+cff-version: "1.2.0"
+message: "If you use this software or these reproduction assets, cite this snapshot and the accompanying manuscript."
 type: software
-version: 1.0.1-manuscript-v7
+title: "Generalization Cliffs"
+version: "1.6.1+v18.1"
+date-released: "2026-12-15"
+license: "Apache-2.0"
 authors:
-  - name: "SBT Reproducibility Contributors"
-license: Apache-2.0
-repository-code: "REPLACE_WITH_GITHUB_URL"
-abstract: "Lightweight code, compact evidence, figures and ledger tooling for signed boundary transport research."
+  - name: "Anonymous Authors"
+abstract: >-
+  Code and Source Data for Generalization Cliffs. The repository provides
+  conditional boundary-transport certificates, monitoring and support-aware
+  acquisition implementations, reproducible figures and numerical tables, statistical
+  analyses and documented model-training entries. Author metadata matches the
+  anonymous review manuscript.
+keywords:
+  - generalization cliffs
+  - distribution shift
+  - classifier reliability
+  - boundary transport
+  - local training support

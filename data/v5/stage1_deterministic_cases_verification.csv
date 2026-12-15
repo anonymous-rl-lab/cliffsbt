@@ -1,0 +1,5 @@
+case_id,phcm_ot,actual_delta_R,actual_abs_error,posthoc_bound,prospective_is_certified,prospective_certified_bound,status
+C1_PointMass_h_2neg20_NoDensity,1.0,1.0,0.0,0.0,False,,REJECTED_MISSING_BILATERAL_DENSITY
+C2_PiecewiseUniform_ConcentratedSwap_Counterexample,0.03125,0.015625,0.015625,0.047384,True,0.10198,VALID_BILATERAL_MARKOV_SQRT_BOUND
+C3_BroadLipschitzDrift_NonTrivialProspectiveCert,0.07308,0.0,0.07308,0.07308,True,0.126487,NONTRIVIAL_CERTIFIED_LT_0.20
+C4_RecoveringTrajectory_SharpFoldingEquality,1.0,0.0,1.0,1.0,True,1.0,SHARP_EQUALITY_1.0000_LE_1.0000

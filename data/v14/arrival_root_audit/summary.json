@@ -1,0 +1,47 @@
+{
+  "protocol": "Original five model seeds and six physical schedules; observation-only callback after original calculations.",
+  "scope": "Numerical audit of the original local-moment prediction curves; no independent replicate or general monotonicity theorem.",
+  "source_generator": "experiments/reproduction/_impl/run_physical_rf_local_moment_arrival.py",
+  "source_generator_sha256": "f450fc6c0b230f922beccfc039ddd6b91255e1b4eacbad0a70212b8cc4033660",
+  "audit_script_sha256": "b86da69e68de00b06dab246e847358f7b544a4eb9f58a4eb3c3b4aa4f7eff6a1",
+  "mode": "original_generator_training_and_audit",
+  "source_record_comparison": {
+    "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+    "source_sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6",
+    "records_compared": 30,
+    "source_numeric_decimal_places": 3,
+    "max_abs_differences_at_source_precision": {
+      "t_pred_fp": 0.010000000000001563,
+      "t_obs": 0.0,
+      "err": 0.009999999999999787,
+      "theta_wrap_t0": 0.001000000000000112,
+      "xi_ito_t0": 0.01200000000000001
+    },
+    "all_numeric_fields_equal_at_source_precision": false,
+    "all_gates_equal": true
+  },
+  "n_curves": 30,
+  "independently_trained_model_seeds": 5,
+  "seed_list": [
+    2401,
+    2402,
+    2403,
+    2404,
+    2405
+  ],
+  "threshold": 0.25,
+  "horizon": 24,
+  "regular_grid_step": 0.001,
+  "near_zero_log_grid_points": 501,
+  "root_count_frequencies": {
+    "1": 30
+  },
+  "original_brentq_calls": 30,
+  "brentq_first_detected_root_matches": 30,
+  "endpoint_missed_earlier_crossing_count": 0,
+  "grid_nondecreasing_count": 30,
+  "observed_crossing_count": 29,
+  "runtime_seconds": 179.873,
+  "python": "3.12.16",
+  "numpy": "2.3.5"
+}

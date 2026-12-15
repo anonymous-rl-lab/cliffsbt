@@ -1,0 +1,53 @@
+{
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v13",
+  "entries": [
+    {
+      "id": "support_update_and_timing",
+      "script": "scripts/derive_v13_support.py",
+      "default_arguments": [],
+      "scope": "Record-level HIS7 pre-query versus post-query gains, RF B=32 query composition and PHCM/reactive timing; no model training",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "command_run": "python scripts/derive_v13_support.py --output-dir outputs/support_update"
+    },
+    {
+      "id": "geometry_and_censoring_analysis",
+      "script": "scripts/derive_v13_geometry_arrival.py",
+      "default_arguments": [],
+      "scope": "Check supplied distance-summary consistency and reconstruct paired risk shapes plus horizon-capped arrival; no training",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/"
+      ],
+      "command_run": "python scripts/derive_v13_geometry_arrival.py --output-dir outputs/geometry_arrival"
+    },
+    {
+      "id": "warning_denominator_analysis",
+      "script": "scripts/derive_v13_warning.py",
+      "default_arguments": [],
+      "scope": "Reconstruct warning rates from immutable records and explicit realised denominators; no training or original calm-only calibration refit",
+      "inputs": [
+        "data/v5/",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "command_run": "python scripts/derive_v13_warning.py --output-dir outputs/warning"
+    },
+    {
+      "id": "rf_warning_source_paths",
+      "script": "scripts/recover_rf_warning_paths.py",
+      "default_arguments": [],
+      "scope": "Execute the original RF warning source generators for three development and two held-out regimes, train models and export path-level validation evidence; CPU execution about twelve minutes in validation",
+      "inputs": [
+        "experiments/reproduction/_impl/run_stage2_regime_conditions_and_aligned_sota.py",
+        "experiments/reproduction/_impl/run_stage2_blind_holdout_confirmation.py"
+      ],
+      "command_run": "python scripts/recover_rf_warning_paths.py --output-dir outputs/rf_warning_paths"
+    }
+  ]
+}

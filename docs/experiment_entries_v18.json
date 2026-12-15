@@ -1,0 +1,16 @@
+{
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v18",
+  "entries": [
+    {
+      "id": "his7_confidence_mechanism",
+      "script": "scripts/replay_his7_mechanism.py",
+      "scope": "Recover confidence trajectories, regional errors and weight-reset responses from the fixed yeast cases. CPU refit of 100 initial models and 50 post-query models.",
+      "inputs": [
+        "data/v9/inputs/his7/benchmark_arrays.npz",
+        "data/v14/his7_factorial/factorial_rows.csv"
+      ],
+      "documentation": "docs/PAPER_RESULTS.md"
+    }
+  ]
+}

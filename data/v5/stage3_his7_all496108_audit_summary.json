@@ -1,0 +1,22 @@
+{
+  "dms_id": "HIS7_YEAST_Pokusaeva_2019",
+  "k_pre_filter_applied": null,
+  "total_raw_sequences_audited": 496137,
+  "five_major_blocks_sequences_all_k": 496108,
+  "minor_segment_50_55_sequences_all_k": 29,
+  "max_mutation_order_k_audited": 28,
+  "total_connected_residue_components": 6,
+  "n_major_experimental_blocks": 5,
+  "major_block_sequence_counts": [
+    58008,
+    76855,
+    65185,
+    155994,
+    140066
+  ],
+  "minor_block_sequence_counts": [
+    29
+  ],
+  "cross_block_genotypes_across_all_496137": 0,
+  "off_diagonal_residue_overlap_sum": 0
+}

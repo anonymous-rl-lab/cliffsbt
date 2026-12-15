@@ -1,0 +1,70 @@
+{
+  "dataset": "his7",
+  "smoke": false,
+  "started_utc": "2026-12-14T06:06:50Z",
+  "script_sha256": "ec37577cc2ddeafa66be6e94326315f780c5ad2bcb5f2d5f00d41348e21c6d22",
+  "repo": ".",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "torch": "2.5.1+cpu",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "source_files": {
+    "experiments/reproduction/_impl/run_waveform_2d_phase_diagram.py": "92c9e4b9502e37aec486edb3f4678ad657cf6f2638cd267d7cce302f8fb7b4ea",
+    "experiments/reproduction/_impl/run_stage3_genetics_2x2_decodability_and_rotated_his7.py": "9841c7b9a4b90aefb38087eaa7b1465420463671caa87e9c1e46e5139d0c6706"
+  },
+  "sbt_phase_space_sha256": "164deaaaf45ea30b83a1e779ecea881898cbce484889e9c2f502e9ed99567f2c",
+  "input_file_hash": "ed3c177d9cedeadca7fb2b568305f92f2bd2d43f08978c9ececf12df2d237aaf",
+  "arrays": {
+    "X_in": "155148f2ac185d8e461b5d705911714c66f9830db143b6dd9cb9846b95bc4376",
+    "y_bin": "c79ce307c0d7e946f205da36c896b62ebfa1a8f3c09f7a0eddb1e4017ca0aa51",
+    "cells_all": "6e05c39a0e5322628c0598f78da0751391fcd8dad6831bd07efe5f0a66a74958",
+    "original_row_indices": "993415631610867fb0be8cf43c8164d7ea799c70985fb9b14423168b69ffa2c0"
+  },
+  "feature_dim": 582,
+  "jobs": [
+    [
+      0,
+      31
+    ],
+    [
+      1,
+      37
+    ],
+    [
+      2,
+      41
+    ],
+    [
+      3,
+      43
+    ],
+    [
+      4,
+      47
+    ],
+    [
+      5,
+      53
+    ],
+    [
+      6,
+      59
+    ],
+    [
+      7,
+      61
+    ],
+    [
+      8,
+      67
+    ],
+    [
+      9,
+      71
+    ]
+  ],
+  "elapsed_seconds": 38.57122874259949,
+  "rows": 250,
+  "completed_utc": "2026-12-14T06:07:37Z"
+}

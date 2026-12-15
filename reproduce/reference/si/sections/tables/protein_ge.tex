@@ -1,0 +1,27 @@
+\begin{table}[!htbp]
+\centering
+\caption{Natural low-to-high mutation-count evaluation. Mean $\pm$ seed s.d. where shown; error, selected non-functional fraction and ECE are percentages. The confidence-threshold endpoint uses $\hat p\ge0.8$.}\label{tab:s5}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.122031\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.172427\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.152327\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.152327\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.143884\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.179585\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.077419\PublicationTableWidth}@{}}
+\toprule
+Protein & Predictor & Val $k\le2$ & Test $k\ge3$ & 2-shell (pp) & Selection risk & ECE \\
+\midrule
+avGFP & GE spline & $2.47\pm 0.27$ & $26.48\pm 0.47$ & 26.98 & $33.48\pm 0.43$ & 25.14 \\
+avGFP & LN + CE & $2.21\pm 0.08$ & $29.05\pm 0.69$ & 32.02 & $35.30\pm 0.64$ & 27.25 \\
+avGFP & LN + LS & $2.26\pm 0.22$ & $31.01\pm 0.65$ & 31.75 & $35.77\pm 0.43$ & 24.30 \\
+avGFP & BiLip SN LS & $2.06\pm 0.30$ & $23.74\pm 1.73$ & 25.54 & $23.86\pm 1.58$ & 14.41 \\
+AAV2 & GE spline & $9.20\pm 0.71$ & $17.22\pm 0.19$ & 11.13 & $15.87\pm 0.46$ & 10.68 \\
+AAV2 & LN + CE & $12.54\pm 0.52$ & $21.11\pm 0.19$ & 17.23 & $23.47\pm 0.33$ & 19.85 \\
+AAV2 & LN + LS & $11.56\pm 0.49$ & $21.38\pm 0.04$ & 17.48 & $22.52\pm 0.21$ & 15.12 \\
+AAV2 & BiLip SN LS & $10.88\pm 0.65$ & $23.24\pm 0.37$ & 18.68 & $23.43\pm 0.46$ & 17.64 \\
+GB1 & GE spline & $9.45\pm 2.01$ & $10.78\pm 0.45$ & 1.61 & $37.60\pm 1.48$ & 3.08 \\
+GB1 & LN + CE & $7.33\pm 1.41$ & $10.58\pm 0.71$ & 3.61 & $45.02\pm 2.23$ & 7.78 \\
+GB1 & LN + LS & $7.51\pm 1.41$ & $10.16\pm 0.74$ & 3.21 & $34.93\pm 3.08$ & 2.15 \\
+GB1 & BiLip SN LS & $9.54\pm 1.61$ & $12.77\pm 2.77$ & 5.03 & $35.65\pm 6.97$ & 1.48 \\
+cgreGFP & GE spline & $6.16\pm 0.37$ & $14.12\pm 0.48$ & 9.96 & $27.53\pm 0.67$ & 12.14 \\
+cgreGFP & LN + CE & $7.38\pm 0.47$ & $23.13\pm 1.15$ & 19.73 & $39.06\pm 1.25$ & 20.59 \\
+cgreGFP & LN + LS & $6.80\pm 0.49$ & $24.22\pm 1.61$ & 21.10 & $37.99\pm 1.60$ & 16.28 \\
+cgreGFP & BiLip SN LS & $6.85\pm 0.54$ & $25.64\pm 3.90$ & 24.09 & $29.39\pm 3.91$ & 11.94 \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "physical_rf_arrival",
+    "help_exit": 0,
+    "check_exit": 0,
+    "check_status": "ready_to_run",
+    "issues": []
+  },
+  {
+    "id": "rf_acquisition",
+    "help_exit": 0,
+    "check_exit": 0,
+    "check_status": "ready_to_run",
+    "issues": []
+  },
+  {
+    "id": "warning_development",
+    "help_exit": 0,
+    "check_exit": 2,
+    "check_status": "not_ready",
+    "issues": [
+      "Missing dependency: pyarrow; install the repository experiments extra.",
+      "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+    ]
+  },
+  {
+    "id": "warning_holdout",
+    "help_exit": 0,
+    "check_exit": 2,
+    "check_status": "not_ready",
+    "issues": [
+      "Missing dependency: pyarrow; install the repository experiments extra.",
+      "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+    ]
+  },
+  {
+    "id": "protein_ge",
+    "help_exit": 0,
+    "check_exit": 2,
+    "check_status": "not_ready",
+    "issues": [
+      "Missing dependency: pyarrow; install the repository experiments extra.",
+      "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+    ]
+  },
+  {
+    "id": "protein_factorial_transfer_his7",
+    "help_exit": 0,
+    "check_exit": 2,
+    "check_status": "not_ready",
+    "issues": [
+      "Missing dependency: pyarrow; install the repository experiments extra.",
+      "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+    ]
+  },
+  {
+    "id": "protein_natural_replay",
+    "help_exit": 0,
+    "check_exit": 2,
+    "check_status": "not_ready",
+    "issues": [
+      "Missing dependency: pyarrow; install the repository experiments extra.",
+      "Missing external ProteinGym parquet shards. See docs/EXPERIMENTS_V6.md; this entry never downloads inputs."
+    ]
+  }
+]

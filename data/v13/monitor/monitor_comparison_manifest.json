@@ -1,0 +1,48 @@
+{
+  "analysis": "Complete recorded-monitor comparison; unchanged frozen two-monitor replay",
+  "inputs_sha256": {
+    "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv": "58484b0433292acd57e0d13e79fd7e186e6ff0430e4793f04c2c061cfdaf2206",
+    "data/v5/stage2_rf_eulerian_warning.csv": "830477ec3ffb29c9c37235f5beadce08c002d53c689a5145d3cf78586ea52ae3",
+    "data/v5/stage2_avgfp_raw_softmax_regime_warning.csv": "1cb0628c6362aee1cf00e579566a9e80c33e71d7ed2225cc0d34bc42b4b6403e",
+    "data/v5/stage2_blind_holdout_confirmation.csv": "c8e24a1056969e800c8362324d708804ba961502ab52c1a1e89c0b8ab0ff029f"
+  },
+  "raw_rows": 880,
+  "environments": 17,
+  "fixed_methods": 12,
+  "method_environment_pairs_available": 176,
+  "method_environment_pairs_unevaluated": 28,
+  "fixed_methods_covering_all_eight_holdouts": [
+    "phcm_stratified",
+    "phcm_global",
+    "q15_class_normalized",
+    "q10_normalized",
+    "q10_raw",
+    "atc_ne",
+    "doc",
+    "fdp_ecusum"
+  ],
+  "rule": "Stratified PHCM if max(gamma_int/1.25,gamma_strat/1.75)>=1; raw Q10 otherwise",
+  "unchanged_rule_verified_on_estimable_v7_rows": true,
+  "calibration": "Each warning operating threshold uses labelled environment-specific calibration cliff/control paths; diagnostic uses calibration probabilities, not confirmation outcomes.",
+  "uncertainty": "Four equal-environment paired task-family means, Student t, df=3. Conditional bootstrap resamples seed clusters within each observed estimability pattern, keeping paired environments together where observed and equal environment weights.",
+  "multiplicity": "All eight complete-coverage contrasts are reported; no new confirmatory p/q claims. This is secondary analysis of existing results.",
+  "missingness": "Absent event/control denominators yield NaN rates and NaN J, without discarding available recall. Environment J means use only estimable seeds; equal environment weights remain. Unevaluated method cells remain missing. Counts and denominator evidence are exported for every seed and environment.",
+  "label_budget": "ONS with queried labels obtains 15% of target labels each window; all other methods use zero deployment target labels. Source and calibration labels are described separately.",
+  "method_names": "Internal historical source keys are mapped to public adaptation names; no published guarantee is attributed to task adaptations.",
+  "outputs": [
+    "monitor_all_seed_records.csv",
+    "monitor_complete_comparisons.tex",
+    "monitor_complete_contrasts.pdf",
+    "monitor_complete_contrasts.png",
+    "monitor_complete_family_contrasts.csv",
+    "monitor_complete_family_differences.csv",
+    "monitor_environment_summary.csv",
+    "monitor_gamma_seed_records.csv",
+    "monitor_holdout_family_summary.csv",
+    "monitor_holdout_paired_rows.csv",
+    "monitor_mechanism_comparisons.tex",
+    "monitor_partial_comparisons.tex",
+    "monitor_scope_summary.csv",
+    "monitor_within_environment_rankings.csv"
+  ]
+}

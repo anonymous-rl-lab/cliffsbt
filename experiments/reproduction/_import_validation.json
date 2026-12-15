@@ -1,0 +1,41 @@
+{
+  "entries": [
+    {
+      "id": "physical_rf_arrival",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    },
+    {
+      "id": "rf_acquisition",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    },
+    {
+      "id": "warning_development",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    },
+    {
+      "id": "warning_holdout",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    },
+    {
+      "id": "protein_ge",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    },
+    {
+      "id": "protein_factorial_transfer_his7",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    },
+    {
+      "id": "protein_natural_replay",
+      "guarded_import": "passed",
+      "missing_core_symbols": []
+    }
+  ],
+  "files_created_during_import": [],
+  "signal_runtime_installed": false
+}

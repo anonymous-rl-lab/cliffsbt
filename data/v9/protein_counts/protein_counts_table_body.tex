@@ -1,0 +1,14 @@
+{\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrrrrrr}
+\toprule
+Protein & Retained & Train & Validation & Higher order & Functional (\%) & Top-20\% $n$ \\
+\midrule
+avGFP & 49,233 & 11,088 & 2,773 & 35,372 & 49.91 & 7,074 \\
+AAV2 & 37,469 & 9,092 & 2,273 & 26,104 & 62.96 & 5,221 \\
+GB1 & 52,167 & 1,733 & 434 & 50,000 & 6.72 & 10,000 \\
+cgreGFP & 24,163 & 9,053 & 2,264 & 12,846 & 32.09 & 2,569 \\
+\bottomrule
+\end{tabular}}
+
+Counts follow the declared $k\le7$ filtering, the 50,000-record higher-order cap for GB1 and the seeded 80:20 split of $k\le2$. Higher-order evaluation uses $k\ge3$; its functional-label percentage describes the full evaluation pool. Counts are shared by all four arms and are constant across the five seeds, while exact training/validation label counts vary with the split and are supplied in Source Data. Top-20\% budgets differ from selection at predicted functional probability at least 0.80.

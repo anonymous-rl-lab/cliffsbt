@@ -1,0 +1,68 @@
+{
+  "run_genetics_natural_shell_and_ge": {
+    "changes": [
+      "Retain G3-1 and its shared helper definitions; omit superseded G3-2/G3-3 and old consolidator.",
+      "Read explicit external ProteinGym shards; output canonical v6 filename.",
+      "Move filesystem initialization to explicit run configuration."
+    ],
+    "source_sha256": "5c2893b86720323a72b2e92cadeb864257c2919f984d898ddd1a70e0336ab054",
+    "packaged_sha256": "71c718597f196f7bb7f9906f3ba60ceec8c4e585efffe9b6ae7589380db83f53"
+  },
+  "run_genetics_natural_his7_replay": {
+    "changes": [
+      "Keep all four proteins and existing paired tests.",
+      "Remove obsolete cross-experiment consolidator and its extra AAV diagnostic fit.",
+      "Use side-effect-free local helper import and canonical v6 output names."
+    ],
+    "source_sha256": "43aa74c522e665cab85c064e7eca4c8df340128e2069b033744333379ac2442d",
+    "packaged_sha256": "3353757a316b84f8fd7ec0c87b809582873d4e173fb5d44ff3b856862f4f9b2f"
+  },
+  "run_waveform_2d_phase_diagram": {
+    "changes": [
+      "Move all signal simulation, pool-array generation and runtime installation out of module import.",
+      "Retain fork worker semantics and all numerical/training/selection parameters.",
+      "Write only to configured experiment output directory."
+    ],
+    "source_sha256": "7bfa569643dce912dd3d7955405e74725e97eb615ba883e64698429dd31a627a",
+    "packaged_sha256": "92c9e4b9502e37aec486edb3f4678ad657cf6f2638cd267d7cce302f8fb7b4ea"
+  },
+  "run_stage2_regime_conditions_and_aligned_sota": {
+    "changes": [
+      "Move runtime and filesystem setup to explicit run configuration.",
+      "Load CURE summaries from attributed safe JSON.gz cache instead of executable pickle.",
+      "Rename empirical-FDP/e-CUSUM comparator as adaptation; calculations unchanged.",
+      "Use configured external ProteinGym input and dedicated output directory."
+    ],
+    "source_sha256": "79df992ee8cd252e4d62ce0f22160ba43777348599c10f5a5efcc8248354523d",
+    "packaged_sha256": "aaf93af7041850a2415e4afcc38a37ab1b057365e67df2dcf36ebe7c8b80c01b"
+  },
+  "run_stage2_blind_holdout_confirmation": {
+    "changes": [
+      "Use shared import-safe development helper and signal runtime.",
+      "Make development result directory explicit and read-only; new results remain separate.",
+      "Rename matching comparator labels as adaptations without numerical changes."
+    ],
+    "source_sha256": "e666cf9d228089f2ad0874431ad207328fab0de1e46bcb6d0e3059c7c146a43e",
+    "packaged_sha256": "6e44ccffb7d66b5524e8b81463205a41b9614583a1cd03f7abe3835272bb3da2"
+  },
+  "run_stage3_genetics_2x2_decodability_and_rotated_his7": {
+    "changes": [
+      "Move directory/shard initialization to explicit run; no parent-directory outputs.",
+      "Retain supplied local factorial cache behavior, exposed as --force-all for fresh factorial training.",
+      "Make existing fork-based shared-array dependency explicit for portability across Python defaults.",
+      "Correct narrative scope of mixed-k probes, target-protein fitting and offline replay."
+    ],
+    "source_sha256": "71d87110274a04104fa63f3f84f45ee85de2459c55d1b1bd98cc395bc5b95a08",
+    "packaged_sha256": "9841c7b9a4b90aefb38087eaa7b1465420463671caa87e9c1e46e5139d0c6706"
+  },
+  "run_physical_rf_local_moment_arrival": {
+    "changes": [
+      "Use syntax-corrected v6 source; original v5 unmatched parenthesis already repaired in that source.",
+      "Use shared attributed runtime and core package, explicit output configuration.",
+      "Retain numerical algorithm, schedules, seeds and training parameters."
+    ],
+    "v5_original_sha256": "e0bbde34715f9324a69a8d09b5b6662e5b65d571744ed234a54ecf331f2eb8ef",
+    "source_sha256": "f6786d2acb382d425119c060a4637e1fb44f905ae0f311c5535ff9449db3ee06",
+    "packaged_sha256": "83720126349c36bfb58a495b3ea8666968059248e4d0a209b45a1ad27d6f1ba9"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "status": "Result-record reconstruction; exact training generators absent from supplied source archives.",
+  "training_executed": false,
+  "additional_seeds": 0,
+  "scope": "Fixed-192 RF acquisition and 20-window RF intervention only. This does not alter the independently supplied RF warning, RF grid or physical-arrival generators.",
+  "records": [
+    {
+      "path": "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+      "sha256": "1340db5735f4b3ff77a76731eaf63feabdd6abc957fb4822e3a59017d786f8fd",
+      "bytes": 44946,
+      "rows": 240,
+      "columns": [
+        "seed",
+        "n_low",
+        "n_high",
+        "config_label",
+        "budget",
+        "policy",
+        "g_shear",
+        "test_err_pct",
+        "base_err_pct",
+        "base_err_low_stations_pct",
+        "base_err_high_stations_pct",
+        "base_overconf_err_low_pct",
+        "mean_boundary_score_low",
+        "mean_boundary_score_high",
+        "low_station_query_share_pct"
+      ],
+      "seeds": [
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "policies": [
+        "Global_Count_Gate",
+        "Local_Support_Oracle",
+        "Local_Support_Unsup50"
+      ]
+    },
+    {
+      "path": "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+      "sha256": "b4aba70ba0087266d2d947a0c535eee958ed89483d2fcd92a121c88d6cc77d1d",
+      "bytes": 9241,
+      "rows": 40,
+      "columns": [
+        "seed",
+        "policy",
+        "t_cliff",
+        "t_phcm_trigger",
+        "calm_false_alarm",
+        "phcm_lead_windows",
+        "mission_mean_err_w5_19_pct",
+        "cliff_phase_err_w10_19_pct",
+        "peak_err_pct",
+        "cliff_breached_20pct",
+        "trajectory_json"
+      ],
+      "seeds": [
+        331,
+        332,
+        333,
+        334,
+        335
+      ],
+      "policies": [
+        "Late_Fixed_Schedule_w14__Random",
+        "No_Repair",
+        "PHCM_Triggered__Global_Count_Gate",
+        "PHCM_Triggered__Oracle_Support_Only",
+        "PHCM_Triggered__Pure_Hazard",
+        "PHCM_Triggered__TypiClust_Shared",
+        "PHCM_Triggered__Unsup50_Support_Only",
+        "Reactive_PostCliff_Trigger__Unsup50_Support"
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "archive": "Cliff_NMI_v10_Reproducibility_Code_and_Source_Data.zip",
+      "sha256": "68c7a4bb1e7c1378e70fc5fada741a90560c93654aa769d3f118ade97d2af31b",
+      "matched_records": [
+        {
+          "member": "cliff-repro-v10/data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+          "sha256": "1340db5735f4b3ff77a76731eaf63feabdd6abc957fb4822e3a59017d786f8fd",
+          "byte_identical_to_current": true
+        },
+        {
+          "member": "cliff-repro-v10/data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+          "sha256": "b4aba70ba0087266d2d947a0c535eee958ed89483d2fcd92a121c88d6cc77d1d",
+          "byte_identical_to_current": true
+        }
+      ]
+    },
+    {
+      "archive": "Cliff_NMI_v10.1_Reproducibility_Code_and_Source_Data.zip",
+      "sha256": "c53374308a120c7a178e3325bde520ffc7b07e3099384706c1851c8ebefb9642",
+      "matched_records": [
+        {
+          "member": "cliff-repro-v10.1/data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+          "sha256": "1340db5735f4b3ff77a76731eaf63feabdd6abc957fb4822e3a59017d786f8fd",
+          "byte_identical_to_current": true
+        },
+        {
+          "member": "cliff-repro-v10.1/data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+          "sha256": "b4aba70ba0087266d2d947a0c535eee958ed89483d2fcd92a121c88d6cc77d1d",
+          "byte_identical_to_current": true
+        }
+      ]
+    }
+  ]
+}

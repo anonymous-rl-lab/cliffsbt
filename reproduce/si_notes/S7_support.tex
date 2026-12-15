@@ -1,0 +1,35 @@
+
+\section{Common-stream training-support intervention}\label{sec:s7}
+
+
+\subsection{Equal-size support interventions on a common field}
+The support intervention trains four ExtraTrees ensembles per seed, with five seeds 20261011--20261015. Each ensemble has 240 trees, minimum leaf size two, and a balanced 2,000-example training set. The four supports are depleted, baseline, 5\% random-broad enrichment and 5\% boundary-targeted enrichment. Each arm is drawn independently; the enriched arms allocate 100 of 2,000 examples to the specified region while preserving size and class balance. Thus the arms match training size and class balance while independently sampling their respective support distributions.
+
+All four arms within a seed use the same learner settings, random state, calibration cache and deployment cache. The calibration field contains $5^3$ physical environments with 256 signals each (32,000 observations). Two paths use 21 windows with 2,000 signals per window (84,000 deployment observations). Their six pre-drift, twelve drift and three post-drift windows are evaluated against the protocol-relative risk boundary 0.1998458772, fixed using an independent reference baseline.
+
+Baseline training occupies a restricted physical region; random-broad enrichment expands it, while the targeted arm samples a tube around the previously defined boundary field. Targeted enrichment uses the known experimental risk field to place training examples near that boundary.
+
+Table~\ref{tab:s23} reports all four arms. Both enriched supports remove the ten seed-by-path crossings of the common boundary, so the smaller targeted advantage is established through continuous outcomes. Paths are first averaged within seed for paired inference.
+\input{sections/tables/support_arms.tex}
+
+\subsection{Anchor improvement and subsequent accumulation}
+For method $a$ relative to baseline $b$, the terminal risk improvement decomposes exactly as
+\[
+R_b(T)-R_a(T)=
+\{R_b(0)-R_a(0)\}
++\{[R_b(T)-R_b(0)]-[R_a(T)-R_a(0)]\}.
+\]
+The first term is anchor improvement; the second is reduced net risk accumulation after the anchor. This arithmetic decomposition is useful because a low terminal error can otherwise conceal whether the method mainly starts better or changes subsequent deterioration.
+
+Random-broad enrichment yields mean terminal improvement 0.32110, split into 0.16715 at the anchor and 0.15395 afterwards. Targeted enrichment yields 0.33310, split into 0.17455 and 0.15855 (Table~\ref{tab:s24}). Random-broad therefore obtains 96.4\% of targeted enrichment's mean terminal benefit. Approximately 48\% of each benefit occurs after the anchor. The 96.4\% figure is a ratio of mean benefits, not the mean of seed-specific ratios.
+
+The targeting increment over broad enrichment is 0.01200 in terminal risk, including only 0.00460 in the post-anchor term. The small targeting increment relative to the broad-enrichment benefit motivates measuring deployment-related training support directly. The common-field experiment identifies changes in risk along a shared physical path. \ref{sec:s8} then varies local support in a different neural acquisition design, separating total initial label count from its allocation across regions. This progression connects support restoration on a common field to a controlled test of how local support should guide acquisition.
+\input{sections/tables/support_decomposition.tex}
+
+The five-seed cluster-bootstrap ranges for targeted minus baseline terminal risk and path area are $-0.33310$ with interval $[-0.3683,-0.29045]$ and $-0.23899$ with interval $[-0.27026,-0.20198]$. Targeted minus random-broad contrasts are $-0.01200$ with interval $[-0.02625,-0.00350]$ and $-0.00835$ with interval $[-0.01745,-0.00265]$. All five paired seed directions favour targeting, whose one-sided sign tail is $1/32$. These are small-cluster descriptive intervals and directional evidence.
+
+\subsection{Local risk geometry and the allocation question}
+The fitted local risk-surface gradient norm falls from 1.055517 to 0.005255 and Hessian Frobenius norm from 2.420089 to 0.092255 between baseline and targeted support. The associated sensor-information trace decreases from 155.7854 to 134.7827 as the fitted risk field becomes flatter. Performance is assessed by risk reduction; the gradient, curvature and information trace characterize the accompanying local geometry.
+
+Fixed-budget repair comparisons motivate a conditional allocation question. Broad coverage performs better than strong hazard concentration in the sparse RF field, whereas hazard targeting performs better in the image-domain repair study. Their different learners, supports and label sets motivate varying support explicitly. \ref{sec:s8} tests this relation through station-support variation and fixed-budget protein controls.
+

@@ -1,0 +1,32 @@
+name: Reproduce Generalization Cliffs
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quick-reproduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install tested quick-reproduction dependencies
+        run: python -m pip install ".[reproduce,test]" -c requirements-tested.txt
+      - name: Check the installed distribution and its packaged scope
+        run: |
+          python -m pip check
+          bt-monitor version
+          bt-monitor spec
+      - name: Test the installed core and repository results
+        run: python -m pytest
+      - name: Rebuild and verify current publication results
+        run: python scripts/reproduce.py quick --verify
+      - name: Exercise the method example
+        run: python examples/method_demo.py

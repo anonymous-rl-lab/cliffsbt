@@ -1,0 +1,42 @@
+\par\medskip
+\noindent\begin{minipage}{\linewidth}\captionsetup{type=table}
+
+\caption{\textbf{Matched initial geometry and subsequent physical risk.} A fixed four-class RF classifier follows the prescribed amplifier, phase-noise and AWGN schedule. Five model seeds use the same 2,048 anchor waveforms. For each model, correctly classified anchors with positive projected local probe velocity form the eligible panel. Two class-balanced weight vectors change the distance spread while matching the distance centre and local velocity summaries. Weights and predictions are fixed using only the initial state and $\pm0.05$-window probes, before evaluating the physical path.}\label{tab:s48}
+\textbf{a. Initial matching}\par\smallskip
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.093660\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.127251\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.176746\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.187598\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.158825\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.147973\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.107947\PublicationTableWidth}@{}}\toprule
+Model seed & Eligible anchors & Common mean distance & Common median distance & Narrow distance s.d. & Broad distance s.d. & Velocity KS \\
+\midrule
+2401 & 1079 & 2.258 & 2.280 & 0.700 & 1.177 & 0.0259 \\
+2402 & 1007 & 2.434 & 2.532 & 0.735 & 1.233 & 0.0253 \\
+2403 & 1309 & 2.494 & 2.592 & 0.850 & 1.242 & 0.0249 \\
+2404 & 1031 & 2.396 & 2.437 & 0.744 & 1.232 & 0.0257 \\
+2405 & 1064 & 2.594 & 2.540 & 0.913 & 1.388 & 0.0276 \\
+\bottomrule\end{tabular}\par\end{minipage}
+\begingroup
+\smallskip\par\raggedright Distances and projected velocities use the 48 standardized features. Each cohort gives each class mass $0.25$. The projected velocity mean and second moment are matched within five velocity bins per class. The KS statistic compares the weighted velocity distributions. Effective sample sizes are reported with the complete weights in Source Data.
+\par\endgroup\medskip
+\par\medskip
+\noindent\begin{minipage}{\linewidth}\captionsetup{type=table}\ContinuedFloat
+
+\caption[]{\textbf{Matched initial geometry and subsequent physical risk (continued).} Actual instantaneous errors are evaluated at $t=0,0.1,\ldots,24$ using the original nonlinear signal transformations and frozen models. Predictions are the initial local approximation $\sum_i w_i\mathbf{1}\{d_i-v_i t\le0\}$.}
+\textbf{b. Arrival and transition width}\par\smallskip
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.122519\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.088686\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.163963\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.130827\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.175009\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.141873\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.177123\PublicationTableWidth}@{}}\toprule
+Model seed & Cohort & Predicted $t_{25}$ & Actual $t_{25}$ & Predicted width & Actual width & Curve MAE (pp) \\
+\midrule
+2401 & Narrow & 2.801 & 9.040 & 4.351 & 8.693 & 25.121 \\
+2401 & Broad & 2.224 & 8.823 & 4.797 & 9.151 & 23.379 \\
+2402 & Narrow & 2.547 & 6.098 & 4.363 & 5.793 & 14.810 \\
+2402 & Broad & 2.408 & 6.330 & 4.706 & 7.101 & 17.904 \\
+2403 & Narrow & 2.953 & 8.660 & 4.095 & 6.483 & 27.566 \\
+2403 & Broad & 2.592 & 8.068 & 4.142 & 7.078 & 26.749 \\
+2404 & Narrow & 2.819 & 10.257 & 4.376 & 8.401 & 26.805 \\
+2404 & Broad & 2.366 & 10.070 & 4.407 & 8.357 & 25.663 \\
+2405 & Narrow & 3.086 & 9.717 & 4.760 & 6.792 & 20.454 \\
+2405 & Broad & 2.548 & 9.673 & 5.391 & 7.613 & 21.796 \\
+\bottomrule\end{tabular}\par\end{minipage}
+\begingroup
+\smallskip\par\raggedright Width is $t_{50}-t_{10}$ in physical-schedule windows. Observed crossings use linear interpolation on the specified grid. A dash marks a threshold not reached by 24 windows. Curve MAE averages the absolute prediction error over the complete grid. The primary contrast is the paired broad-minus-narrow actual width across the five model seeds; arrival and curve-approximation analyses are secondary descriptions. The complete distance shapes and future nonlinear responses can differ between weighted cohorts.
+\par\endgroup\medskip
+

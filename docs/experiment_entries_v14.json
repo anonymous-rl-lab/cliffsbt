@@ -1,0 +1,45 @@
+{
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v14",
+  "entries": [
+    {
+      "id": "his7_gate_occupancy_factorial",
+      "script": "scripts/run_v14_his7_factorial.py",
+      "default_arguments": [],
+      "scope": "Explicit complete matched training follow-up: 2 totals x 10 previously studied seeds x 5 rotations x 4 policies; all outcomes retained, not independent assay confirmation",
+      "inputs": [
+        "data/v9/inputs/his7/benchmark_arrays.npz",
+        "scripts/run_v10_upgrades.py",
+        "experiments/reproduction/_impl/run_stage3_genetics_2x2_decodability_and_rotated_his7.py"
+      ],
+      "command_run": "python scripts/run_v14_his7_factorial.py --run --verify --output-dir outputs/his7_factorial",
+      "documentation": "data/v14/his7_factorial/README.md"
+    },
+    {
+      "id": "his7_factorial_analysis",
+      "script": "scripts/derive_v14_his7_factorial.py",
+      "default_arguments": [],
+      "scope": "Reconstruct all four policy means, ten planned paired contrasts with complete BH/Holm corrections, queries and update statistics; no training",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json",
+        "data/v14/his7_factorial/cases/",
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv"
+      ],
+      "command_run": "python scripts/derive_v14_his7_factorial.py --output-dir outputs/his7_factorial_analysis",
+      "documentation": "data/v14/his7_factorial/README.md"
+    },
+    {
+      "id": "physical_arrival_root_audit",
+      "script": "scripts/run_v14_arrival_root_audit.py",
+      "default_arguments": [],
+      "scope": "Explicit original five-seed six-schedule model replay and dense-grid first-root check using actual predictor inputs; all curves and numerical source differences retained",
+      "inputs": [
+        "experiments/reproduction/_impl/run_physical_rf_local_moment_arrival.py",
+        "data/v5/physical_rf_local_moment_arrival.csv"
+      ],
+      "command_run": "python scripts/run_v14_arrival_root_audit.py --run --output-dir outputs/arrival_root_audit",
+      "documentation": "docs/v14_arrival_root_audit.md"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+timing_phase,relation,n_seed_windows,n_distinct_seeds,rounded_difference_sum_pp,share_of_75_seed_windows_pct
+after_both_first_departures,equal,44,5,0.0,58.666666666666664
+after_phcm_only_first_departure,phcm_lower,8,4,101.956,10.666666666666666
+after_reactive_only_first_departure,reactive_lower,1,1,-19.141,1.3333333333333333
+before_either_first_departure,equal,22,5,0.0,29.333333333333332

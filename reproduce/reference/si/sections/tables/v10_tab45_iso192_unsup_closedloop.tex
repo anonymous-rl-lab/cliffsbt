@@ -1,0 +1,59 @@
+\begin{table}[!htbp]\centering\normalsize
+\caption{\textbf{RF support-allocation comparisons and warning-triggered intervention.} All panels use five independent training seeds (331--335). Panel a averages query budgets $B\in\{32,64,128,256\}$ within each seed; total initial labels are 192 across 16 stations. Panel b averages 20 support-budget design cells within each seed. The 66-dimensional partition includes station context; the 50-dimensional partition masks its 16 one-hot station coordinates while retaining waveform and operating features. The predictive model retains its full inputs. Panel c uses the existing 20-window deployment replay with $B=96$. Panel d describes query composition in the eight-empty-station condition of panel a, averaging the same four budgets within each seed. Uncertainty is seed-level s.d. or a paired 95\% $t$ interval as indicated; reported $p$ values are nominal.}\label{tab:s45}
+\textbf{a. Fixed initial total: eight stations at each label count}\par\smallskip
+\setlength{\tabcolsep}{3.2pt}\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.100474\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.189155\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.178687\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.191580\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.233838\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.106266\PublicationTableWidth}@{}}
+\toprule
+Label split & \parbox[t]{\linewidth}{\raggedleft Count policy\\error (\%)} & \parbox[t]{\linewidth}{\raggedleft Known-cell\\error (\%)} & \parbox[t]{\linewidth}{\raggedleft Masked-50D\\error (\%)} & \parbox[t]{\linewidth}{\raggedleft Count minus known-cell\\gain [95\% CI], pp} & $p$ \\
+\midrule
+(0,\allowbreak 24) & 13.828 $\pm$ 1.210 & 8.773 $\pm$ 0.365 & 9.594 $\pm$ 1.458 & $+5.055\;\allowbreak[3.649,\allowbreak 6.461]$ & $5.66\!\times\!10^{-4}$ \\
+(4,\allowbreak 20) & 7.383 $\pm$ 0.632 & 6.263 $\pm$ 0.317 & 6.818 $\pm$ 0.933 & $+1.120\;\allowbreak[0.184,\allowbreak 2.056]$ & 0.0294 \\
+(8,\allowbreak 16) & 6.297 $\pm$ 0.342 & 6.081 $\pm$ 0.437 & 6.169 $\pm$ 0.274 & $+0.216\;\allowbreak[-0.065,\allowbreak 0.497]$ & 0.0999 \\
+(12,\allowbreak 12) & 5.807 $\pm$ 0.400 & 5.807 $\pm$ 0.400 & 5.766 $\pm$ 0.496 & $+0.000\;\allowbreak[0.000,\allowbreak 0.000]$ & \textit{identity} \\
+\bottomrule\end{tabular}
+\medskip\par\textbf{b. Confirmation across support and query budgets}\par\smallskip
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.323151\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.175211\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.056749\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.219654\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.225235\PublicationTableWidth}@{}}
+\toprule
+Policy & \parbox[t]{\linewidth}{\raggedleft Error (\%)\\mean $\pm$ s.d.} & ARI & \parbox[t]{\linewidth}{\raggedleft Fixed mix minus policy\\gain [95\% CI], pp} & \parbox[t]{\linewidth}{\raggedleft TypiClust minus policy\\gain [95\% CI], pp} \\
+\midrule
+Known-cell support & 9.359 $\pm$ 0.165 & --- & $+4.42\;\allowbreak[3.52,\allowbreak 5.32]$ & $+2.14\;\allowbreak[1.70,\allowbreak 2.58]$ \\
+Context-inclusive clustering (66D) & 9.372 $\pm$ 0.175 & 0.984 & $+4.41\;\allowbreak[3.48,\allowbreak 5.34]$ & $+2.13\;\allowbreak[1.62,\allowbreak 2.64]$ \\
+Station-context-masked partition (50D) & 9.778 $\pm$ 0.528 & 0.968 & $+4.01\;\allowbreak[2.45,\allowbreak 5.56]$ & $+1.72\;\allowbreak[0.88,\allowbreak 2.57]$ \\
+Full gate & 9.657 $\pm$ 0.118 & --- & --- & --- \\
+Binary empty-cell gate & 9.793 $\pm$ 0.092 & --- & --- & --- \\
+TypiClust, shared classifier & 11.500 $\pm$ 0.292 & --- & --- & --- \\
+Fixed 1:1 objective weight & 13.783 $\pm$ 0.781 & --- & --- & --- \\
+\bottomrule\end{tabular}
+\end{table}\begin{table}[!htbp]\ContinuedFloat\centering\normalsize
+\caption[]{\textbf{RF support-allocation comparisons and warning-triggered intervention (continued).} Panels c and d retain the independent-seed inference unit described above.}
+\textbf{c. Warning-triggered deployment replay}\par\smallskip
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.265206\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.189088\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.189088\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.170751\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.185867\PublicationTableWidth}@{}}
+\toprule
+Policy & \parbox[t]{\linewidth}{\raggedleft Mean error\\windows 6--20 (\%)} & \parbox[t]{\linewidth}{\raggedleft Mean error\\windows 11--20 (\%)} & \parbox[t]{\linewidth}{\raggedleft Mean individual\\peak (\%)} & \parbox[t]{\linewidth}{\raggedleft Seeds exceeding\\20\% error} \\
+\midrule
+No repair & 32.09 $\pm$ 1.15 & 44.97 & 65.47 & 5/5 \\
+Fixed schedule (window 14) + random & 22.11 $\pm$ 1.59 & 29.99 & 42.73 & 5/5 \\
+PHCM alarm + boundary sampling & 17.86 $\pm$ 1.33 & 23.96 & 35.86 & 5/5 \\
+PHCM alarm + count-driven policy & 13.19 $\pm$ 1.42 & 17.06 & 25.31 & 5/5 \\
+Reactive trigger + masked-50D support & 9.67 $\pm$ 1.56 & 11.34 & 21.88 & 5/5 \\
+PHCM alarm + TypiClust & 9.89 $\pm$ 2.47 & 12.24 & 19.84 & 2/5 \\
+PHCM alarm + masked-50D support & 8.57 $\pm$ 2.32 & 10.34 & 17.42 & 2/5 \\
+PHCM alarm + known-cell support & 7.66 $\pm$ 1.69 & 8.96 & 15.94 & 1/5 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Windows are numbered from 1. The PHCM alarm leads the unmitigated 20\% crossing by 1.4 windows on average; individual leads are $1,-1,2,3,2$. Alarm plus masked-50D support differs from alarm plus TypiClust by $1.318$ pp (95\% CI $[-2.703,5.338]$, $p=0.414$) and from reactive masked-50D support by $1.104$ pp ($[-0.593,2.801]$, $p=0.145$). These comparisons estimate mitigation on this replay; they do not establish universal prevention or an isolated significant benefit of earlier triggering.
+\medskip\par\centering\textbf{d. Query composition with eight initially empty stations}\par\smallskip
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.344817\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.167656\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.243819\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.243708\PublicationTableWidth}@{}}
+\toprule
+Policy & \parbox[t]{\linewidth}{\raggedleft Boundary\\weight $g$} & \parbox[t]{\linewidth}{\raggedleft Queries in initially empty\\stations (\%): mean $\pm$ s.d.} & \parbox[t]{\linewidth}{\raggedleft Post-update error (\%)\\mean $\pm$ s.d.} \\
+\midrule
+Count-driven policy & 0.339 & 95.488 $\pm$ 1.142 & 13.828 $\pm$ 1.210 \\
+Known-cell local support & 0.000 & 96.582 $\pm$ 0.000 & 8.773 $\pm$ 0.365 \\
+Station-context-masked support (50D) & 0.000 & 95.352 $\pm$ 1.097 & 9.594 $\pm$ 1.458 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Query share is the fraction of acquired labels drawn from the eight stations with zero initial labels. The known-cell minus count-driven share difference is $+1.094$ pp (paired 95\% CI $[-0.324,2.511]$, $p=0.0989$). Both policies place more than 95\% of their queries in those stations. Regional query share alone therefore does not isolate how within-region choices or the objective's two support-dependent components produce the error difference; the count-to-local comparison changes both $g$ and the occupancy prior.
+% v13 support update panel
+\smallskip\par\raggedright At $B=32$, every policy sends 100\% of queries to initially empty stations in all five seeds. The known-cell policy's error reduction relative to the count policy is $7.052$ pp (95\% CI $[4.057,10.047]$). Equal regional query shares do not imply identical queried examples. In the timing-only deployment comparison, the PHCM and reactive trajectories have equal error in 66 of 75 seed--window cells; PHCM has lower error in 8 and reactive triggering in 1. The differing windows lie between the two updates' first observable departures from the unrepaired trajectory. Windows remain repeated observations within five seeds, not independent replicates. These are post hoc summaries of the same records.
+\end{table}

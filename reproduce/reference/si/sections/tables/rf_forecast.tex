@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\caption{Disjoint-object raw-softmax RF forecasting on the same FastMLP48 classifier. Entries give mean RMSE (Pearson $r$) across five seeds. All regimes predict $R_{t+3}-R_t$ with ridge penalty $\alpha=10$; every fitted comparator in the source table is retained.}\label{tab:s14}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.417262\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.186521\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.195406\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.200811\PublicationTableWidth}@{}}
+\toprule
+Readout & Homogeneous drift & Subpopulation shear & 16QAM PA + jitter \\
+\midrule
+ATC-NE, three-lag readout & 0.1495 (0.343) & 0.0746 (0.495) & 0.0723 (0.350) \\
+ATC-MC, three-lag readout & 0.1458 (0.384) & 0.0714 (0.533) & 0.0709 (0.418) \\
+DoC, three-lag readout & 0.1249 (0.616) & 0.0725 (0.515) & 0.0777 (0.280) \\
+FDP-selector adaptation, three-lag readout & 0.1510 (0.290) & 0.0839 (0.267) & 0.0780 (0.226) \\
+BH soft-risk adaptation, three-lag readout & 0.1249 (0.611) & 0.0677 (0.582) & 0.0660 (0.467) \\
+L1: static summaries & 0.1390 (0.463) & 0.0697 (0.560) & 0.0698 (0.520) \\
+L2: mean and dispersion dynamics & 0.1079 (0.739) & 0.0644 (0.656) & 0.0695 (0.513) \\
+L3: lower-tail quantile dynamics & 0.0983 (0.786) & 0.0575 (0.739) & 0.0496 (0.762) \\
+L4: tail dynamics plus OT-PHCM & 0.0971 (0.792) & 0.0575 (0.739) & 0.0474 (0.780) \\
+OT-PHCM, one-scalar readout & 0.1415 (0.460) & 0.0752 (0.469) & 0.0646 (0.581) \\
+Raw Q10 motion, one-scalar readout & 0.1341 (0.457) & 0.0712 (0.598) & 0.0793 (0.233) \\
+\bottomrule\end{tabular}
+\end{table}

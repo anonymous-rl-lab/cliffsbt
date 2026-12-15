@@ -1,0 +1,17 @@
+{\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{p{49mm}rrrr}
+\caption{Complete-coverage fixed monitors and the frozen two-monitor diagnostic. All methods in panel a use zero target labels during deployment and cover the same eight held-out environments with five model seeds per environment. In H5, two seeds have no realised confirmation controls; their recall is retained but false-alarm rate and $J$ are undefined. Means use three estimable H5 seeds and five in each other held-out environment (38/40 $J$ records). Each environment has equal weight. The diagnostic selects stratified PHCM when $\max(\Gamma_{\rm int}/1.25,\Gamma_{\rm strat}/1.75)\ge1$ and raw Q10 motion otherwise. Its constants and choice set are unchanged. Warning thresholds use the environment-specific labelled calibration paths. The last column is the diagnostic-minus-comparator difference with a descriptive 95\% Student interval over four paired task-family means (AAV2, cgreGFP, RF and spatial vision; $df=3$). These intervals do not establish population-wide transfer.}\label{tab:s36}\\
+\toprule
+\textbf{a.} Strategy & Mean $J$ & Timely & FA & $\Delta J$ [95\% interval]\\
+\midrule\endfirsthead
+\toprule Strategy & Mean $J$ & Timely & FA & $\Delta J$ [95\% interval]\\\midrule\endhead
+Frozen two-monitor diagnostic & 0.453 & 0.554 & 0.099 & --- \\
+Global PHCM & 0.377 & 0.470 & 0.045 & +0.076 [-0.204, +0.357] \\
+Stratified PHCM & 0.330 & 0.489 & 0.111 & +0.123 [-0.367, +0.613] \\
+Normalized Q10 motion & 0.350 & 0.470 & 0.082 & +0.103 [-0.046, +0.252] \\
+Raw Q10 motion & 0.362 & 0.467 & 0.104 & +0.091 [+0.008, +0.174] \\
+Class-normalized Q15 motion & 0.310 & 0.432 & 0.076 & +0.143 [-0.126, +0.412] \\
+ATC-NE & 0.199 & 0.396 & 0.148 & +0.254 [-0.283, +0.792] \\
+DoC & 0.169 & 0.358 & 0.142 & +0.284 [-0.106, +0.675] \\
+FDP/e-CUSUM adaptation & -0.023 & 0.059 & 0.032 & +0.476 [-0.313, +1.265] \\
+\bottomrule\end{longtable}}

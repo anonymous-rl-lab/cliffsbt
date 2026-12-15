@@ -1,0 +1,22 @@
+{
+  "configs": 7,
+  "subset_formula_checks": 896,
+  "marginal_formula_checks": 3136,
+  "diminishing_return_checks": 35721,
+  "max_normalized_formula_abs_error": 2.7755575615628914e-16,
+  "max_marginal_abs_error": 3.0184188481996443e-16,
+  "max_diminishing_return_violation": 4.440892098500626e-16,
+  "max_greedy_gain_gap": 0.0,
+  "minimum_greedy_to_exact_optimum_ratio": 1.0,
+  "tie_case": {
+    "classification_error": 0.5,
+    "tie_conservative_margin_risk": 0.75,
+    "correct_tie_mass": 0.25
+  },
+  "training_performed": false,
+  "absolute_check_tolerance": 2e-14,
+  "source_sha256": {
+    "src/bt_monitor/phase_space.py": "5ce79bffe62b27954b8d7413df6bb44038d10e88188cef763769b9041dcc49e8",
+    "examples/check_selection_objective.py": "254890e4cb42fd83acfce6e5301da7e8475d3e847f7a225dae7d037da50ab7d1"
+  }
+}

@@ -1,0 +1,13 @@
+comparator,target,endpoint,n_units,mean_gain_pp,sd_gain_pp,ci95_low,ci95_high,nominal_p,wins,ties,losses,identity
+Late_Fixed_Schedule_w14__Random,PHCM_Triggered__Unsup50_Support_Only,mean_error_windows_6_to_20,5,13.5416666667,2.71988970764,10.1644775376,16.9188557957,0.000370442910411,5,0,0,False
+No_Repair,PHCM_Triggered__Unsup50_Support_Only,mean_error_windows_6_to_20,5,23.5260416667,2.76278642385,20.0955892295,26.9564941039,4.48188939453e-05,5,0,0,False
+PHCM_Triggered__Global_Count_Gate,PHCM_Triggered__Unsup50_Support_Only,mean_error_windows_6_to_20,5,4.625,2.36854649063,1.68406109451,7.56593890549,0.0120026567719,5,0,0,False
+PHCM_Triggered__Pure_Hazard,PHCM_Triggered__Unsup50_Support_Only,mean_error_windows_6_to_20,5,9.296875,2.54536477463,6.13638719704,12.457362803,0.00122365181062,5,0,0,False
+PHCM_Triggered__TypiClust_Shared,PHCM_Triggered__Unsup50_Support_Only,mean_error_windows_6_to_20,5,1.31770833333,3.23790191159,-2.7026779,5.33809456667,0.414298537982,4,0,1,False
+Reactive_PostCliff_Trigger__Unsup50_Support,PHCM_Triggered__Unsup50_Support_Only,mean_error_windows_6_to_20,5,1.10416666667,1.36657972602,-0.592666179808,2.80099951314,0.145103996419,4,0,1,False
+Late_Fixed_Schedule_w14__Random,PHCM_Triggered__Oracle_Support_Only,mean_error_windows_6_to_20,5,14.453125,1.83117548791,12.1794203223,16.7268296777,6.05404405754e-05,5,0,0,False
+No_Repair,PHCM_Triggered__Oracle_Support_Only,mean_error_windows_6_to_20,5,24.4375,1.35223720715,22.7584757428,26.1165242572,2.24091157456e-06,5,0,0,False
+PHCM_Triggered__Global_Count_Gate,PHCM_Triggered__Oracle_Support_Only,mean_error_windows_6_to_20,5,5.53645833333,1.44989186319,3.73617980553,7.33673686114,0.00103257309095,5,0,0,False
+PHCM_Triggered__Pure_Hazard,PHCM_Triggered__Oracle_Support_Only,mean_error_windows_6_to_20,5,10.2083333333,1.60921907956,8.21022393703,12.2064427296,0.000143416276456,5,0,0,False
+PHCM_Triggered__TypiClust_Shared,PHCM_Triggered__Oracle_Support_Only,mean_error_windows_6_to_20,5,2.22916666667,1.8242740482,-0.0359687418459,4.49430207518,0.0523157091053,5,0,0,False
+Reactive_PostCliff_Trigger__Unsup50_Support,PHCM_Triggered__Oracle_Support_Only,mean_error_windows_6_to_20,5,2.015625,2.13990572364,-0.641418896597,4.6726688966,0.102930351907,4,0,1,False

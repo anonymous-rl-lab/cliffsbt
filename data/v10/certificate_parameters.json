@@ -1,0 +1,37 @@
+{
+  "role": "deterministic illustration of conditional discrepancy radii, not an empirical coverage experiment",
+  "bound_target": "absolute discrepancy |Delta R - empirical PHCM|",
+  "one_sided_conversion": "Delta R <= min(1, empirical PHCM + discrepancy radius)",
+  "batch_sizes": [
+    256,
+    512,
+    2048,
+    8192,
+    32768,
+    131072
+  ],
+  "horizons": [
+    1.0,
+    3.0
+  ],
+  "small_ball_constants": [
+    0.8,
+    1.0,
+    1.5
+  ],
+  "delta": 0.35,
+  "ramp_epsilon": 0.01,
+  "prev_error_cap": 0.015,
+  "curr_error_cap": 0.02,
+  "crossover_l1_cap": 0.004,
+  "jump_cap": 0.01,
+  "remainder_cap": 0.008,
+  "small_ball_radius": 0.35,
+  "alpha_prev": 0.025,
+  "alpha_curr": 0.025,
+  "alpha_caps": 0.0,
+  "alpha_risk": 0.05,
+  "grid_construction": "u_i=(i+0.5)/N; m_prev=clip(0.06+0.80*u_i,0,1); m_curr=clip(m_prev-0.025/H,0,1)",
+  "interpretation": "Caps and small-ball constants are stipulated inputs. Deterministic arrays illustrate the formula's dependence on N, H and L_Z. No universal sample-size threshold or coverage frequency is inferred.",
+  "rate": "The W1-DKW sampling contribution is O(N^-1/4) through the square-root tube when its interior optimizer is feasible. Fixed structural caps need not vanish as N grows."
+}

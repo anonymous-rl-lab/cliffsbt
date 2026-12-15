@@ -1,0 +1,41 @@
+environment,seed,environment_id,environment_label,split,task_family,pre_gamma_int,pre_gamma_strat,pre_composite_idx,n_event,n_control,n_valid,gamma_recomputed,selected_method,youden_J,timely_rate,fa_rate,method,method_label,deployment_label_fraction
+cgreGFP_Holdout_Uniform_Shear_LowJitter,51,H1,cgreGFP uniform,held_out,cgreGFP,0.4107,1.3009,0.7434,19,21,1,0.743371428571,q10_raw,0.230576441103,0.421052631579,0.190476190476,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,51,H2,cgreGFP pocket + jitter,held_out,cgreGFP,2.3103,1.3424,1.8482,20,20,1,1.84824,phcm_stratified,0.2,0.2,0,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_Uniform_Shear_LowJitter,53,H1,cgreGFP uniform,held_out,cgreGFP,0.4258,1.4135,0.8077,19,21,1,0.807714285714,q10_raw,0.172932330827,0.315789473684,0.142857142857,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,53,H2,cgreGFP pocket + jitter,held_out,cgreGFP,2.0666,1.4327,1.6533,18,22,1,1.65328,phcm_stratified,0,0,0,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_Uniform_Shear_LowJitter,59,H1,cgreGFP uniform,held_out,cgreGFP,0.4123,1.156,0.6605,20,20,1,0.660571428571,q10_raw,0.05,0.05,0,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,59,H2,cgreGFP pocket + jitter,held_out,cgreGFP,2.4256,1.4309,1.9405,19,21,1,1.94048,phcm_stratified,0,0,0,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_Uniform_Shear_LowJitter,61,H1,cgreGFP uniform,held_out,cgreGFP,0.4629,1.2425,0.71,20,20,1,0.71,q10_raw,0.1,0.25,0.15,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,61,H2,cgreGFP pocket + jitter,held_out,cgreGFP,2.4571,1.5901,1.9657,20,20,1,1.96568,phcm_stratified,0.15,0.15,0,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_Uniform_Shear_LowJitter,67,H1,cgreGFP uniform,held_out,cgreGFP,0.4096,1.1314,0.6465,20,20,1,0.646514285714,q10_raw,0.15,0.25,0.1,gamma_frozen,Frozen two-monitor diagnostic,0
+cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,67,H2,cgreGFP pocket + jitter,held_out,cgreGFP,2.3263,1.3424,1.861,20,20,1,1.86104,phcm_stratified,0.1,0.1,0,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,51,H3,AAV2 uniform,held_out,AAV2,0.6054,1.4343,0.8196,13,27,1,0.8196,q10_raw,0.153846153846,0.153846153846,0,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,51,H4,AAV2 pocket + jitter,held_out,AAV2,3.2622,1.4862,2.6098,16,24,1,2.60976,phcm_stratified,-0.0416666666667,0,0.0416666666667,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,53,H3,AAV2 uniform,held_out,AAV2,0.6393,1.5059,0.8605,14,26,1,0.860514285714,q10_raw,-0.115384615385,0,0.115384615385,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,53,H4,AAV2 pocket + jitter,held_out,AAV2,3.3895,1.4983,2.7116,7,33,1,2.7116,phcm_stratified,0,0,0,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,59,H3,AAV2 uniform,held_out,AAV2,0.5955,1.5299,0.8742,10,30,1,0.874228571429,q10_raw,0.0333333333333,0.1,0.0666666666667,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,59,H4,AAV2 pocket + jitter,held_out,AAV2,3.3812,1.6314,2.705,10,30,1,2.70496,phcm_stratified,-0.166666666667,0,0.166666666667,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,61,H3,AAV2 uniform,held_out,AAV2,0.5894,1.3124,0.75,16,24,1,0.749942857143,q10_raw,-0.0833333333333,0,0.0833333333333,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,61,H4,AAV2 pocket + jitter,held_out,AAV2,3.0841,1.6983,2.4673,11,29,1,2.46728,phcm_stratified,0.0909090909091,0.0909090909091,0,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,67,H3,AAV2 uniform,held_out,AAV2,0.6056,1.516,0.8663,17,23,1,0.866285714286,q10_raw,0.0306905370844,0.117647058824,0.0869565217391,gamma_frozen,Frozen two-monitor diagnostic,0
+AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,67,H4,AAV2 pocket + jitter,held_out,AAV2,3.1977,1.7785,2.5582,16,24,1,2.55816,phcm_stratified,0,0,0,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_Pure_AWGN_FloorRise,2301,H5,RF AWGN rise,held_out,RF,0.4833,1.2252,0.7001,20,0,0,0.700114285714,q10_raw,,1,,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_Pure_AWGN_FloorRise,2302,H5,RF AWGN rise,held_out,RF,0.5296,1.1843,0.6767,17,3,1,0.676742857143,q10_raw,0.941176470588,0.941176470588,0,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_Pure_AWGN_FloorRise,2303,H5,RF AWGN rise,held_out,RF,0.5887,1.1665,0.6666,11,9,1,0.666571428571,q10_raw,0.666666666667,1,0.333333333333,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_Pure_AWGN_FloorRise,2304,H5,RF AWGN rise,held_out,RF,0.6199,1.1701,0.6686,10,10,1,0.668628571429,q10_raw,0.8,1,0.2,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_Pure_AWGN_FloorRise,2305,H5,RF AWGN rise,held_out,RF,0.5593,1.2534,0.7162,20,0,0,0.716228571429,q10_raw,,1,,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,2301,H6,RF phase + fading,held_out,RF,3.368,1.1538,2.6944,10,10,1,2.6944,phcm_stratified,0.9,1,0.1,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,2302,H6,RF phase + fading,held_out,RF,3.1829,1.2289,2.5464,10,10,1,2.54632,phcm_stratified,0.6,1,0.4,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,2303,H6,RF phase + fading,held_out,RF,3.5721,1.3557,2.8577,10,10,1,2.85768,phcm_stratified,0.7,1,0.3,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,2304,H6,RF phase + fading,held_out,RF,3.2909,1.2893,2.6327,10,10,1,2.63272,phcm_stratified,0.9,1,0.1,gamma_frozen,Frozen two-monitor diagnostic,0
+RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,2305,H6,RF phase + fading,held_out,RF,3.211,1.1481,2.5688,10,10,1,2.5688,phcm_stratified,0.7,1,0.3,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_Uniform_SpatialBlur,5101,H7,Vision spatial blur,held_out,Vision,0.3913,1.1355,0.6488,16,16,1,0.648857142857,q10_raw,0.6875,1,0.3125,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,5101,H8,Vision contrast + occlusion,held_out,Vision,4.9995,1.1056,3.9996,16,16,1,3.9996,phcm_stratified,1,1,0,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_Uniform_SpatialBlur,5102,H7,Vision spatial blur,held_out,Vision,0.4104,1.1389,0.6508,16,16,1,0.6508,q10_raw,0.875,1,0.125,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,5102,H8,Vision contrast + occlusion,held_out,Vision,3.3491,1.1228,2.6793,16,16,1,2.67928,phcm_stratified,1,1,0,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_Uniform_SpatialBlur,5103,H7,Vision spatial blur,held_out,Vision,0.4194,1.1389,0.6508,16,16,1,0.6508,q10_raw,0.8125,1,0.1875,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,5103,H8,Vision contrast + occlusion,held_out,Vision,4.5266,1.1337,3.6213,16,16,1,3.62128,phcm_stratified,1,1,0,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_Uniform_SpatialBlur,5104,H7,Vision spatial blur,held_out,Vision,0.4598,1.062,0.6068,16,16,1,0.606857142857,q10_raw,0.9375,1,0.0625,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,5104,H8,Vision contrast + occlusion,held_out,Vision,2.8087,1.1304,2.2469,16,16,1,2.24696,phcm_stratified,1,1,0,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_Uniform_SpatialBlur,5105,H7,Vision spatial blur,held_out,Vision,0.4326,1.0437,0.5964,15,17,1,0.5964,q10_raw,0.941176470588,1,0.0588235294118,gamma_frozen,Frozen two-monitor diagnostic,0
+Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,5105,H8,Vision contrast + occlusion,held_out,Vision,3.6907,1.1643,2.9525,16,16,1,2.95256,phcm_stratified,1,1,0,gamma_frozen,Frozen two-monitor diagnostic,0

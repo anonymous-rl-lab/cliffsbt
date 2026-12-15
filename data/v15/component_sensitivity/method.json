@@ -1,0 +1,18 @@
+{
+  "analysis": "Sensitivity added after the primary matched factorial analysis",
+  "unit": "model seed; five rotations averaged before inference",
+  "n_seeds": 10,
+  "complete_family_size": 10,
+  "sign_patterns": 1024,
+  "statistic": "absolute mean paired difference",
+  "alternative": "two-sided",
+  "adjustment": "Holm over all ten comparisons",
+  "condition": "Symmetry of independent seed differences under the null",
+  "primary_analysis": "Prespecified paired t tests with complete-family Holm adjustment",
+  "interpretation": "Sensitivity analysis; not randomized treatment assignment",
+  "training_performed": false,
+  "sources": [
+    "data/v14/his7_factorial/primary_component_seed_differences.csv",
+    "data/v14/his7_factorial/primary_component_contrasts.csv"
+  ]
+}

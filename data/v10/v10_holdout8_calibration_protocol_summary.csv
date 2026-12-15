@@ -1,0 +1,13 @@
+m_std,Labelled_Cal_Mean_J,Zero_Cliff_ControlOnly_Mean_J
+atc_ne,0.2691,0.1894
+doc,0.2279,0.1912
+gamma_global_vs_q10,0.491,
+gamma_strat_vs_q10,0.4629,
+global_phcm,0.4304,0.3756
+q10_norm,0.3879,0.3386
+q10_raw,0.372,0.3285
+q15_cstrat,0.3581,0.3134
+strat_phcm,0.3978,0.3385
+supervised_calJ_strat_vs_q10,0.4835,
+zero_cliff_gamma_global_vs_q10,,0.428
+zero_cliff_gamma_strat_vs_q10,,0.3995

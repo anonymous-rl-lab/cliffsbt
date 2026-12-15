@@ -1,0 +1,112 @@
+[
+  {
+    "seed": 2401,
+    "n_eligible": 1079,
+    "class_eligible_counts": [
+      288,
+      310,
+      229,
+      252
+    ],
+    "distance_mean_relative_difference": 1.966358582728109e-16,
+    "distance_median_relative_difference": 0.09835363574302965,
+    "distance_sd_ratio_broad_over_narrow": 1.681994481033414,
+    "velocity_ks": 0.025036114112787833,
+    "velocity_classwise_ks": [
+      0.06525721784199934,
+      0.04736001832950232,
+      0.043341303652071186,
+      0.05359791261673946
+    ],
+    "minimum_ess_fraction": 0.2615109935791557,
+    "maximum_constraint_residual": 6.661338147750939e-16
+  },
+  {
+    "seed": 2402,
+    "n_eligible": 1007,
+    "class_eligible_counts": [
+      230,
+      310,
+      237,
+      230
+    ],
+    "distance_mean_relative_difference": 0.0,
+    "distance_median_relative_difference": 0.011226953488265749,
+    "distance_sd_ratio_broad_over_narrow": 1.6821029213448289,
+    "velocity_ks": 0.024938601461068355,
+    "velocity_classwise_ks": [
+      0.056590161794601745,
+      0.04793787809235939,
+      0.050632911392405444,
+      0.058011027688304795
+    ],
+    "minimum_ess_fraction": 0.2630289247221534,
+    "maximum_constraint_residual": 4.440892098500626e-16
+  },
+  {
+    "seed": 2403,
+    "n_eligible": 1309,
+    "class_eligible_counts": [
+      340,
+      322,
+      285,
+      362
+    ],
+    "distance_mean_relative_difference": 1.7808916216246028e-16,
+    "distance_median_relative_difference": 0.13773204171956602,
+    "distance_sd_ratio_broad_over_narrow": 1.462512366183617,
+    "velocity_ks": 0.025864582928323387,
+    "velocity_classwise_ks": [
+      0.0469201027323668,
+      0.037240323573250994,
+      0.04517564591216039,
+      0.034755795195264394
+    ],
+    "minimum_ess_fraction": 0.2587728062691993,
+    "maximum_constraint_residual": 1.1102230246251565e-15
+  },
+  {
+    "seed": 2404,
+    "n_eligible": 1031,
+    "class_eligible_counts": [
+      205,
+      269,
+      307,
+      250
+    ],
+    "distance_mean_relative_difference": 1.8532125632656932e-16,
+    "distance_median_relative_difference": 0.014656324846338959,
+    "distance_sd_ratio_broad_over_narrow": 1.657296002773816,
+    "velocity_ks": 0.02560882577400936,
+    "velocity_classwise_ks": [
+      0.04818395820438531,
+      0.04107839245412692,
+      0.05238834248376556,
+      0.04337619178181405
+    ],
+    "minimum_ess_fraction": 0.25859301134927926,
+    "maximum_constraint_residual": 3.3306690738754696e-16
+  },
+  {
+    "seed": 2405,
+    "n_eligible": 1064,
+    "class_eligible_counts": [
+      211,
+      312,
+      237,
+      304
+    ],
+    "distance_mean_relative_difference": 0.0,
+    "distance_median_relative_difference": 0.00018123832173020459,
+    "distance_sd_ratio_broad_over_narrow": 1.5205028613180496,
+    "velocity_ks": 0.027504889729037696,
+    "velocity_classwise_ks": [
+      0.0479133760097718,
+      0.034921154149110484,
+      0.04722506425912701,
+      0.039317114460539426
+    ],
+    "minimum_ess_fraction": 0.2570407961656948,
+    "maximum_constraint_residual": 5.551115123125783e-16
+  }
+]

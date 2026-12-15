@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\caption{Dynamic endpoints for all five standard RF recipes (the same ten paired seed identifiers per recipe). Accuracy is the seed mean; other endpoints are mean $\pm$ seed s.d. Calm and 10--90\% rise duration use the reported protocol evaluation steps.}\label{tab:s3}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{14}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.319466\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.049438\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.079428\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.103327\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.114318\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.114563\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.114563\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.104897\PublicationTableWidth}@{}}
+\toprule
+Recipe & $n$ & Acc. (\%) & Calm & Err $w_5$ (\%) & 1-step (pp) & 2-step (pp) & Duration \\
+\midrule
+Focal, $\gamma=3$ & 10 & 100.00 & $4.70\pm 0.95$ & $3.72\pm 2.28$ & $16.61\pm 3.58$ & $30.50\pm 6.95$ & $7.43\pm 1.51$ \\
+Cross-entropy & 10 & 99.96 & $4.70\pm 0.48$ & $3.00\pm 0.91$ & $17.28\pm 1.80$ & $29.44\pm 2.22$ & $7.46\pm 0.37$ \\
+Label smoothing 0.15 & 10 & 100.00 & $5.20\pm 0.42$ & $2.00\pm 0.70$ & $16.94\pm 1.44$ & $30.89\pm 2.15$ & $6.64\pm 0.61$ \\
+SN + smoothing 0.15 & 10 & 99.64 & $4.90\pm 0.32$ & $3.06\pm 0.71$ & $16.22\pm 1.75$ & $29.67\pm 3.52$ & $7.70\pm 0.99$ \\
+SN + cosine ETF + smoothing 0.20 & 10 & 100.00 & $5.90\pm 0.57$ & $0.78\pm 0.70$ & $19.78\pm 2.49$ & $37.78\pm 5.13$ & $5.70\pm 0.75$ \\
+\bottomrule\end{tabular}
+\end{table}

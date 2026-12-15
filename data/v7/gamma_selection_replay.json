@@ -1,0 +1,82 @@
+{
+  "analysis_status": "existing-result replay; no new training, outcome selection, or threshold fitting",
+  "source": "data/v5/stage2_blind_holdout_confirmation.csv",
+  "source_sha256": "c8e24a1056969e800c8362324d708804ba961502ab52c1a1e89c0b8ab0ff029f",
+  "rule": "PHCM if max(gamma_int/1.25,gamma_strat/1.75)>=1; otherwise raw Q10",
+  "rounding_note": "Diagnostic components are available to four decimals; recomputing from them changes no selection versus supplied composite diagnostic.",
+  "estimand": "Equal-weight mean of eight environment means; 38 estimable J seed-environment records. H5 has three valid J seeds, while recall retains all five.",
+  "primary_interval": "Paired Student t interval on four task-family mean differences (cgreGFP, AAV2, RF, Vision2D), each retaining its two conditions; df=3. Descriptive small-family interval, not a calibrated population-transfer guarantee.",
+  "conditional_interval": "20,000 paired seed-cluster draws within four fixed families and observed estimability patterns; conditions retain equal weights and no missing J is imputed.",
+  "multiplicity": "Exploratory replay with two declared comparisons; no new confirmation or study-wide adjusted significance claim.",
+  "scope": "Previously frozen diagnostics are reused to choose between already evaluated monitors. This is a post hoc policy replay, not a newly executed online selector. No output-based choice or abstention is introduced.",
+  "strategies": [
+    {
+      "policy": "always_PHCM",
+      "mean_J": 0.32978457176389264,
+      "mean_recall": 0.488987123557557,
+      "mean_FA": 0.11116333610738979,
+      "n_valid_J": 38,
+      "task_family_mean": 0.3297845717638927,
+      "task_family_sd": 0.454050449678509,
+      "task_family_n": 4,
+      "task_family_ci95_low": -0.39271101623199584,
+      "task_family_ci95_high": 1.0522801597597813
+    },
+    {
+      "policy": "always_Q10",
+      "mean_J": 0.36212700522899577,
+      "mean_recall": 0.4672605219857542,
+      "mean_FA": 0.1041531245998957,
+      "n_valid_J": 38,
+      "task_family_mean": 0.3621270052289957,
+      "task_family_sd": 0.43080564892915374,
+      "task_family_n": 4,
+      "task_family_ci95_low": -0.32338091763597204,
+      "task_family_ci95_high": 1.0476349280939634
+    },
+    {
+      "policy": "Gamma_choice",
+      "mean_J": 0.45304962427661477,
+      "mean_recall": 0.5535105219857541,
+      "mean_FA": 0.09948050555227664,
+      "n_valid_J": 38,
+      "task_family_mean": 0.4530496242766148,
+      "task_family_sd": 0.4687333134744641,
+      "task_family_n": 4,
+      "task_family_ci95_low": -0.2928096765384844,
+      "task_family_ci95_high": 1.198908925091714
+    }
+  ],
+  "contrasts": [
+    {
+      "contrast": "Gamma_choice_minus_always_PHCM",
+      "n_families": 4,
+      "n_environments": 8,
+      "n_seed_environment_pairs": 40,
+      "n_valid_pairs": 38,
+      "family_mean": 0.12326505251272213,
+      "family_sd": 0.3079234641559988,
+      "family_n": 4,
+      "family_ci95_low": -0.3667098928939872,
+      "family_ci95_high": 0.6132399979194314,
+      "fixed_environment_seed_bootstrap_low": 0.08722892723968216,
+      "fixed_environment_seed_bootstrap_high": 0.16534652007255973
+    },
+    {
+      "contrast": "Gamma_choice_minus_always_Q10",
+      "n_families": 4,
+      "n_environments": 8,
+      "n_seed_environment_pairs": 40,
+      "n_valid_pairs": 38,
+      "family_mean": 0.09092261904761906,
+      "family_sd": 0.05205609264951603,
+      "family_n": 4,
+      "family_ci95_low": 0.008089759187639725,
+      "family_ci95_high": 0.1737554789075984,
+      "fixed_environment_seed_bootstrap_low": 0.06392857142857142,
+      "fixed_environment_seed_bootstrap_high": 0.12020833333333333
+    }
+  ],
+  "denominator_evidence": "data/v13/warning/warning_seed_denominators.csv",
+  "missingness": "Absent controls imply undefined FPR and J, while available event recall is retained."
+}

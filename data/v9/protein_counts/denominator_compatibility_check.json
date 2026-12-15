@@ -1,0 +1,22 @@
+[
+  {
+    "endpoint": "val_k_le_2_err_pct",
+    "n_rows": 80,
+    "max_distance_from_integer_count": 5.684341886080802e-14
+  },
+  {
+    "endpoint": "high_k_err_pct",
+    "n_rows": 80,
+    "max_distance_from_integer_count": 1.8189894035458565e-12
+  },
+  {
+    "endpoint": "dud_fdr_fixed_top20pct_cov_pct",
+    "n_rows": 80,
+    "max_distance_from_integer_count": 9.094947017729282e-13
+  },
+  {
+    "endpoint": "dud_fdr_fixed_top250_pct",
+    "n_rows": 80,
+    "max_distance_from_integer_count": 1.4210854715202004e-14
+  }
+]

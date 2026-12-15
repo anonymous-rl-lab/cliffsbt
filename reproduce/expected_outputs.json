@@ -1,0 +1,1464 @@
+{
+  "reference": "Numerical records, legacy table-renderer regression references and v18 manuscript figure list",
+  "files": [
+    {
+      "path": "data/v11/closed_loop_contrasts.csv",
+      "reference": "data/v11/closed_loop_contrasts.csv",
+      "sha256": "9954f672626deecd60ed63e3feaa3a1ad94f4a7504d6c32fa737c03c9af5d9c7",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/closed_loop_summary.csv",
+      "reference": "data/v11/closed_loop_summary.csv",
+      "sha256": "aead3b23753cf49050a10db978c67f249515a99ec03409f8924e25bb2a427c50",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/closed_loop_trajectories.csv",
+      "reference": "data/v11/closed_loop_trajectories.csv",
+      "sha256": "e3575a336830bcff8a2879fc26d5195a0c11f42f072030304096f6483c9c7471",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/cohort_transition_summary.csv",
+      "reference": "data/v11/cohort_transition_summary.csv",
+      "sha256": "2558e0c007c710f5ceb1061343e47367546003606b7cd01a2dd67f8610221f4d",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/derived_summary.json",
+      "reference": "data/v11/derived_summary.json",
+      "sha256": "e59938d7831af0b968d11b7e6591d0515c4bbea4a1283dd8483cb5433a6668f4",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/his7_budget_interactions.csv",
+      "reference": "data/v11/his7_budget_interactions.csv",
+      "sha256": "cb43e571d1b447669a9697fcdd940a8b50d9bb962eb4f1fc2b59d821b5f1b3d6",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/his7_fixed_total_contrasts.csv",
+      "reference": "data/v11/his7_fixed_total_contrasts.csv",
+      "sha256": "265cb4291282a02c7eb08f9f783b18fcc1c72f8182b1581ad378b5bcacf9bce9",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/his7_fixed_total_seed_means.csv",
+      "reference": "data/v11/his7_fixed_total_seed_means.csv",
+      "sha256": "0bec430fe804a20e21ef720453c0f2c6f2b95b6398733335f8f8d48a78dba64d",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/his7_fixed_total_summary.csv",
+      "reference": "data/v11/his7_fixed_total_summary.csv",
+      "sha256": "96c4ce4b4d67c19c2cfc45b6e2cb642a673ee9abc071855f945497be36302b6a",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/his7_protocol_definitions.csv",
+      "reference": "data/v11/his7_protocol_definitions.csv",
+      "sha256": "e962d6e4ce3d710f625f579e1ece6fc87b80f2589961ad41d4e107dc0f621ef2",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/holdout_calibration_environment_means.csv",
+      "reference": "data/v11/holdout_calibration_environment_means.csv",
+      "sha256": "c1e64dfb6838656db3b98034fdedda4e019932be28076c4c80c8d0e873327946",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/holdout_calibration_family_contrasts.csv",
+      "reference": "data/v11/holdout_calibration_family_contrasts.csv",
+      "sha256": "ebabf312dc2fb6d31822db584a4ac7429361a39507ffe5729c07d9dbe7c4b6a4",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/holdout_calibration_route_seed_rows.csv",
+      "reference": "data/v11/holdout_calibration_route_seed_rows.csv",
+      "sha256": "575f9bf689d1bd80fb6e05f722ee172ac4e4ab6fa1c44d17563d4396219d2712",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/holdout_calibration_summary.csv",
+      "reference": "data/v11/holdout_calibration_summary.csv",
+      "sha256": "c1b1b77a808c7338f4be97d6e1e7d0114c74b32452674cef28c531629d0e5183",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/holdout_calibration_table43_column_audit.csv",
+      "reference": "data/v11/holdout_calibration_table43_column_audit.csv",
+      "sha256": "6ffdf3450e83ae534ef261647dce61e6bcd6e485ad5666425e4cbb4c1e047780",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/rf_confirmation_contrasts.csv",
+      "reference": "data/v11/rf_confirmation_contrasts.csv",
+      "sha256": "1e20e1ed756844da38206b2a5d7531d57291b046cc9d4e286e85d5114967663f",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/rf_confirmation_seed_means.csv",
+      "reference": "data/v11/rf_confirmation_seed_means.csv",
+      "sha256": "900152b124d5d6d010172a2a572ab068a46d2415d832ad22ba5f31e3cb5c3abb",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/rf_confirmation_summary.csv",
+      "reference": "data/v11/rf_confirmation_summary.csv",
+      "sha256": "5da1ed43835d12e2292847f5f687d4b9547ba7b32187c4ab22488caf95bdf366",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/rf_fixed192_budget_contrasts.csv",
+      "reference": "data/v11/rf_fixed192_budget_contrasts.csv",
+      "sha256": "84af73f32d1163b22eefc047da2e626f12115655c4ea0981f2a89cb59e49355c",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/rf_fixed192_contrasts.csv",
+      "reference": "data/v11/rf_fixed192_contrasts.csv",
+      "sha256": "2d44f72be8ed1836aa6854afa1b9a64a6325368e9de0a423b4425feda65c6ced",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v11/rf_fixed192_seed_means.csv",
+      "reference": "data/v11/rf_fixed192_seed_means.csv",
+      "sha256": "4852b66975ec61e718b1e7cae67eb40a24d3aaa36b3c8970042c2a56107d349c",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/derived_summary.json",
+      "reference": "data/v12/derived_summary.json",
+      "sha256": "3a410a6d50a240b0adb5259aac3f7ba32148d72bbd74dc65a5be98b6a793be53",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/his7_two_empty_change_summary.csv",
+      "reference": "data/v12/his7_two_empty_change_summary.csv",
+      "sha256": "20917e27e4f42c47ce247216fc672304ae53955e03909e46947122c125798ba8",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/his7_two_empty_paired_changes.csv",
+      "reference": "data/v12/his7_two_empty_paired_changes.csv",
+      "sha256": "b0e5bcceafff4191de66161b293928d36536e840046bef8f53a5ada98c144a35",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/his7_two_empty_policy_seed_means.csv",
+      "reference": "data/v12/his7_two_empty_policy_seed_means.csv",
+      "sha256": "2adce7d4740c8a4532265ce13dc081635fe57e4ad47d2c1a0778dee18dff813e",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/his7_two_empty_policy_summary.csv",
+      "reference": "data/v12/his7_two_empty_policy_summary.csv",
+      "sha256": "a0a4e1de8b2ba52deec855e8ff3fc6b7a2311234cf9ab130cc94f8e85469fcbe",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_contrast_summary.csv",
+      "reference": "data/v12/rf192_half_empty_contrast_summary.csv",
+      "sha256": "7adf1beb1f316a40b994acb3dfdb2fd1aa5743fa611aa03fa02b02700fc21795",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_paired_changes.csv",
+      "reference": "data/v12/rf192_half_empty_paired_changes.csv",
+      "sha256": "12577b1bea527423d6c4777393efb6b7244f7387d36a98919c0e1d548de49f47",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_policy_seed_means.csv",
+      "reference": "data/v12/rf192_half_empty_policy_seed_means.csv",
+      "sha256": "2c50121d43b77e95b8170b936685d43dcc6ff1e7c670d2a855ba71732727ce28",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_summary.csv",
+      "reference": "data/v12/rf192_half_empty_summary.csv",
+      "sha256": "9949003dadce31dddb08c4c78a5787d0ec930655f6d9896d0da1032b5a54839a",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/geometry_arrival_audit.json",
+      "reference": "data/v13/geometry_arrival_audit.json",
+      "sha256": "8e711636545e289357202fdc08af5ffd4a1b782e7ffd7ced13ddd4619b75342b",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_all_seed_records.csv",
+      "reference": "data/v13/monitor/monitor_all_seed_records.csv",
+      "sha256": "4dca0bce1bab863a33bea27565b9ada059ba3a7426b6ec3887123368ca63c6ea",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_comparison_manifest.json",
+      "reference": "data/v13/monitor/monitor_comparison_manifest.json",
+      "sha256": "ea6d71eb7842f7a8a77a7a40111d1db967002d27d147c044fd4fc4f2c38a9a35",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_complete_comparisons.tex",
+      "reference": "data/v13/monitor/monitor_complete_comparisons.tex",
+      "sha256": "0353b0dd0a7596a0d9d7bd9643bd0150726eb0498f91e277e490e357d42d50de",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_complete_family_contrasts.csv",
+      "reference": "data/v13/monitor/monitor_complete_family_contrasts.csv",
+      "sha256": "d9bef58ca8a8d48b6d157e2fc93e4555b2edd70daa91cba0593a68cec4eea738",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_complete_family_differences.csv",
+      "reference": "data/v13/monitor/monitor_complete_family_differences.csv",
+      "sha256": "b0ac51b0adf20225e2d07834bcc073010b4b5c522bab51fe1ed9f50b3f18c081",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_environment_summary.csv",
+      "reference": "data/v13/monitor/monitor_environment_summary.csv",
+      "sha256": "24f8d44f1c4315b61cc0d6f702d1f8154db131487c0447c9ec15807d177d8334",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_gamma_seed_records.csv",
+      "reference": "data/v13/monitor/monitor_gamma_seed_records.csv",
+      "sha256": "4ac967f5c07c089c9d215b721e65c067e150f6828882c88f2b06d29f33a30989",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_holdout_family_summary.csv",
+      "reference": "data/v13/monitor/monitor_holdout_family_summary.csv",
+      "sha256": "31e7e4c9643927fba41c5de988414c10ff449180beb19f23a51ffbb512549255",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_holdout_paired_rows.csv",
+      "reference": "data/v13/monitor/monitor_holdout_paired_rows.csv",
+      "sha256": "3ab17c445b1ffa6801bcb1102edd2edcf1ede22376b5f8c2602eac69279d668e",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_mechanism_comparisons.tex",
+      "reference": "data/v13/monitor/monitor_mechanism_comparisons.tex",
+      "sha256": "bf18f991a24a51039b9000cefef14488aea3193e33dec9229f68dc2493d9707a",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_partial_comparisons.tex",
+      "reference": "data/v13/monitor/monitor_partial_comparisons.tex",
+      "sha256": "fdcdcd08ca8d8d70513554547697f988f3247b0471571968c211b6b9d8a03c0b",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_scope_summary.csv",
+      "reference": "data/v13/monitor/monitor_scope_summary.csv",
+      "sha256": "695ce0bc93aa335a78f905b8a3c093c99ee33b11ff9f898f783305c61ed77665",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/monitor/monitor_within_environment_rankings.csv",
+      "reference": "data/v13/monitor/monitor_within_environment_rankings.csv",
+      "sha256": "efaf71b802e153a25934674fc5a6dec39f4d9e247d59ac830e0ad0b61cf66551",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/physical_arrival_censoring_rows.csv",
+      "reference": "data/v13/physical_arrival_censoring_rows.csv",
+      "sha256": "b07e8ac61adc736b362032d9f1b68087103c49fa7c5190b5759961695cc70b11",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/physical_arrival_metrics.csv",
+      "reference": "data/v13/physical_arrival_metrics.csv",
+      "sha256": "48f5fa0e51927cfc7b50fe2a14fdb864fdf8ac4b7852643d3154c0670e672772",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/physical_arrival_pa_trajectory_rows.csv",
+      "reference": "data/v13/physical_arrival_pa_trajectory_rows.csv",
+      "sha256": "f49fd1356ff811cf2ad91f0a209e3d5bcf0d34d8a6d696aaccdf53492acb2866",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/physical_arrival_schedule_summary.csv",
+      "reference": "data/v13/physical_arrival_schedule_summary.csv",
+      "sha256": "bdac7e97ef3830f794f67cefd465085025baa0cb05d30608bdcdac93ed2010b6",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/recipe_distance_compatibility_by_recipe.csv",
+      "reference": "data/v13/recipe_distance_compatibility_by_recipe.csv",
+      "sha256": "b6183b167950b24e286014877d3e74fcda88b93d90f444670ac44c639dc5d719",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/recipe_distance_compatibility_by_seed.csv",
+      "reference": "data/v13/recipe_distance_compatibility_by_seed.csv",
+      "sha256": "537b359ace91c598f3980bb0a316262c55b97022ff6a6c2fd7a27614b0b7dc83",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/recipe_dynamic_paired_rows.csv",
+      "reference": "data/v13/recipe_dynamic_paired_rows.csv",
+      "sha256": "c26a1808809ee19bdccbe24f31b4eba6fbb90961d02d6711fe4fdbb25d9bcbfb",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/recipe_dynamic_paired_summary.csv",
+      "reference": "data/v13/recipe_dynamic_paired_summary.csv",
+      "sha256": "84eb44950ac3d9f7c6ea908571054e3f51f6216e56047ea98b50a4ecd869384c",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/selection_objective_check.json",
+      "reference": "data/v13/selection_objective_check.json",
+      "sha256": "d174c1fcd6be8f181629c85d3af0cf280956dd44559bb1c06b0e644ed2ca7ce8",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/closedloop_mission_window_differences.csv",
+      "reference": "data/v13/support/closedloop_mission_window_differences.csv",
+      "sha256": "2da65fe3fc0c4b22547b8b7fdff3b374e0e404f68b10031611d77311733bfd07",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/closedloop_timing_seed_pairs.csv",
+      "reference": "data/v13/support/closedloop_timing_seed_pairs.csv",
+      "sha256": "799660bad38b7cd4fab58e586d0cb404ee7378b274e4f01bb8657a16f2dac471",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/closedloop_timing_summary.csv",
+      "reference": "data/v13/support/closedloop_timing_summary.csv",
+      "sha256": "7a0fbe421c1fb596e3fb8b8e7674511ec5ec62af5c6df0dd3f3d416a380edddc",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/closedloop_window_difference_summary.csv",
+      "reference": "data/v13/support/closedloop_window_difference_summary.csv",
+      "sha256": "8501e0cd2d860db01449e87fa721a010d2b67557c693b049c71ee3c74e77c163",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/derived_summary.json",
+      "reference": "data/v13/support/derived_summary.json",
+      "sha256": "d5a585f6d679a313bd876861cb8b076990364688c3c902e4c3d60befc7c2fc3e",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_contrasts.csv",
+      "reference": "data/v13/support/his7_two_empty_net_gain_contrasts.csv",
+      "sha256": "c1d820d808b7923d66a235473c1897b78b01f7f6c3ad7eb121e3c473f975c8c4",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_paired_changes.csv",
+      "reference": "data/v13/support/his7_two_empty_net_gain_paired_changes.csv",
+      "sha256": "439b1c246e08f6f98e3fd9021e727d66ede1c743a58eb5833a4c0127625e2cf3",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_seed_means.csv",
+      "reference": "data/v13/support/his7_two_empty_net_gain_seed_means.csv",
+      "sha256": "3f04bdd1c9348a4f450c57a58849929ca1920a4daba93b8dda50d9fdb40b19b4",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_summary.csv",
+      "reference": "data/v13/support/his7_two_empty_net_gain_summary.csv",
+      "sha256": "8140c28ac9cff439db013dcb8f02e060e0493be92da2b05fa72cbb578660b72c",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_contrasts.csv",
+      "reference": "data/v13/support/rf192_b32_half_empty_contrasts.csv",
+      "sha256": "2b6d75c56c3360bbcf91472a1fe1cd96d8406ebb69c664c437970364580e8012",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_paired_changes.csv",
+      "reference": "data/v13/support/rf192_b32_half_empty_paired_changes.csv",
+      "sha256": "8efa721f45408b9c72234c50287ad144958ce354de8f3d626327b8e0885f7bb2",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_policy_seed_rows.csv",
+      "reference": "data/v13/support/rf192_b32_half_empty_policy_seed_rows.csv",
+      "sha256": "e53053fe9afc6da27d50c51818553b14c0680a67708c484a95124323b0c2a224",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_policy_summary.csv",
+      "reference": "data/v13/support/rf192_b32_half_empty_policy_summary.csv",
+      "sha256": "377044521baab23d5a9859ec0447caac489f228bd2061c4ffe6c547cc1bf8239",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/support/source_provenance.csv",
+      "reference": "data/v13/support/source_provenance.csv",
+      "sha256": "5b2d4f644d706ed1482f350d6a51d61ff70465c7cd37ea20e376f7932867d24a",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/holdout_calibration_corrected_rows.csv",
+      "reference": "data/v13/warning/holdout_calibration_corrected_rows.csv",
+      "sha256": "92930ead3dc05a7c6b63add9510f0b403487d39d46da797e23c9c370a1f79cb6",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "reference": "data/v13/warning/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "sha256": "c219c1a9e9704bd74e76a99569cda6d197255876f8de869887f248e98e6d7eb1",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/stage2_blind_holdout_confirmation.csv",
+      "reference": "data/v13/warning/stage2_blind_holdout_confirmation.csv",
+      "sha256": "914f7048de183d70af4e21b6191889750771908a770c09f2d3a11a6cae92f376",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "reference": "data/v13/warning/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "sha256": "54583b4e3fea5caa5911e266d5bf26ec3e7816af8073998fb57f39e09875e6f5",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/stage2_pre_outcome_regime_master_summary.csv",
+      "reference": "data/v13/warning/stage2_pre_outcome_regime_master_summary.csv",
+      "sha256": "96ed2d1257652e6f6070b8f47979b6483b21098b6ff4fb7a02de52d9754bf584",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/stage2_regime_continuous_and_sensitivity_audit.json",
+      "reference": "data/v13/warning/stage2_regime_continuous_and_sensitivity_audit.json",
+      "sha256": "ef2f01d50f35d6f273e71d01fa4afe2205046ff7d7fd0c1cff97c9962f93db97",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/stage2_rf_eulerian_warning.csv",
+      "reference": "data/v13/warning/stage2_rf_eulerian_warning.csv",
+      "sha256": "b635af9f4be32101d2272b27a084d37ed2cd2ce13b77224134a0687ce95dc0e1",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/warning_environment_denominators.csv",
+      "reference": "data/v13/warning/warning_environment_denominators.csv",
+      "sha256": "f501f574993b8c410ef03a3d64cae4c786c864107c3467fe5780147929b9ac2e",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/warning_reanalysis_manifest.json",
+      "reference": "data/v13/warning/warning_reanalysis_manifest.json",
+      "sha256": "3fbab8b00b02caff4d986db45f8a21ec122b23557c7aab6975b9b970f9b51681",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v13/warning/warning_seed_denominators.csv",
+      "reference": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/analysis_summary.json",
+      "reference": "data/v14/his7_factorial/analysis_summary.json",
+      "sha256": "ede81cab162dc895b5a171711b76ccc09c457e4e2f26dec93469e53ba070b18b",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/earlier_diagonal_comparison.csv",
+      "reference": "data/v14/his7_factorial/earlier_diagonal_comparison.csv",
+      "sha256": "0ee5199c1eebe5367425569b7c5bbeace131e2838d6a393d03e2de8eeab5d8ca",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/joint_policy_contrasts.csv",
+      "reference": "data/v14/his7_factorial/joint_policy_contrasts.csv",
+      "sha256": "c687dd3b883b4b345b08af0ae48c60ea14a5c1e5d35f60e3596338ad27812360",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/policy_summary.csv",
+      "reference": "data/v14/his7_factorial/policy_summary.csv",
+      "sha256": "163deedda2a2268d5430123cddca35b53767c2354331b9848bca6373cb9d0eec",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/primary_component_contrasts.csv",
+      "reference": "data/v14/his7_factorial/primary_component_contrasts.csv",
+      "sha256": "f9511b98fdf245e2447fab825403bfb5d2808c6d6427872418196e59e1f6b45d",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/primary_component_seed_differences.csv",
+      "reference": "data/v14/his7_factorial/primary_component_seed_differences.csv",
+      "sha256": "9757ca51bf67f23262061a4e47b97f8afaf7e8fe20770db83ad0538d26ef73a6",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/regional_error_rows.csv",
+      "reference": "data/v14/his7_factorial/regional_error_rows.csv",
+      "sha256": "cb5866afd3598e17e76e80770737dca03a525704bcb318cf9b1f721bb6a67441",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/regional_error_seed_means.csv",
+      "reference": "data/v14/his7_factorial/regional_error_seed_means.csv",
+      "sha256": "e9bf232af30c68b73426b4ee419cda2cc9c067294cb929b622f24154ac991d3a",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/regional_error_summary.csv",
+      "reference": "data/v14/his7_factorial/regional_error_summary.csv",
+      "sha256": "d78ca463b1511d561f9cac05d85a863c39eba024a2984f7cedae18a953f85720",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/seed_means.csv",
+      "reference": "data/v14/his7_factorial/seed_means.csv",
+      "sha256": "69f7156bfdac252a83be89547cafc7366774cfaefd88ebe6965e989cf5a278c0",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/selection_overlap_rows.csv",
+      "reference": "data/v14/his7_factorial/selection_overlap_rows.csv",
+      "sha256": "3a0c2b9be45ab81789948519842c08c370e0efb8eb523fac29cadde2033bbfa9",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/table_policy_results.tex",
+      "reference": "data/v14/his7_factorial/table_policy_results.tex",
+      "sha256": "1bb4c6f851d8ade828f0a1c03b57fa8e6db042deb44ac020311fd910315a9497",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/table_primary_contrasts.tex",
+      "reference": "data/v14/his7_factorial/table_primary_contrasts.tex",
+      "sha256": "26665bcca0aaea751c59f3f24a73f8f5fe1f2c558fa91d3f41a669b935d1f167",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/top80_tie_diagnostic.csv",
+      "reference": "data/v14/his7_factorial/top80_tie_diagnostic.csv",
+      "sha256": "2c4740915866df12de0870e8c1cbe9e8c6088880132da435e61e540658ee3afd",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v14/his7_factorial/update_benefit_contrasts.csv",
+      "reference": "data/v14/his7_factorial/update_benefit_contrasts.csv",
+      "sha256": "f451b1cc3fb03effd186f216a6a6a3da6a636069de37956aa42485cd24fb9235",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v15/component_sensitivity/component_sensitivity.csv",
+      "reference": "data/v15/component_sensitivity/component_sensitivity.csv",
+      "sha256": "f9339fce323a0026fba5f0a7f9da010ac4d5ca7228048ca4e6d9e86a06cd2e31",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v15/component_sensitivity/method.json",
+      "reference": "data/v15/component_sensitivity/method.json",
+      "sha256": "abbc27c6e5298fd9cbd8dbcdace85726adee4a06763c744ae3aac0389f3e77e0",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v15/matched_formation/analysis_summary.json",
+      "reference": "data/v15/matched_formation/analysis_summary.json",
+      "sha256": "e473e4df4924d165117b73852aae7f1161e0c2fa36be913f76d843e2f9c5f22b",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v15/matched_formation/paired_seed_contrasts.csv",
+      "reference": "data/v15/matched_formation/paired_seed_contrasts.csv",
+      "sha256": "b01cf5d505c87feb043de7f09d2348c8dbb3f8c5a6a60347a5ddd903706f1ba4",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v15/matched_formation/risk_curves.csv",
+      "reference": "data/v15/matched_formation/risk_curves.csv",
+      "sha256": "5f267bee54f159662e7930ad3fa9be5790d603bc910df9db61bdb899bbbcd243",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v15/matched_formation/seed_metrics.csv",
+      "reference": "data/v15/matched_formation/seed_metrics.csv",
+      "sha256": "bcf91c66a35098111f6f6a2e5bb709154188290c9c3244774256a39918155549",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "data/v7/gamma_selection_contrasts.csv",
+      "sha256": "e93f230098b89411b81c45d528e0b0605669a6aa6825dca7441b8f141204e743",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/gamma_selection_contrasts.csv"
+    },
+    {
+      "path": "data/v7/gamma_selection_environment_summary.csv",
+      "sha256": "d1b67b2e164538d373ec4c824dd7b03e0973640bd7c4495836d448b524b90d0c",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/gamma_selection_environment_summary.csv"
+    },
+    {
+      "path": "data/v7/gamma_selection_family_summary.csv",
+      "sha256": "3f42172b2c31fe8ad5f5159f3fca71507d97e1b6be5eb03f1fcb1c4384091f40",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/gamma_selection_family_summary.csv"
+    },
+    {
+      "path": "data/v7/gamma_selection_replay.json",
+      "sha256": "8745c58b361337bd534f3a11b97ba9518315d453fa84e452ddb6e6e30fd5942b",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/gamma_selection_replay.json"
+    },
+    {
+      "path": "data/v7/gamma_selection_seed_rows.csv",
+      "sha256": "782953adf2eeaac0f98890479832f07036b771126558a31392d89274769e8008",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/gamma_selection_seed_rows.csv"
+    },
+    {
+      "path": "data/v7/gamma_selection_strategy_summary.csv",
+      "sha256": "3b2a0cde901c4d28ae999d19d384adec78e96b4a88ef8078838921571ee439a8",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/gamma_selection_strategy_summary.csv"
+    },
+    {
+      "path": "data/v7/physical_arrival_metric_audit.csv",
+      "sha256": "1cb79833aa77877f5483e1f525c2589c43659a325d57dc3f68d547b5ce9bc7b8",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/physical_arrival_metric_audit.csv"
+    },
+    {
+      "path": "data/v7/physical_arrival_metric_audit.json",
+      "sha256": "099604f2d51a53d32231c25b1429f261ccdf40fdfde6544b76ef72381f653abd",
+      "kind": "existing_result_analysis",
+      "reference": "data/v7/physical_arrival_metric_audit.json"
+    },
+    {
+      "path": "generated_macros.tex",
+      "sha256": "eb316d34a685a78b9a8f44dff9af3e6fb6d8017163db9e28380aeb5804fba09e",
+      "kind": "numerical_macros",
+      "reference": "reproduce/reference/generated_macros.tex"
+    },
+    {
+      "path": "generated_tables/ED_Table1.tex",
+      "sha256": "c906a38c72032195f70cf10112c691d82df2770b377e80726471deab129fbba5",
+      "kind": "ed_table_tex",
+      "reference": "reproduce/reference/generated_tables/ED_Table1.tex"
+    },
+    {
+      "path": "generated_tables/ED_Table2.tex",
+      "sha256": "a2932ffdff359f1c4cbc9139a01243abbd1275900f8393406462b2b86bd6dfc2",
+      "kind": "ed_table_tex",
+      "reference": "reproduce/reference/generated_tables/ED_Table2.tex"
+    },
+    {
+      "path": "generated_tables/ED_Table3.tex",
+      "sha256": "a5d975721650ed8080f09eb4469c535a1ca141bbff7577eda6f54f16c2a771a3",
+      "kind": "ed_table_tex",
+      "reference": "reproduce/reference/generated_tables/ED_Table3.tex"
+    },
+    {
+      "path": "generated_tables/ED_Table4.tex",
+      "sha256": "320bdf60b78b5e26dfd2f94ac98c65687c3bb95fcf929cbee9f145c8eac1cb2b",
+      "kind": "ed_table_tex",
+      "reference": "reproduce/reference/generated_tables/ED_Table4.tex"
+    },
+    {
+      "path": "si/sections/S2_data.tex",
+      "sha256": "023a05af2fe68549d12d712ae1a07e32b742a0d6ad09288f7b1adfda86998dd3",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S2_data.tex"
+    },
+    {
+      "path": "si/sections/S3_shell.tex",
+      "sha256": "87b910621026ed14d9d4059c0d8cb568c37052b37c841c49baf5d7eac6187e5b",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S3_shell.tex"
+    },
+    {
+      "path": "si/sections/S4_arrival.tex",
+      "sha256": "6d426e11617c0240f6e92b780ceda807a12aa2b93ef602679c57242d0bcdfc80",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S4_arrival.tex"
+    },
+    {
+      "path": "si/sections/S5_paired.tex",
+      "sha256": "86f0555ac72c7551d1897211fcbf66c57042a37fbd9c45c4d9ab40b07066b22c",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S5_paired.tex"
+    },
+    {
+      "path": "si/sections/S6_warning.tex",
+      "sha256": "ef5a7e9a91d0f184556b69e3b4545255b5f32daee5dc863596e28a8f45bccb94",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S6_warning.tex"
+    },
+    {
+      "path": "si/sections/S7_support.tex",
+      "sha256": "628de169aeecd49b7a2ef36abd9a35599517aaea52a62dbe399161acfc3e94c6",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S7_support.tex"
+    },
+    {
+      "path": "si/sections/S8_acquisition.tex",
+      "sha256": "adf9e4237181bfc2e6b6f68ce7ae3529ce91935a166eb97fe3ea0cce28dd49f1",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S8_acquisition.tex"
+    },
+    {
+      "path": "si/sections/S9_statistics.tex",
+      "sha256": "9174da1cce97aff1f372699ec32345f1b15f77b7d17fbaecf0e3552d0b752db2",
+      "kind": "si_note_tex",
+      "reference": "reproduce/si_notes/S9_statistics.tex"
+    },
+    {
+      "path": "si/sections/tables/acquisition_inference.tex",
+      "sha256": "3c7504109588065a521f616bd27c40ce7800eb4814fba7756c1c0ab00dccd3ae",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/acquisition_inference.tex"
+    },
+    {
+      "path": "si/sections/tables/baseline_inputs.tex",
+      "sha256": "c4252882a366bb0a2d077a7ff222a555e2976dfe4693bd11fa2bab36bb8e7fcc",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/baseline_inputs.tex"
+    },
+    {
+      "path": "si/sections/tables/cifar_surge.tex",
+      "sha256": "d280d6053327240480bc835199b6f7df4055275d4873b1a69a29937b112ae330",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/cifar_surge.tex"
+    },
+    {
+      "path": "si/sections/tables/cure_nested.tex",
+      "sha256": "12c9d5cdef741f2cb693219fe7a2e2f046285e3d4e4aab8dd925b99be30f2a30",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/cure_nested.tex"
+    },
+    {
+      "path": "si/sections/tables/cure_registered.tex",
+      "sha256": "aae12ba3949c1e006054b1d84458cdcc41c94a09e63dbfc74766d1c8fad36744",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/cure_registered.tex"
+    },
+    {
+      "path": "si/sections/tables/cure_repair.tex",
+      "sha256": "55b4d3cd767f8c62930e40d0344df309ef85008352ff12af45df62a26bfba731",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/cure_repair.tex"
+    },
+    {
+      "path": "si/sections/tables/cure_small.tex",
+      "sha256": "abc9f486ec71201d4a68529c04d967604cad65923d16a0296ff03006deaedb85",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/cure_small.tex"
+    },
+    {
+      "path": "si/sections/tables/cure_summary.tex",
+      "sha256": "523bc6313eb418f43fd947a870b48c17d48d006dc8b220e7711c210f4b6db19c",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/cure_summary.tex"
+    },
+    {
+      "path": "si/sections/tables/datasets.tex",
+      "sha256": "a8e8c41e9ffe4bee37aec17bc2bf87f2aab196254c2d6f63493034f40ed0e4b3",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/datasets.tex"
+    },
+    {
+      "path": "si/sections/tables/gate_conditions.tex",
+      "sha256": "e844ab4e94ea0e09c65179efaac7f5f4b65576edaceb908170116c2c42affb6a",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/gate_conditions.tex"
+    },
+    {
+      "path": "si/sections/tables/gate_inference.tex",
+      "sha256": "8fc4c1f3c9d58610f551aa43d7c6a8758dc82cc20b04a74c5ed8de8aebb3228f",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/gate_inference.tex"
+    },
+    {
+      "path": "si/sections/tables/gate_means.tex",
+      "sha256": "632f3300b146dd6be4d8bc98e4b200a82a639f5701a4c1252aa923099ca1dd8a",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/gate_means.tex"
+    },
+    {
+      "path": "si/sections/tables/his_audit.tex",
+      "sha256": "046883c79606a7ae03bbda170e4373c173d2185ff6b111db5b6d6f8188f29ee9",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/his_audit.tex"
+    },
+    {
+      "path": "si/sections/tables/his_rotated.tex",
+      "sha256": "a52c8ffd60d637dfc2b80a45696da2bddd0a6651655084a773407a8f18531992",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/his_rotated.tex"
+    },
+    {
+      "path": "si/sections/tables/hysteresis.tex",
+      "sha256": "265ecc8d89d3c1a67e7aa27c7361cc078c9596086e8b5aaabf8dd43d3666b937",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/hysteresis.tex"
+    },
+    {
+      "path": "si/sections/tables/ledger_forecast.tex",
+      "sha256": "048bf0292d152de9199f4ea104c1b512b1f1c4707f8bbaf35de17a87257d2430",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/ledger_forecast.tex"
+    },
+    {
+      "path": "si/sections/tables/ln_factorial.tex",
+      "sha256": "5676d0ed2e2897ddcaf5752b1b411b4ef1179e2b8e25edfc509d32da7e87eb6e",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/ln_factorial.tex"
+    },
+    {
+      "path": "si/sections/tables/ln_inference.tex",
+      "sha256": "0c4f20f111e300bb253b32d308e3e15ade66af4890a57f538c69cc91536367be",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/ln_inference.tex"
+    },
+    {
+      "path": "si/sections/tables/mechanism_ladder.tex",
+      "sha256": "7a80968ec003dd9043dfcd642e271e51e81b2f6efd7378cb6c2216980861b6f9",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/mechanism_ladder.tex"
+    },
+    {
+      "path": "si/sections/tables/monitor_complete.tex",
+      "sha256": "3e070788c01fdd9292da27a0de3a3845ff0cf433d562f03173adeea72f46d4fb",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/monitor_complete.tex"
+    },
+    {
+      "path": "si/sections/tables/monitor_environments.tex",
+      "sha256": "0c0fbca0d3c75401432621636467d62c9c92f93f44d3b15c45a83afb9721d190",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/monitor_environments.tex"
+    },
+    {
+      "path": "si/sections/tables/natural_four.tex",
+      "sha256": "1d206526da71eb9a8a0bc612c14c3087c132777279318f78c28ef8c4b808860d",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/natural_four.tex"
+    },
+    {
+      "path": "si/sections/tables/natural_gate.tex",
+      "sha256": "8f85e1f2966c6cad253fd90e5601df2670b4ef53c52b72bdf4580b87f2f3f918",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/natural_gate.tex"
+    },
+    {
+      "path": "si/sections/tables/physical_arrival.tex",
+      "sha256": "68eafa803130d56cf8dc236fd724ec940d70c15e6d67122663d6e509e2732097",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/physical_arrival.tex"
+    },
+    {
+      "path": "si/sections/tables/protein_counts.tex",
+      "sha256": "926ee9e201183e96b403da76fe8419f9e74931b2ca5937e85b600491da1adcc2",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/protein_counts.tex"
+    },
+    {
+      "path": "si/sections/tables/protein_ge.tex",
+      "sha256": "5d608968b7af4126e4649ecad81ea7c5d0e5eb8a389577b04162158f95148168",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/protein_ge.tex"
+    },
+    {
+      "path": "si/sections/tables/protein_transfer.tex",
+      "sha256": "870ebe81e0ba1345e7caf6832ed3719708d3cb3a8b8fddaa3d3c1e95a05ed383",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/protein_transfer.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_acquisition.tex",
+      "sha256": "fee11621ba76ede18f7ac87b192dfc45329946cbe6fbd392d11fde8f7678fb18",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_acquisition.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_factorial.tex",
+      "sha256": "81d3fc34c2d77d610260b0a2afe98f7ecaf5c0634ea69c6fb189a543f731e647",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_factorial.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_forecast.tex",
+      "sha256": "1ad79f02de3d7541ebd9a9ef56723a414af35da296f2d3819ff7fc9c037f2465",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_forecast.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_hyperparameters.tex",
+      "sha256": "de664dbda56dd1731c1dee09236a736dfab437a4ce652981607e65afd70b74b9",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_hyperparameters.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_lambda.tex",
+      "sha256": "bcdd5a1a87b25cc88a9b3be37799cca8ae3080fbfa30d8a8da3770ff44c6339d",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_lambda.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_recipes.tex",
+      "sha256": "61a84d6cfbfd7310d63a3b525e3ae1504728abd9795efbc20f116688e474b49f",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_recipes.tex"
+    },
+    {
+      "path": "si/sections/tables/rf_support_budget.tex",
+      "sha256": "07a305a727c203836047dea0bfd85b187f63f4e93359ea4cb5310ef9c87d6134",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/rf_support_budget.tex"
+    },
+    {
+      "path": "si/sections/tables/support_arms.tex",
+      "sha256": "4979bb404143ea70a39362e348453c6792713cd331d8f2108b109fb0fde7ae24",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/support_arms.tex"
+    },
+    {
+      "path": "si/sections/tables/support_decomposition.tex",
+      "sha256": "64d26f0d2d6f45f30a420ce31f4cb805750876bbcb7e33a4240d5740cd52adc9",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/support_decomposition.tex"
+    },
+    {
+      "path": "si/sections/tables/system_scaling.tex",
+      "sha256": "b81897d656450ba1e027299001244d8c4eaa8cbd37d187ef60a21775d931556a",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/system_scaling.tex"
+    },
+    {
+      "path": "si/sections/tables/temporal_order.tex",
+      "sha256": "4a8ef8f4b5b042e3022d0f1ce38b6292f95d96bad492a0478c15f1440a4531b8",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/temporal_order.tex"
+    },
+    {
+      "path": "si/sections/tables/transfer_counts.tex",
+      "sha256": "62e031402ee6b0d32b3324ddd93b24144fc041a52f6f30d69896aaf0960262d0",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/transfer_counts.tex"
+    },
+    {
+      "path": "si/sections/tables/transfer_inference.tex",
+      "sha256": "c8bff81b64bf7d8002667b56427fcd2a911fa6e4d94aa84c4b79696996fad4e1",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/transfer_inference.tex"
+    },
+    {
+      "path": "si/sections/tables/v10_tab42_cert_tightness.tex",
+      "reference": "reproduce/reference/si/sections/tables/v10_tab42_cert_tightness.tex",
+      "sha256": "f95b7b172368ae1059289fd82a9cbe077199c9e490d064ecaf3a89362a111715",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/v10_tab43_zero_cliff_cal.tex",
+      "reference": "reproduce/reference/si/sections/tables/v10_tab43_zero_cliff_cal.tex",
+      "sha256": "3f919c7644a78ce7539626331ad22a20c09a3acea5aafe3f855a94f006213634",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/v10_tab44_prop_s15_five_term.tex",
+      "reference": "reproduce/reference/si/sections/tables/v10_tab44_prop_s15_five_term.tex",
+      "sha256": "cc00ee1937b4ef51284fce0198b0fcd9d38fe049afbc0e068e70969de5e6558f",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/v10_tab45_iso192_unsup_closedloop.tex",
+      "reference": "reproduce/reference/si/sections/tables/v10_tab45_iso192_unsup_closedloop.tex",
+      "sha256": "983e53901c89dcb49fd79a9a0b7575452eee8f58697a3effe442fbef9866c79e",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/v10_tab46_his7_iso_spatial.tex",
+      "reference": "reproduce/reference/si/sections/tables/v10_tab46_his7_iso_spatial.tex",
+      "sha256": "61797f30e3a86708e3ff48cd7ffc0712d292fcaa57a2ae108aca93e0ad9b91e7",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/v14_tab47_his7_factorial.tex",
+      "reference": "reproduce/reference/si/sections/tables/v14_tab47_his7_factorial.tex",
+      "sha256": "5dd8312dbecbce3279c33cf51f24e31288ff6928511a6a3a48324291cae8c5e2",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/v15_tab48_matched_formation.tex",
+      "reference": "reproduce/reference/si/sections/tables/v15_tab48_matched_formation.tex",
+      "sha256": "df8c60deef41e8cfce65fc0f5e2bfa076a21eb46ab20663bfabe8889d2fb6dfa",
+      "kind": "si_table_tex"
+    },
+    {
+      "path": "si/sections/tables/vision.tex",
+      "sha256": "2d831408fb002a95bffa0a4590c59fdb4be97e5adba567b964b3004ebfc36f5f",
+      "kind": "si_table_tex",
+      "reference": "reproduce/reference/si/sections/tables/vision.tex"
+    },
+    {
+      "path": "tables/ED1_factorial_seed_rows.csv",
+      "sha256": "791c2ada99f1592ab03e4d38c81a7a1a167121169bf3e78a2a725ae0f6a50e1f",
+      "kind": "derived_csv",
+      "reference": "tables/ED1_factorial_seed_rows.csv"
+    },
+    {
+      "path": "tables/ED1_natural_recipe_seed_rows.csv",
+      "sha256": "b80585701fee83cffb44b5649b98f13e3c8cd498ceb0437354182b47eb131923",
+      "kind": "derived_csv",
+      "reference": "tables/ED1_natural_recipe_seed_rows.csv"
+    },
+    {
+      "path": "tables/ED1_recipe_paired_contrasts.csv",
+      "reference": "tables/ED1_recipe_paired_contrasts.csv",
+      "sha256": "e8dd47a37a67c91875261704896be6cbcfdb30b62ca9f21c905c555a71e5bf57",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/ED1_recipe_paired_rows.csv",
+      "reference": "tables/ED1_recipe_paired_rows.csv",
+      "sha256": "132a74d43d92419cbefabe72455eb51ee593686f97fe64ee4d8fb97c57123a93",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/ED2_1_summary.csv",
+      "sha256": "5d461f14d0e954364836d8b8c3afd837a268ca8096cb205fbbebc5839accfbc8",
+      "kind": "derived_csv",
+      "reference": "tables/ED2_1_summary.csv"
+    },
+    {
+      "path": "tables/ED2_2_summary.csv",
+      "sha256": "d8c9d546e8e9686179e92fc2ffcb93c98d5e08de5ed9cdc6314377ad84a281be",
+      "kind": "derived_csv",
+      "reference": "tables/ED2_2_summary.csv"
+    },
+    {
+      "path": "tables/ED2_3_summary.csv",
+      "sha256": "8ac65ba6568fe3c54e02df585cd1339a9df456a02425062aaaa5d0df10e7c75a",
+      "kind": "derived_csv",
+      "reference": "tables/ED2_3_summary.csv"
+    },
+    {
+      "path": "tables/ED3_architecture_path_summary.csv",
+      "sha256": "35b0cb4880b54700c6d438c140b4b1fee6d310028db8312648df3ce0bb42f0fb",
+      "kind": "derived_csv",
+      "reference": "tables/ED3_architecture_path_summary.csv"
+    },
+    {
+      "path": "tables/ED4_protein_factorial_all_metrics.csv",
+      "sha256": "208991dfe4adbe7732889d1ae25a9dbe9a55f1b8f5f664cf290b1cbf480aa30f",
+      "kind": "derived_csv",
+      "reference": "tables/ED4_protein_factorial_all_metrics.csv"
+    },
+    {
+      "path": "tables/ED6_HIS7_confirmation_all_rows.csv",
+      "sha256": "0f1a8ea6fccf21dead80f30333bf658bf78359813c3ac61db56d8039def3c6d7",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_HIS7_confirmation_all_rows.csv"
+    },
+    {
+      "path": "tables/ED6_HIS7_confirmation_error_seed_means.csv",
+      "sha256": "736371b1c0acb3bd17d458bf33b1496780ecde7971cc7de9430a2dc2070d826a",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_HIS7_confirmation_error_seed_means.csv"
+    },
+    {
+      "path": "tables/ED6_HIS7_confirmation_top80.csv",
+      "sha256": "3d10efc755adfe9fa68c7ebbd02cd6abfd2ddf090ffbdd0755d004072edf1067",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_HIS7_confirmation_top80.csv"
+    },
+    {
+      "path": "tables/ED6_HIS7_results_all_rows.csv",
+      "sha256": "6cf686ebfb68f3ec62275d5a63245a5d66827f5f431b1b108d1191a21b77b70c",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_HIS7_results_all_rows.csv"
+    },
+    {
+      "path": "tables/ED6_HIS7_results_error_seed_means.csv",
+      "sha256": "ea5758fa6764cf2e3c4a14c4659ca3ccafa7fc1b1ddea8564e3bf979f404dbe5",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_HIS7_results_error_seed_means.csv"
+    },
+    {
+      "path": "tables/ED6_HIS7_results_top80.csv",
+      "sha256": "74960e07ac824484d6608344ff0e5c7562313993c3e5d8042f8a85cca0e62d43",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_HIS7_results_top80.csv"
+    },
+    {
+      "path": "tables/ED6_gate_scale_seed_means.csv",
+      "sha256": "af212c255c083f42d0115bf68839f37d912a9f4f86d60df482817d6fba44905b",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_gate_scale_seed_means.csv"
+    },
+    {
+      "path": "tables/ED6_natural_cellwise_regret.csv",
+      "sha256": "d369e38a6eaafb919966b8c71e38376c9d8a47d38f427888a10b95319e60588a",
+      "kind": "derived_csv",
+      "reference": "tables/ED6_natural_cellwise_regret.csv"
+    },
+    {
+      "path": "tables/ED_Table1_overall_arrival.csv",
+      "sha256": "e4a3216547100421c6dfb08ab68c89e8d591d8530311be219772a20e59ab1bda",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table1_overall_arrival.csv"
+    },
+    {
+      "path": "tables/ED_Table1_schedule_arrival.csv",
+      "sha256": "d6b7510d1ad39c43e7ccf25d7547a81a43768df6770b8ccda9155ef41e022c9d",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table1_schedule_arrival.csv"
+    },
+    {
+      "path": "tables/ED_Table2_archived_summary_warning.csv",
+      "sha256": "8d815e855a53f7841ef80b8b3eb0cef613d895e7f3c5b1b7b02736436ca0c716",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table2_archived_summary_warning.csv"
+    },
+    {
+      "path": "tables/ED_Table2_original_nested_warning.csv",
+      "sha256": "5e79f57b3e92de00fcc7c57975f7dcc3b108b4e02c795f7b6de1a6d35f777717",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table2_original_nested_warning.csv"
+    },
+    {
+      "path": "tables/ED_Table2_original_registered_seed_results.csv",
+      "sha256": "8069f1fec021821ecda133dc2b42b7b804b65a28ae1acb6617a19f31b0a1c966",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table2_original_registered_seed_results.csv"
+    },
+    {
+      "path": "tables/ED_Table3_development_and_holdout.csv",
+      "sha256": "04ae2d5a855396f00655ae46e28db1b116cab750ca1ddce09c2dd74ca6cae479",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table3_development_and_holdout.csv"
+    },
+    {
+      "path": "tables/ED_Table4_HIS7_policies.csv",
+      "sha256": "e4d0801fff836603e3bf640510ba4bf8203a0ca7787998cb524e519223e61bc0",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table4_HIS7_policies.csv"
+    },
+    {
+      "path": "tables/ED_Table4_RF_policies.csv",
+      "sha256": "a68243033155fb7e734b5f5e9c10bda1a97d77a18009d2f9c7e91865db8b7ef0",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table4_RF_policies.csv"
+    },
+    {
+      "path": "tables/ED_Table4_natural_seed_means.csv",
+      "sha256": "f152dfe62411c1c261a3b2018041063156e26ac2d9062de1227ad1b0c0bb0838",
+      "kind": "derived_csv",
+      "reference": "tables/ED_Table4_natural_seed_means.csv"
+    },
+    {
+      "path": "tables/Fig1_factorial_all_metrics.csv",
+      "sha256": "f58f0ffdf492f31d278fb9fb7d08dac3da86adfdd9d9594749dbb84e8127f881",
+      "kind": "derived_csv",
+      "reference": "tables/Fig1_factorial_all_metrics.csv"
+    },
+    {
+      "path": "tables/Fig1_factorial_joint_seed_rows.csv",
+      "reference": "tables/Fig1_factorial_joint_seed_rows.csv",
+      "sha256": "21ded3355d75eeaabb15746794f6a292d82d794c99a67acdf9fb6774deb63ffa",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig1_matched_formation_anchor_summary.csv",
+      "reference": "tables/Fig1_matched_formation_anchor_summary.csv",
+      "sha256": "2e0c029e8d0964d9ef212b798a520db238383330517284b61a54ad9d07a1ab5f",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig1_matched_formation_seed_metrics.csv",
+      "reference": "tables/Fig1_matched_formation_seed_metrics.csv",
+      "sha256": "677f632b197a1357e66f486bd474ae63cac7c6fab71131d061c39496bb3862f5",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig1_recipe_all_metrics.csv",
+      "sha256": "322f4eee7b1339306eaed60a216d8aeea7015a11969880b6b2ee48a47adb489f",
+      "kind": "derived_csv",
+      "reference": "tables/Fig1_recipe_all_metrics.csv"
+    },
+    {
+      "path": "tables/Fig1_reference_transport.csv",
+      "reference": "tables/Fig1_reference_transport.csv",
+      "sha256": "9c0b00547e5631811a461536273499f290c46548cdfc24e26dcb0c23d15ab49f",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig1_visual_joint_seed_rows.csv",
+      "reference": "tables/Fig1_visual_joint_seed_rows.csv",
+      "sha256": "696ebbe788858cf19aea75f40d147da89414eac1639930f33a2549fe7d4b7f16",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig2_physical_arrival_metrics.csv",
+      "reference": "tables/Fig2_physical_arrival_metrics.csv",
+      "sha256": "e4a3216547100421c6dfb08ab68c89e8d591d8530311be219772a20e59ab1bda",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig2_physical_arrival_rows.csv",
+      "sha256": "c6b96a06d20425b2b1ed5fde2da6db50e93b0632bd580f4f6f17ccdd90baa855",
+      "kind": "derived_csv",
+      "reference": "tables/Fig2_physical_arrival_rows.csv"
+    },
+    {
+      "path": "tables/Fig2_physical_arrival_summary.csv",
+      "sha256": "d6b7510d1ad39c43e7ccf25d7547a81a43768df6770b8ccda9155ef41e022c9d",
+      "kind": "derived_csv",
+      "reference": "tables/Fig2_physical_arrival_summary.csv"
+    },
+    {
+      "path": "tables/Fig3_CURE_nested_pooled_counts.csv",
+      "sha256": "85a267256ccb666b69bbf99b569fb7399a4a8d6e3aaa178e8ba18d9c9d5e5f05",
+      "kind": "derived_csv",
+      "reference": "tables/Fig3_CURE_nested_pooled_counts.csv"
+    },
+    {
+      "path": "tables/Fig3_CURE_nested_seed_results.csv",
+      "sha256": "c0290e1c3d0410578ddb70431de6decd6832d243b0d4e3a4e4c02e5b0de852d1",
+      "kind": "derived_csv",
+      "reference": "tables/Fig3_CURE_nested_seed_results.csv"
+    },
+    {
+      "path": "tables/Fig3_RF_forecasts_all_models.csv",
+      "sha256": "af3ecbc163bc231c66fa084caab02ef02392e16c05627d5142847b07f9349586",
+      "kind": "derived_csv",
+      "reference": "tables/Fig3_RF_forecasts_all_models.csv"
+    },
+    {
+      "path": "tables/Fig3_RF_warning_all_monitors.csv",
+      "sha256": "7c8d233cb11994296cde202ec61e8ae5ed370d34b944936d1cacc8c7b3ea8d75",
+      "kind": "derived_csv",
+      "reference": "tables/Fig3_RF_warning_all_monitors.csv"
+    },
+    {
+      "path": "tables/Fig3_mechanism_ladder.csv",
+      "sha256": "74dcf20ff015956aa2f0c8366b244f3a215d6d793ac98a76d885db68b076ddb3",
+      "kind": "derived_csv",
+      "reference": "tables/Fig3_mechanism_ladder.csv"
+    },
+    {
+      "path": "tables/Fig4_Blind_Holdout_diagnostics.csv",
+      "sha256": "7f4a3d7dc0df4b51c42d4542e3352b8c0fbb2320e821306c924254907d857d83",
+      "kind": "derived_csv",
+      "reference": "tables/Fig4_Blind_Holdout_diagnostics.csv"
+    },
+    {
+      "path": "tables/Fig4_Development_diagnostics.csv",
+      "sha256": "f2240fe2ecdf3ae21b5ce9517a42e5da22cd262fe94dd77a367f92bd9a03b2fe",
+      "kind": "derived_csv",
+      "reference": "tables/Fig4_Development_diagnostics.csv"
+    },
+    {
+      "path": "tables/Fig4_frozen_choice_family_gains.csv",
+      "sha256": "b2a48ef0b5df82926eacbd4ac0fd4751b27a10269bdec33b7429d60cdfb37342",
+      "kind": "derived_csv",
+      "reference": "tables/Fig4_frozen_choice_family_gains.csv"
+    },
+    {
+      "path": "tables/Fig4_protein_transfer_all_models.csv",
+      "sha256": "a4cfa30ee6d2f3abd7baa13118b7c39535be71f16ba7a7da404ec71ea5e571d2",
+      "kind": "derived_csv",
+      "reference": "tables/Fig4_protein_transfer_all_models.csv"
+    },
+    {
+      "path": "tables/Fig5_RF_allocation_seed_means.csv",
+      "sha256": "c2116c9af8c03493131ad8bb271b4a5c036ec473c7967c3217d80e08534cb877",
+      "kind": "derived_csv",
+      "reference": "tables/Fig5_RF_allocation_seed_means.csv"
+    },
+    {
+      "path": "tables/Fig5_RF_hazard_minus_coverage.csv",
+      "sha256": "047968452df27ac0a09a3b7a9bac17722f6bd0da5416c374cc7213ab784d95cb",
+      "kind": "derived_csv",
+      "reference": "tables/Fig5_RF_hazard_minus_coverage.csv"
+    },
+    {
+      "path": "tables/Fig5_original_gain_decomposition.csv",
+      "sha256": "d765b7390f35752111dfc23436f25f6cb3a69294e8d60a4a4b5163d3e0c033f9",
+      "kind": "derived_csv",
+      "reference": "tables/Fig5_original_gain_decomposition.csv"
+    },
+    {
+      "path": "tables/Fig5_original_support_seed_means.csv",
+      "sha256": "1c7f098403cfa832a0ca21f9a12e863c341c5f1c68fb7b36337cd6ae094cd900",
+      "kind": "derived_csv",
+      "reference": "tables/Fig5_original_support_seed_means.csv"
+    },
+    {
+      "path": "tables/Fig6_RF_fresh_support_Fixed_mix.csv",
+      "sha256": "34c35339ef2c8cf1d83b193ff4a6879576a4821a841a00a8faa6b6fae0d0035d",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_RF_fresh_support_Fixed_mix.csv"
+    },
+    {
+      "path": "tables/Fig6_RF_fresh_support_Support_only.csv",
+      "sha256": "b2d6683ede89b9fe5db8bd1ee02d4749b8101fd474729fbb00973bdec685584d",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_RF_fresh_support_Support_only.csv"
+    },
+    {
+      "path": "tables/Fig6_RF_fresh_support_TypiClust_shared.csv",
+      "sha256": "75522910c4b671e99248154ee40d517da745332571473fd7dd34ae90bcd3f84b",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_RF_fresh_support_TypiClust_shared.csv"
+    },
+    {
+      "path": "tables/Fig6_his7_before_after_summary.csv",
+      "reference": "tables/Fig6_his7_before_after_summary.csv",
+      "sha256": "9942bc1df8a26e653e6b5c3c5b626423da50f630d95dbb9208cf66cc8ee6605e",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig6_his7_gate_occupancy_summary.csv",
+      "reference": "tables/Fig6_his7_gate_occupancy_summary.csv",
+      "sha256": "f17a6706eecf05c8ca871370774bcf28a2b4fb5174621f471a71000e19a58ea6",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Fig6_measured_landscape_absolute_errors.csv",
+      "sha256": "4d115e0ac2b535223c98508b937dea493b544c2f4a813e39580749237f2793a5",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_measured_landscape_absolute_errors.csv"
+    },
+    {
+      "path": "tables/Fig6_measured_landscape_error_differences.csv",
+      "sha256": "a0c7f4a9ce5a42151efae30d6eec12b2bc35328ccb1315f9751ea8e00cb8fa02",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_measured_landscape_error_differences.csv"
+    },
+    {
+      "path": "tables/Fig6_rf_confirmation_all_rows.csv",
+      "sha256": "de4f1be5b7ac07ffd93348be43643b20e3fb9b2931d2ba702a85cfcf762a1dfa",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_rf_confirmation_all_rows.csv"
+    },
+    {
+      "path": "tables/Fig6_rf_confirmation_seed_means.csv",
+      "sha256": "2a85349d15b4e2c3c7f3b209074adcb1b9f266cbd278ebc9bf0abfa18363a736",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_rf_confirmation_seed_means.csv"
+    },
+    {
+      "path": "tables/Fig6_rf_fresh_paired_contrasts.csv",
+      "sha256": "7e7360844722cabf6870e78938e1c18abf43a3b69e7e870cb17af2013ee20ab0",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_rf_fresh_paired_contrasts.csv"
+    },
+    {
+      "path": "tables/Fig6_rf_results_all_rows.csv",
+      "sha256": "eb345e534bf668495913256c7bb45fc7dea683dd2a868e5d81450f0a7456be8d",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_rf_results_all_rows.csv"
+    },
+    {
+      "path": "tables/Fig6_rf_results_seed_means.csv",
+      "sha256": "cd1c0a4ed0a110bb36d252cdcafc85e90ca80d6f67e6f69a729918ca2e338fdd",
+      "kind": "derived_csv",
+      "reference": "tables/Fig6_rf_results_seed_means.csv"
+    },
+    {
+      "path": "tables/Supplementary_Fig1_matched_distributions.csv",
+      "reference": "tables/Supplementary_Fig1_matched_distributions.csv",
+      "sha256": "d1da5e86cc913eb3eefc53915a41bc964fa67f3d43229b495a2fbb8394b0b5a9",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Supplementary_Fig1_risk_curves.csv",
+      "reference": "data/v15/matched_formation/risk_curves.csv",
+      "sha256": "5f267bee54f159662e7930ad3fa9be5790d603bc910df9db61bdb899bbbcd243",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/Supplementary_Fig1_seed_metrics.csv",
+      "reference": "data/v15/matched_formation/seed_metrics.csv",
+      "sha256": "bcf91c66a35098111f6f6a2e5bb709154188290c9c3244774256a39918155549",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/numeric_macros.csv",
+      "sha256": "1a5c8278d1e01f41f505decc447faf630a9837a9a12f484bd1186a20859c16c2",
+      "kind": "derived_csv",
+      "reference": "tables/numeric_macros.csv"
+    },
+    {
+      "path": "tables/raw_softmax_external_baselines.csv",
+      "sha256": "6461b5d7b5047b6913fac1f383d2f6df03e73fec222ce47509f5e78f0dbff460",
+      "kind": "derived_csv",
+      "reference": "tables/raw_softmax_external_baselines.csv"
+    },
+    {
+      "path": "tables/si_family_inference.csv",
+      "sha256": "740caa61393610a2730aaef4c17e06a38ca12aba84f37e5f61c58cc8cc0b84b4",
+      "kind": "si_numeric",
+      "reference": "tables/si_family_inference.csv"
+    },
+    {
+      "path": "tables/si_source_files.json",
+      "sha256": "6bf947b9fbf27c15999af383c30a3f1a694c3752e114ec9c6a398b91af635921",
+      "kind": "si_numeric_index",
+      "reference": "tables/si_source_files.json"
+    },
+    {
+      "path": "tables/si_table_index.json",
+      "sha256": "f6cc181f2b57ffb61a3c658adb9635852286e8631be0f4f0b60ac7163f6226a2",
+      "kind": "si_numeric_index",
+      "reference": "tables/si_table_index.json"
+    },
+    {
+      "path": "tables/si_table_source_map.csv",
+      "reference": "tables/si_table_source_map.csv",
+      "sha256": "daf6df6d52fb0b9ffc912d1100c7889806c5ff8cedc90dd33e6bfb0abb445ac5",
+      "kind": "source_map"
+    },
+    {
+      "path": "tables/v14_figure_provenance.json",
+      "reference": "tables/v14_figure_provenance.json",
+      "sha256": "b2dc5dc86ee7056ef88e50fb5b7d90da4f8c84b0751e9d440986cd628d7cf837",
+      "kind": "derived_statistics"
+    },
+    {
+      "path": "tables/v15_figure_provenance.json",
+      "reference": "tables/v15_figure_provenance.json",
+      "sha256": "a2482148070279bf8939852fda0e34820c9751d7c3850fa1b70bbce1470dbf3f",
+      "kind": "derived_statistics"
+    }
+  ],
+  "figures": [
+    "Fig1",
+    "Fig2",
+    "Fig3",
+    "Fig4",
+    "Fig5",
+    "Fig6",
+    "ED_Fig1",
+    "ED_Fig2",
+    "ED_Fig3",
+    "ED_Fig4",
+    "ED_Fig5",
+    "ED_Fig6",
+    "Supplementary_Fig1",
+    "Supplementary_Fig2"
+  ],
+  "numeric_tolerance": {
+    "rtol": 1e-09,
+    "atol": 1e-12
+  },
+  "notes": [
+    "All current builders run before verification.",
+    "Figure files are checked separately from numeric references.",
+    "A source hash or reconstruction test does not verify scientific assumptions."
+  ]
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "number": 1,
+    "label": "tab:s1",
+    "file": "datasets.tex",
+    "caption": "Available protein assay records and their roles. Totals precede experiment-specific filtering and subsampling."
+  },
+  {
+    "number": 2,
+    "label": "tab:s2",
+    "file": "rf_factorial.tex",
+    "caption": "RF log-variance factorial: all four arms and their dynamic endpoints (five seeds per arm). Error and jump are in percent and percentage points, respectively; duration is in protocol windows."
+  },
+  {
+    "number": 3,
+    "label": "tab:s3",
+    "file": "rf_recipes.tex",
+    "caption": "Dynamic endpoints for all five standard RF recipes (the same ten paired seed identifiers per recipe). Accuracy is the seed mean; other endpoints are mean $\\pm$ seed s.d. Calm and 10--90\\% rise duration use the reported protocol evaluation steps."
+  },
+  {
+    "number": 4,
+    "label": "tab:s4",
+    "file": "vision.tex",
+    "caption": "Complete sourced visual recipe means (five seeds per recipe). A dash denotes a field absent from that source table, rather than an inferred value."
+  },
+  {
+    "number": 5,
+    "label": "tab:s5",
+    "file": "protein_ge.tex",
+    "caption": "Natural low-to-high mutation-count evaluation. Mean $\\pm$ seed s.d. where shown; error, selected non-functional fraction and ECE are percentages. The confidence-threshold endpoint uses $\\hat p\\ge0.8$."
+  },
+  {
+    "number": 6,
+    "label": "tab:s6",
+    "file": "ln_factorial.tex",
+    "caption": "Complete LayerNorm by mutation-count factorial (five seeds per arm). Probe columns are all-$k$ fit / low-$k$ fit on the mixed-$k$ evaluation population. Selected non-functional fractions are percentages; the three selection endpoints are distinct."
+  },
+  {
+    "number": 7,
+    "label": "tab:s7",
+    "file": "physical_arrival.tex",
+    "caption": "All six prescribed physical schedules (the same five trained model seeds in each schedule). Predictions and observations use the common 24-window cap, $\\widehat T_{24}$ and $T_{24}$; mean $\\pm$ seed s.d. in unrescaled schedule windows. MAE uses per-run capped endpoints. PA-heavy seed 2404 is right censored for the uncapped arrival: its maximum observed risk is 42/180, below 25\\%."
+  },
+  {
+    "number": 8,
+    "label": "tab:s8",
+    "file": "hysteresis.tex",
+    "caption": "Dwell--reversal outcomes: 15 trained networks, each evaluated under two paths. Persistence is reported as a percentage; loop area uses the protocol stress coordinate."
+  },
+  {
+    "number": 9,
+    "label": "tab:s9",
+    "file": "ledger_forecast.tex",
+    "caption": "Post hoc CIFAR-10-C ledger forecasting diagnostic at the primary landmark (severity 3). The same three model seeds and 15 corruption families are reused."
+  },
+  {
+    "number": 10,
+    "label": "tab:s10",
+    "file": "temporal_order.tex",
+    "caption": "Fixed-terminal temporal-order intervention. The intervals are the event-level bootstrap summaries for the fixed readout."
+  },
+  {
+    "number": 11,
+    "label": "tab:s11",
+    "file": "cure_nested.tex",
+    "caption": "CURE strictly nested post hoc comparison at a 7.5\\% calibration false-alarm budget. All rows use the same nine static channels and confirmation field."
+  },
+  {
+    "number": 12,
+    "label": "tab:s12",
+    "file": "cifar_surge.tex",
+    "caption": "Retained sourced supporting result"
+  },
+  {
+    "number": 13,
+    "label": "tab:s13",
+    "file": "mechanism_ladder.tex",
+    "caption": "Single-scalar mechanism ladder: mean confirmation $J=$ timely-warning rate minus false-alarm rate. All five seeds are retained; counter-drift is a separate knockout."
+  },
+  {
+    "number": 14,
+    "label": "tab:s14",
+    "file": "rf_forecast.tex",
+    "caption": "Disjoint-object raw-softmax RF forecasting on the same FastMLP48 classifier. Entries give mean RMSE (Pearson $r$) across five seeds. All regimes predict $R_{t+3}-R_t$ with ridge penalty $\\alpha=10$; every fitted comparator in the source table is retained."
+  },
+  {
+    "number": 15,
+    "label": "tab:s15",
+    "file": "baseline_inputs.tex",
+    "caption": "Comparator inputs and adaptation scope. Source calibration labels and contemporaneous target labels are distinguished."
+  },
+  {
+    "number": 16,
+    "label": "tab:s16",
+    "file": "monitor_environments.tex",
+    "caption": "All 17 raw-softmax environments. \\textbf{a,} Diagnostic and reference-monitor results. D1--D9 are development environments and H1--H8 are held out. PHCM timely and false-alarm rates accompany $J$; the final column is the nominal paired-seed $p$ for $\\Delta J$. Per-environment comparisons are exploratory."
+  },
+  {
+    "number": 17,
+    "label": "tab:s17",
+    "file": "cure_registered.tex",
+    "caption": "Registered CURE warning by classifier-head seed. Five heads share one frozen backbone."
+  },
+  {
+    "number": 18,
+    "label": "tab:s18",
+    "file": "cure_summary.tex",
+    "caption": "CURE marginal-summary methods under matched calibration protocols. Adaptations use available quantile and class-mean summaries; all L1--L4 rows additionally retain mean representation norm, present among L1\\textquotesingle s seven inputs. L2, L3 and L4 have 15, 22 and 26 inputs, respectively. The four-channel OT-PHCM readout produces 43/72 timely warnings and 10/78 false alarms."
+  },
+  {
+    "number": 19,
+    "label": "tab:s19",
+    "file": "cure_small.tex",
+    "caption": "Retained sourced supporting result"
+  },
+  {
+    "number": 20,
+    "label": "tab:s20",
+    "file": "cure_repair.tex",
+    "caption": "Registered CURE calibration-gated update, with abstention retained in the five-head summary."
+  },
+  {
+    "number": 21,
+    "label": "tab:s21",
+    "file": "protein_transfer.tex",
+    "caption": "Complete bounded-monitor transfer means (five seeds). Each task reports next-shell screening RMSE and Spearman correlation for the endpoint defined above. N$\\to$C natural and pocket tasks are separate; current-$k=4$--5 and current-$k=4$ are related AAV2 evaluations, scored on the next shell."
+  },
+  {
+    "number": 22,
+    "label": "tab:s22",
+    "file": "system_scaling.tex",
+    "caption": "Retained sourced supporting result"
+  },
+  {
+    "number": 23,
+    "label": "tab:s23",
+    "file": "support_arms.tex",
+    "caption": "Common-field four-arm training intervention (five paired training seeds, two paths each). Risk and normalized path area are proportions. The crossing fraction uses the same frozen boundary in every arm."
+  },
+  {
+    "number": 24,
+    "label": "tab:s24",
+    "file": "support_decomposition.tex",
+    "caption": "Mean risk-improvement decomposition relative to baseline, with paths averaged within each of five seeds."
+  },
+  {
+    "number": 25,
+    "label": "tab:s25",
+    "file": "rf_acquisition.tex",
+    "caption": "RF post-acquisition error, first averaged over the same 20 support-by-budget cells within each seed. Mean $\\pm$ s.d. is across five model seeds; all policies are retained."
+  },
+  {
+    "number": 26,
+    "label": "tab:s26",
+    "file": "rf_support_budget.tex",
+    "caption": "All 20 RF support-by-budget cells (five-seed means). Errors and Hazard minus Coverage are in percent/percentage points; the final column is the actual selected share in the four shear stations."
+  },
+  {
+    "number": 27,
+    "label": "tab:s27",
+    "file": "rf_lambda.tex",
+    "caption": "RF gate-threshold sensitivity at budget 128 (five seeds). Support groups are descriptive bins, not mathematically guaranteed regimes."
+  },
+  {
+    "number": 28,
+    "label": "tab:s28",
+    "file": "rf_hyperparameters.tex",
+    "caption": "Selector-only sensitivity, $B=64$. Coverage is the percentage of stations queried; shear share is the percentage of queries assigned to four high-weight stations. Actual ambient-support counts are 0, 30 and 512; the 30-point construction leaves one station empty. Five support-construction seeds are averaged without classifier retraining."
+  },
+  {
+    "number": 29,
+    "label": "tab:s29",
+    "file": "his_audit.tex",
+    "caption": "Residue-block co-occurrence in the complete HIS7 assay. The overlap column sums off-diagonal intersections for each major block. Zero overlap reflects the sampled library design."
+  },
+  {
+    "number": 30,
+    "label": "tab:s30",
+    "file": "his_rotated.tex",
+    "caption": "Controlled rotated HIS7 acquisition: all five support regimes, ten seeds and seven policies. Error is a percentage; Top-80 counts functional variants in the fixed test set ranked after updating. Regret takes the maximum after seed averaging."
+  },
+  {
+    "number": 31,
+    "label": "tab:s31",
+    "file": "natural_four.tex",
+    "caption": "Complete four-protein support-prior replay: each cell averages five support conditions and five seeds. Error is percent; hits are functional variants among the Top-80. Initial label totals differ between support conditions."
+  },
+  {
+    "number": 32,
+    "label": "tab:s32",
+    "file": "natural_gate.tex",
+    "caption": "Measured-landscape support index and gate, shown as mean $\\widehat\\Lambda$ / mean $g$ over five seeds. Averaging the gate is distinct from applying the gate to mean $\\widehat\\Lambda$."
+  },
+  {
+    "number": 33,
+    "label": "tab:s33",
+    "file": "ln_inference.tex",
+    "caption": "Complete LN factorial comparisons. Each protein defines a 36-test BH family. Errors, calibration error and selected non-functional fractions use percentage-point differences; correlations and probe $R^2$ use their native scales. Contrast signs are stated explicitly."
+  },
+  {
+    "number": 34,
+    "label": "tab:s34",
+    "file": "transfer_inference.tex",
+    "caption": "Complete comparisons of RMSE for predicting next-shell screening risk, as defined in Supplementary Note 6.8. Each transfer task is an eight-test BH family with five paired model seeds. Tail summary denotes the two-input tail readout; tail plus OT-PHCM adds two transport inputs."
+  },
+  {
+    "number": 35,
+    "label": "tab:s35",
+    "file": "acquisition_inference.tex",
+    "caption": "Complete Adaptive-versus-comparator mean-error tests: six for HIS7 and eight for RF. Effects are percentage points. BH adjustment is separate for the two families. All comparator rows use the same within-seed averaging rule."
+  },
+  {
+    "number": 36,
+    "label": "tab:s36",
+    "file": "monitor_complete.tex",
+    "caption": "Complete-coverage and matched-subset fixed-monitor comparisons."
+  },
+  {
+    "number": 37,
+    "label": "tab:s37",
+    "file": "gate_means.tex",
+    "caption": "Matched acquisition means in both seed sets. Errors are percentages; uncertainty is the sample standard deviation of within-seed averages. RF has 20 support--budget conditions per seed and HIS7 has five rotated support conditions. TypiClust uses the same acquisition representation as the other policies."
+  },
+  {
+    "number": 38,
+    "label": "tab:s38",
+    "file": "gate_inference.tex",
+    "caption": "Complete paired acquisition contrasts. Improvement is comparator error minus primary-policy error, in percentage points; a positive value favours the policy named first. Intervals are two-sided 95\\% Student intervals over five RF or ten HIS7 seed differences. All four tests in each task--seed-set family enter BH adjustment."
+  },
+  {
+    "number": 39,
+    "label": "tab:s39",
+    "file": "gate_conditions.tex",
+    "caption": "Complete support-stratified contrasts against the fixed mixture. Positive differences favour the named adaptive policy. RF budgets are averaged within each seed and support level; HIS7 uses its fixed 48-query budget. Intervals are descriptive paired 95\\% Student intervals within the displayed condition, without a separate multiplicity claim. The two seed sets remain separate, including the HIS7 four-empty-segment reversal."
+  },
+  {
+    "number": 40,
+    "label": "tab:s40",
+    "file": "protein_counts.tex",
+    "caption": "Actual sequence counts after the specified filters and GB1 high-order cap. Training and validation use $k\\le2$; higher-order evaluation uses retained $3\\le k\\le7$ variants. Counts are constant across the five split seeds, while the split identities and label counts are supplied separately. Higher-order functional percentage uses the measured binary assay label."
+  },
+  {
+    "number": 41,
+    "label": "tab:s41",
+    "file": "transfer_counts.tex",
+    "caption": "Bounded-transfer cohort and selection counts. Source and target cohort counts are per model seed. Minimum and maximum predicted-functional counts range across target cohorts and all five model seeds; the fallback column counts empty selections. Across all constructions there are 115 distinct cohort definitions per seed, giving 575 cohort--seed records. Related tasks reuse cohorts and underlying measured variants; these records are not independent biological replicates. Source Data includes all 5,830 task/readout/cohort predictions."
+  },
+  {
+    "number": 42,
+    "label": "tab:s42",
+    "file": "v10_tab42_cert_tightness.tex",
+    "caption": "Conditional discrepancy-radius grid"
+  },
+  {
+    "number": 43,
+    "label": "tab:s43",
+    "file": "v10_tab43_zero_cliff_cal.tex",
+    "caption": "Control-only and labelled-path calibration"
+  },
+  {
+    "number": 44,
+    "label": "tab:s44",
+    "file": "v10_tab44_prop_s15_five_term.tex",
+    "caption": "Cohort-transition diagnostic summaries"
+  },
+  {
+    "number": 45,
+    "label": "tab:s45",
+    "file": "v10_tab45_iso192_unsup_closedloop.tex",
+    "caption": "RF fixed totals, partition features and alarm-triggered repair"
+  },
+  {
+    "number": 46,
+    "label": "tab:s46",
+    "file": "v10_tab46_his7_iso_spatial.tex",
+    "caption": "HIS7 fixed-total support allocation and budget interaction"
+  },
+  {
+    "number": 47,
+    "label": "tab:s47",
+    "file": "v14_tab47_his7_factorial.tex",
+    "caption": "Matched HIS7 gate-by-occupancy factorial follow-up"
+  },
+  {
+    "number": 48,
+    "label": "tab:s48",
+    "file": "v15_tab48_matched_formation.tex",
+    "caption": "Matched initial geometry and physical risk"
+  }
+]

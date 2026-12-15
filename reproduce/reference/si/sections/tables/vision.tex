@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\caption{Complete sourced visual recipe means (five seeds per recipe). A dash denotes a field absent from that source table, rather than an inferred value.}\label{tab:s4}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.409889\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.087047\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.095226\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.064705\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.127726\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.117519\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.097888\PublicationTableWidth}@{}}
+\toprule
+Benchmark / recipe & Acc. (\%) & CV $\|\nabla m\|$ & CV $d$ & Err $w_5$ (\%) & 2-step (pp) & Duration \\
+\midrule
+Spatial patterns / Diffuse Shell & 98.07 & -- & 0.512 & 7.73 & 25.87 & 9.11 \\
+Spatial patterns / Broad Shell & 99.57 & -- & 0.391 & 5.07 & 28.93 & 7.64 \\
+Spatial patterns / Sharp Shell & 100.00 & -- & 0.339 & 4.13 & 31.87 & 7.24 \\
+Spatial patterns / Collapsed Shell & 100.00 & -- & 0.341 & 2.67 & 34.93 & 6.74 \\
+CIFAR-10 pixels / Standard CE GN & 94.60 & 0.877 & 1.037 & 14.50 & 19.10 & 14.07 \\
+CIFAR-10 pixels / Focal g3.0 GN & 93.60 & 0.373 & 0.644 & 15.50 & 19.70 & 13.30 \\
+CIFAR-10 pixels / Unconstr LS0.20 GN & 94.42 & 1.159 & 0.641 & 15.30 & 18.40 & 13.56 \\
+CIFAR-10 pixels / BiLip SN LS0.25 & 93.25 & 0.232 & 0.451 & 13.50 & 21.30 & 10.62 \\
+CIFAR-10 features / Standard CE LN & 94.76 & 1.103 & 0.569 & 8.45 & 34.98 & 7.17 \\
+CIFAR-10 features / Focal g3.0 LN & 94.74 & 0.671 & 0.478 & 7.38 & 33.50 & 7.25 \\
+CIFAR-10 features / Unconstr LS LN & 94.78 & 1.106 & 0.392 & 8.49 & 29.75 & 8.20 \\
+CIFAR-10 features / BiLip SN LS0.25 & 94.85 & 0.106 & 0.223 & 3.89 & 65.48 & 3.41 \\
+\bottomrule\end{tabular}
+\end{table}

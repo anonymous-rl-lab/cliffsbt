@@ -1,0 +1,172 @@
+[
+  {
+    "seed": 303,
+    "kappa_0": 0,
+    "step": "base_and_gate_selection",
+    "seconds": 2.904270887374878
+  },
+  {
+    "seed": 303,
+    "kappa_0": 0,
+    "budget": 32,
+    "step": "budget_queries_and_training",
+    "seconds": 1.1089515686035156
+  },
+  {
+    "seed": 303,
+    "kappa_0": 0,
+    "budget": 64,
+    "step": "budget_queries_and_training",
+    "seconds": 1.3884904384613037
+  },
+  {
+    "seed": 303,
+    "kappa_0": 0,
+    "budget": 128,
+    "step": "budget_queries_and_training",
+    "seconds": 1.5975005626678467
+  },
+  {
+    "seed": 303,
+    "kappa_0": 0,
+    "budget": 256,
+    "step": "budget_queries_and_training",
+    "seconds": 2.026137590408325
+  },
+  {
+    "seed": 303,
+    "kappa_0": 32,
+    "step": "base_and_gate_selection",
+    "seconds": 1.9721581935882568
+  },
+  {
+    "seed": 303,
+    "kappa_0": 32,
+    "budget": 32,
+    "step": "budget_queries_and_training",
+    "seconds": 2.576704978942871
+  },
+  {
+    "seed": 303,
+    "kappa_0": 32,
+    "budget": 64,
+    "step": "budget_queries_and_training",
+    "seconds": 3.162555456161499
+  },
+  {
+    "seed": 303,
+    "kappa_0": 32,
+    "budget": 128,
+    "step": "budget_queries_and_training",
+    "seconds": 3.674863576889038
+  },
+  {
+    "seed": 303,
+    "kappa_0": 32,
+    "budget": 256,
+    "step": "budget_queries_and_training",
+    "seconds": 4.3487513065338135
+  },
+  {
+    "seed": 303,
+    "kappa_0": 64,
+    "step": "base_and_gate_selection",
+    "seconds": 3.0460424423217773
+  },
+  {
+    "seed": 303,
+    "kappa_0": 64,
+    "budget": 32,
+    "step": "budget_queries_and_training",
+    "seconds": 4.095854997634888
+  },
+  {
+    "seed": 303,
+    "kappa_0": 64,
+    "budget": 64,
+    "step": "budget_queries_and_training",
+    "seconds": 4.481518745422363
+  },
+  {
+    "seed": 303,
+    "kappa_0": 64,
+    "budget": 128,
+    "step": "budget_queries_and_training",
+    "seconds": 4.653911352157593
+  },
+  {
+    "seed": 303,
+    "kappa_0": 64,
+    "budget": 256,
+    "step": "budget_queries_and_training",
+    "seconds": 3.059000253677368
+  },
+  {
+    "seed": 303,
+    "kappa_0": 192,
+    "step": "base_and_gate_selection",
+    "seconds": 1.0498619079589844
+  },
+  {
+    "seed": 303,
+    "kappa_0": 192,
+    "budget": 32,
+    "step": "budget_queries_and_training",
+    "seconds": 1.6001906394958496
+  },
+  {
+    "seed": 303,
+    "kappa_0": 192,
+    "budget": 64,
+    "step": "budget_queries_and_training",
+    "seconds": 1.8019213676452637
+  },
+  {
+    "seed": 303,
+    "kappa_0": 192,
+    "budget": 128,
+    "step": "budget_queries_and_training",
+    "seconds": 1.474778175354004
+  },
+  {
+    "seed": 303,
+    "kappa_0": 192,
+    "budget": 256,
+    "step": "budget_queries_and_training",
+    "seconds": 1.6014463901519775
+  },
+  {
+    "seed": 303,
+    "kappa_0": 512,
+    "step": "base_and_gate_selection",
+    "seconds": 0.9651930332183838
+  },
+  {
+    "seed": 303,
+    "kappa_0": 512,
+    "budget": 32,
+    "step": "budget_queries_and_training",
+    "seconds": 1.5045051574707031
+  },
+  {
+    "seed": 303,
+    "kappa_0": 512,
+    "budget": 64,
+    "step": "budget_queries_and_training",
+    "seconds": 1.7546892166137695
+  },
+  {
+    "seed": 303,
+    "kappa_0": 512,
+    "budget": 128,
+    "step": "budget_queries_and_training",
+    "seconds": 1.7858190536499023
+  },
+  {
+    "seed": 303,
+    "kappa_0": 512,
+    "budget": 256,
+    "step": "budget_queries_and_training",
+    "seconds": 1.844391107559204
+  }
+]

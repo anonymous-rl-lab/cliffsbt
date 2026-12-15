@@ -1,0 +1,61 @@
+\textbf{a. RF: five seed means over 20 support--budget cells}\par\smallskip
+\PublicationTableSetup{4}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.203606\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.389873\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.406521\PublicationTableWidth}@{}}
+\toprule
+Policy & Mean test error (\%) & Max. cell regret (pp) \\
+\midrule
+Random & 13.132 $\pm$ 0.214 & 14.333 \\
+Coverage & 12.649 $\pm$ 0.364 & 13.510 \\
+CoreSet & 12.387 $\pm$ 0.583 & 11.094 \\
+Hazard & 16.118 $\pm$ 1.221 & 29.979 \\
+Entropy & 18.689 $\pm$ 1.100 & 39.000 \\
+BADGE & 14.440 $\pm$ 1.113 & 25.292 \\
+Fixed mix & 13.780 $\pm$ 0.409 & 22.385 \\
+Adaptive & 9.599 $\pm$ 0.340 & 1.187 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\textbf{b. HIS7: ten seed means over five rotated regimes}\par\smallskip
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.162120\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.228110\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.348116\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.261654\PublicationTableWidth}@{}}
+\toprule
+Policy & Test error (\%) & Top-80 functional hits & Max. regret (pp) \\
+\midrule
+Random & 21.91 $\pm$ 1.81 & 72.28 $\pm$ 2.12 & 2.06 \\
+Coverage & 21.75 $\pm$ 1.75 & 72.94 $\pm$ 2.27 & 1.73 \\
+CoreSet & 21.46 $\pm$ 1.41 & 73.14 $\pm$ 2.88 & 1.77 \\
+Hazard & 21.77 $\pm$ 2.30 & 76.14 $\pm$ 1.93 & 3.97 \\
+BADGE & 21.54 $\pm$ 1.59 & 69.42 $\pm$ 2.68 & 3.81 \\
+Fixed mix & 21.36 $\pm$ 1.94 & 72.08 $\pm$ 2.16 & 3.43 \\
+Adaptive & 20.36 $\pm$ 1.44 & 74.68 $\pm$ 1.79 & 0.24 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\textbf{c. Measured-landscape replay: mean test error (\%)}\par\smallskip
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.168577\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.132153\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.152372\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.144307\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.119964\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.136314\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.146313\PublicationTableWidth}@{}}
+\toprule
+Landscape & Random & Coverage & CoreSet & Hazard & BADGE & Adaptive \\
+\midrule
+avGFP & 24.19 & 24.93 & 25.94 & 23.91 & 23.25 & 24.60 \\
+HIS7 & 18.85 & 18.65 & 18.48 & 18.65 & 18.22 & 17.87 \\
+GB1 & 8.03 & 8.19 & 8.30 & 7.53 & 7.53 & 7.89 \\
+AAV2 & 27.40 & 28.00 & 27.56 & 27.51 & 27.03 & 27.70 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\textbf{d. Measured-landscape replay: mean functional hits among top 80}\par\smallskip
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.168577\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.132153\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.152372\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.144307\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.119964\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.136314\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.146313\PublicationTableWidth}@{}}
+\toprule
+Landscape & Random & Coverage & CoreSet & Hazard & BADGE & Adaptive \\
+\midrule
+avGFP & 75.96 & 75.92 & 75.88 & 76.28 & 76.00 & 75.24 \\
+HIS7 & 73.32 & 75.04 & 75.56 & 72.16 & 74.16 & 75.12 \\
+GB1 & 39.88 & 38.32 & 39.64 & 41.80 & 42.56 & 40.92 \\
+AAV2 & 70.96 & 70.32 & 72.20 & 70.08 & 70.12 & 70.28 \\
+\bottomrule
+\end{tabular}

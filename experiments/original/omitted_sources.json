@@ -1,0 +1,17 @@
+[
+  {
+    "source": "original_repro/experiments/cure_or/code/run_phase1.py",
+    "source_sha256": "15700e033f10aab3ac164477f9868a0c5c5044805c10b92dd337a05b456b12b9",
+    "reason": "Incomplete historical stage script omitted; missing original feature/prediction cache and commitment manifest. The formal package does not advertise this as a runnable pipeline."
+  },
+  {
+    "source": "original_repro/experiments/cure_or/code/run_phase2.py",
+    "source_sha256": "ceb5dac1d41690e6a5304b67696395830521208ee961aec6a0f8be1823cd3e6a",
+    "reason": "Incomplete historical stage script omitted; missing original feature/prediction cache and commitment manifest. The formal package does not advertise this as a runnable pipeline."
+  },
+  {
+    "source": "original_repro/experiments/cure_or/code/data_access.py",
+    "source_sha256": "8bee557c85bbdea1a2b9c3cdf1938738f916e0ec5962fb468ff193cf5c9f9527",
+    "reason": "Incomplete historical stage script omitted; missing original feature/prediction cache and commitment manifest. The formal package does not advertise this as a runnable pipeline."
+  }
+]

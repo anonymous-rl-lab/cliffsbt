@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{Selector-only sensitivity, $B=64$. Coverage is the percentage of stations queried; shear share is the percentage of queries assigned to four high-weight stations. Actual ambient-support counts are 0, 30 and 512; the 30-point construction leaves one station empty. Five support-construction seeds are averaged without classifier retraining.}\label{tab:s28}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.465931\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.152644\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.111816\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.127142\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.142467\PublicationTableWidth}@{}}
+\toprule
+Configuration & 0: coverage & 0: shear & 30: shear & 512: shear \\
+\midrule
+Canonical: $p=3$, $\alpha_V/\alpha_S=.55/.65$, $n_*=3$ & 100.0 & 25.0 & 23.44 & 96.88 \\
+Gate power $p=1$ & 100.0 & 25.0 & 23.44 & 96.88 \\
+Gate power $p=2$ & 100.0 & 25.0 & 23.44 & 96.88 \\
+Gate power $p=5$ & 100.0 & 25.0 & 23.44 & 96.88 \\
+Weights $\alpha_V/\alpha_S=.40/.50$ & 100.0 & 25.0 & 23.44 & 91.25 \\
+Weights $\alpha_V/\alpha_S=.70/.80$ & 100.0 & 25.0 & 23.44 & 100.00 \\
+Support scale $n_*=2$ & 100.0 & 25.0 & 23.44 & 96.88 \\
+Support scale $n_*=5$ & 100.0 & 25.0 & 23.44 & 96.88 \\
+Fixed mixture, $g=.5$ & 100.0 & 59.1 & 67.50 & 95.31 \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,5 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+# Preserve exact source/result bytes for SHA256-based provenance on Windows.
+data/** -text
+tables/** -text
+*.npz binary
+*.gz binary
 *.pdf binary
 *.png binary
-*.npz binary
-*.npy binary
-* text=auto eol=lf

@@ -1,0 +1,191 @@
+family,task,endpoint,contrast,estimate,nominal_p,n_seeds,source,family_bh_q
+LN factorial / avGFP,avGFP,dud_fdr_p80_pct,LN minus NoLN (no k),-0.9049,0.264564,5,stage3_layernorm_2x2_paired_tests.csv,0.38097216
+LN factorial / avGFP,avGFP,dud_fdr_p80_pct,k increment with LN,-2.1069,0.112765,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,dud_fdr_p80_pct,k increment without LN,0.3439,0.124827,5,stage3_layernorm_2x2_paired_tests.csv,0.249654
+LN factorial / avGFP,avGFP,dud_fdr_p80_pct,LN by k interaction,-2.4508,0.098215,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top250_pct,LN minus NoLN (no k),-20.96,0.003543,5,stage3_layernorm_2x2_paired_tests.csv,0.031887
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top250_pct,k increment with LN,-2.96,0.014872,5,stage3_layernorm_2x2_paired_tests.csv,0.07648457142857143
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top250_pct,k increment without LN,-2.88,0.679144,5,stage3_layernorm_2x2_paired_tests.csv,0.7886833548387097
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top250_pct,LN by k interaction,-0.08,0.990264,5,stage3_layernorm_2x2_paired_tests.csv,0.990264
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top20pct_cov_pct,LN minus NoLN (no k),-20.1583,4e-06,5,stage3_layernorm_2x2_paired_tests.csv,0.000144
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top20pct_cov_pct,k increment with LN,-2.8527,8.2e-05,5,stage3_layernorm_2x2_paired_tests.csv,0.001476
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top20pct_cov_pct,k increment without LN,-0.2149,0.85629,5,stage3_layernorm_2x2_paired_tests.csv,0.9312659999999999
+LN factorial / avGFP,avGFP,dud_fdr_fixed_top20pct_cov_pct,LN by k interaction,-2.6378,0.061939,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,high_k_ece_pct,LN minus NoLN (no k),-1.1146,0.235041,5,stage3_layernorm_2x2_paired_tests.csv,0.36789026086956517
+LN factorial / avGFP,avGFP,high_k_ece_pct,k increment with LN,-2.3145,0.104798,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,high_k_ece_pct,k increment without LN,0.382,0.138462,5,stage3_layernorm_2x2_paired_tests.csv,0.2553804
+LN factorial / avGFP,avGFP,high_k_ece_pct,LN by k interaction,-2.6965,0.092139,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,high_k_err_pct,LN minus NoLN (no k),-0.4161,0.612461,5,stage3_layernorm_2x2_paired_tests.csv,0.7602964137931034
+LN factorial / avGFP,avGFP,high_k_err_pct,k increment with LN,-2.0327,0.082854,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,high_k_err_pct,k increment without LN,0.4071,0.107095,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,high_k_err_pct,LN by k interaction,-2.4398,0.071198,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,hidden_linear_k_R2_allk,LN minus NoLN (no k),-0.0656,0.073045,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / avGFP,avGFP,hidden_linear_k_R2_allk,k increment with LN,0.0064,0.675511,5,stage3_layernorm_2x2_paired_tests.csv,0.7886833548387097
+LN factorial / avGFP,avGFP,hidden_linear_k_R2_allk,k increment without LN,0.0148,0.595507,5,stage3_layernorm_2x2_paired_tests.csv,0.7602964137931034
+LN factorial / avGFP,avGFP,hidden_linear_k_R2_allk,LN by k interaction,-0.0084,0.7907,5,stage3_layernorm_2x2_paired_tests.csv,0.8895375
+LN factorial / avGFP,avGFP,hidden_norm_k_pearson_r,LN minus NoLN (no k),-0.2242,0.006282,5,stage3_layernorm_2x2_paired_tests.csv,0.037692
+LN factorial / avGFP,avGFP,hidden_norm_k_pearson_r,k increment with LN,0.0038,0.957891,5,stage3_layernorm_2x2_paired_tests.csv,0.9852593142857143
+LN factorial / avGFP,avGFP,hidden_norm_k_pearson_r,k increment without LN,-0.0081,0.443316,5,stage3_layernorm_2x2_paired_tests.csv,0.591088
+LN factorial / avGFP,avGFP,hidden_norm_k_pearson_r,LN by k interaction,0.0118,0.879529,5,stage3_layernorm_2x2_paired_tests.csv,0.9312659999999999
+LN factorial / avGFP,avGFP,within_k3_spearman_rho,LN minus NoLN (no k),-0.0478,0.002393,5,stage3_layernorm_2x2_paired_tests.csv,0.028716000000000002
+LN factorial / avGFP,avGFP,within_k3_spearman_rho,k increment with LN,0.0103,0.262756,5,stage3_layernorm_2x2_paired_tests.csv,0.38097216
+LN factorial / avGFP,avGFP,within_k3_spearman_rho,k increment without LN,-0.0043,0.349117,5,stage3_layernorm_2x2_paired_tests.csv,0.48339276923076924
+LN factorial / avGFP,avGFP,within_k3_spearman_rho,LN by k interaction,0.0146,0.186288,5,stage3_layernorm_2x2_paired_tests.csv,0.3048349090909091
+LN factorial / avGFP,avGFP,within_k4_spearman_rho,LN minus NoLN (no k),0.0535,0.005825,5,stage3_layernorm_2x2_paired_tests.csv,0.037692
+LN factorial / avGFP,avGFP,within_k4_spearman_rho,k increment with LN,0.0134,0.141878,5,stage3_layernorm_2x2_paired_tests.csv,0.2553804
+LN factorial / avGFP,avGFP,within_k4_spearman_rho,k increment without LN,-0.0104,0.174757,5,stage3_layernorm_2x2_paired_tests.csv,0.29958342857142856
+LN factorial / avGFP,avGFP,within_k4_spearman_rho,LN by k interaction,0.0238,0.099707,5,stage3_layernorm_2x2_paired_tests.csv,0.2387964705882353
+LN factorial / AAV2,AAV2,dud_fdr_p80_pct,LN minus NoLN (no k),3.0238,0.005709,5,stage3_layernorm_2x2_paired_tests.csv,0.039816000000000004
+LN factorial / AAV2,AAV2,dud_fdr_p80_pct,k increment with LN,-1.3074,0.009413,5,stage3_layernorm_2x2_paired_tests.csv,0.04077490909090909
+LN factorial / AAV2,AAV2,dud_fdr_p80_pct,k increment without LN,-1.8436,0.000236,5,stage3_layernorm_2x2_paired_tests.csv,0.004248
+LN factorial / AAV2,AAV2,dud_fdr_p80_pct,LN by k interaction,0.5362,0.27227,5,stage3_layernorm_2x2_paired_tests.csv,0.40840499999999996
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top250_pct,LN minus NoLN (no k),-5.28,0.239373,5,stage3_layernorm_2x2_paired_tests.csv,0.40840499999999996
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top250_pct,k increment with LN,-4.08,0.266965,5,stage3_layernorm_2x2_paired_tests.csv,0.40840499999999996
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top250_pct,k increment without LN,-1.68,0.737897,5,stage3_layernorm_2x2_paired_tests.csv,0.781302705882353
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top250_pct,LN by k interaction,-2.4,0.703487,5,stage3_layernorm_2x2_paired_tests.csv,0.781302705882353
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top20pct_cov_pct,LN minus NoLN (no k),-4.6696,0.048723,5,stage3_layernorm_2x2_paired_tests.csv,0.1252877142857143
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top20pct_cov_pct,k increment with LN,-1.9613,0.041665,5,stage3_layernorm_2x2_paired_tests.csv,0.11538000000000001
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top20pct_cov_pct,k increment without LN,-2.2869,0.165007,5,stage3_layernorm_2x2_paired_tests.csv,0.330014
+LN factorial / AAV2,AAV2,dud_fdr_fixed_top20pct_cov_pct,LN by k interaction,0.3256,0.875828,5,stage3_layernorm_2x2_paired_tests.csv,0.9008516571428572
+LN factorial / AAV2,AAV2,high_k_ece_pct,LN minus NoLN (no k),3.0362,0.002366,5,stage3_layernorm_2x2_paired_tests.csv,0.021294
+LN factorial / AAV2,AAV2,high_k_ece_pct,k increment with LN,-0.8046,0.010836,5,stage3_layernorm_2x2_paired_tests.csv,0.04077490909090909
+LN factorial / AAV2,AAV2,high_k_ece_pct,k increment without LN,-0.6731,0.012459,5,stage3_layernorm_2x2_paired_tests.csv,0.04077490909090909
+LN factorial / AAV2,AAV2,high_k_ece_pct,LN by k interaction,-0.1315,0.706727,5,stage3_layernorm_2x2_paired_tests.csv,0.781302705882353
+LN factorial / AAV2,AAV2,high_k_err_pct,LN minus NoLN (no k),1.6143,0.006636,5,stage3_layernorm_2x2_paired_tests.csv,0.039816000000000004
+LN factorial / AAV2,AAV2,high_k_err_pct,k increment with LN,-0.4444,0.011437,5,stage3_layernorm_2x2_paired_tests.csv,0.04077490909090909
+LN factorial / AAV2,AAV2,high_k_err_pct,k increment without LN,-0.2344,0.305836,5,stage3_layernorm_2x2_paired_tests.csv,0.4234652307692308
+LN factorial / AAV2,AAV2,high_k_err_pct,LN by k interaction,-0.2099,0.462169,5,stage3_layernorm_2x2_paired_tests.csv,0.5942172857142857
+LN factorial / AAV2,AAV2,hidden_linear_k_R2_allk,LN minus NoLN (no k),-0.0346,0.25148,5,stage3_layernorm_2x2_paired_tests.csv,0.40840499999999996
+LN factorial / AAV2,AAV2,hidden_linear_k_R2_allk,k increment with LN,-0.0215,0.10594,5,stage3_layernorm_2x2_paired_tests.csv,0.23836500000000002
+LN factorial / AAV2,AAV2,hidden_linear_k_R2_allk,k increment without LN,-0.0173,0.587127,5,stage3_layernorm_2x2_paired_tests.csv,0.7045524
+LN factorial / AAV2,AAV2,hidden_linear_k_R2_allk,LN by k interaction,-0.0042,0.902426,5,stage3_layernorm_2x2_paired_tests.csv,0.902426
+LN factorial / AAV2,AAV2,hidden_norm_k_pearson_r,LN minus NoLN (no k),-0.5773,2e-06,5,stage3_layernorm_2x2_paired_tests.csv,7.2e-05
+LN factorial / AAV2,AAV2,hidden_norm_k_pearson_r,k increment with LN,-0.0393,0.130924,5,stage3_layernorm_2x2_paired_tests.csv,0.27725082352941177
+LN factorial / AAV2,AAV2,hidden_norm_k_pearson_r,k increment without LN,0.0124,0.484247,5,stage3_layernorm_2x2_paired_tests.csv,0.6011342068965517
+LN factorial / AAV2,AAV2,hidden_norm_k_pearson_r,LN by k interaction,-0.0517,0.027008,5,stage3_layernorm_2x2_paired_tests.csv,0.081024
+LN factorial / AAV2,AAV2,within_k3_spearman_rho,LN minus NoLN (no k),-0.0351,0.002226,5,stage3_layernorm_2x2_paired_tests.csv,0.021294
+LN factorial / AAV2,AAV2,within_k3_spearman_rho,k increment with LN,0.0015,0.732323,5,stage3_layernorm_2x2_paired_tests.csv,0.781302705882353
+LN factorial / AAV2,AAV2,within_k3_spearman_rho,k increment without LN,-0.0029,0.093353,5,stage3_layernorm_2x2_paired_tests.csv,0.22404720000000003
+LN factorial / AAV2,AAV2,within_k3_spearman_rho,LN by k interaction,0.0044,0.292308,5,stage3_layernorm_2x2_paired_tests.csv,0.42092352000000005
+LN factorial / AAV2,AAV2,within_k4_spearman_rho,LN minus NoLN (no k),-0.0315,0.009863,5,stage3_layernorm_2x2_paired_tests.csv,0.04077490909090909
+LN factorial / AAV2,AAV2,within_k4_spearman_rho,k increment with LN,0.0058,0.252628,5,stage3_layernorm_2x2_paired_tests.csv,0.40840499999999996
+LN factorial / AAV2,AAV2,within_k4_spearman_rho,k increment without LN,-0.0032,0.385001,5,stage3_layernorm_2x2_paired_tests.csv,0.5133346666666666
+LN factorial / AAV2,AAV2,within_k4_spearman_rho,LN by k interaction,0.0089,0.176015,5,stage3_layernorm_2x2_paired_tests.csv,0.33350210526315793
+LN factorial / GB1,GB1,dud_fdr_p80_pct,LN minus NoLN (no k),-8.4138,0.001457,5,stage3_layernorm_2x2_paired_tests.csv,0.013113
+LN factorial / GB1,GB1,dud_fdr_p80_pct,k increment with LN,-1.4621,0.17022,5,stage3_layernorm_2x2_paired_tests.csv,0.38299500000000003
+LN factorial / GB1,GB1,dud_fdr_p80_pct,k increment without LN,0.0537,0.921378,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,dud_fdr_p80_pct,LN by k interaction,-1.5158,0.051426,5,stage3_layernorm_2x2_paired_tests.csv,0.157677
+LN factorial / GB1,GB1,dud_fdr_fixed_top250_pct,LN minus NoLN (no k),-14.8,0.01041,5,stage3_layernorm_2x2_paired_tests.csv,0.06246000000000001
+LN factorial / GB1,GB1,dud_fdr_fixed_top250_pct,k increment with LN,-0.96,0.4481,5,stage3_layernorm_2x2_paired_tests.csv,0.6350704615384616
+LN factorial / GB1,GB1,dud_fdr_fixed_top250_pct,k increment without LN,2.08,0.437584,5,stage3_layernorm_2x2_paired_tests.csv,0.6350704615384616
+LN factorial / GB1,GB1,dud_fdr_fixed_top250_pct,LN by k interaction,-3.04,0.358101,5,stage3_layernorm_2x2_paired_tests.csv,0.6308608695652174
+LN factorial / GB1,GB1,dud_fdr_fixed_top20pct_cov_pct,LN minus NoLN (no k),-0.206,0.394745,5,stage3_layernorm_2x2_paired_tests.csv,0.6308608695652174
+LN factorial / GB1,GB1,dud_fdr_fixed_top20pct_cov_pct,k increment with LN,-0.328,0.137282,5,stage3_layernorm_2x2_paired_tests.csv,0.352728
+LN factorial / GB1,GB1,dud_fdr_fixed_top20pct_cov_pct,k increment without LN,0.004,0.975967,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,dud_fdr_fixed_top20pct_cov_pct,LN by k interaction,-0.332,0.040313,5,stage3_layernorm_2x2_paired_tests.csv,0.1451268
+LN factorial / GB1,GB1,high_k_ece_pct,LN minus NoLN (no k),-0.5586,0.334165,5,stage3_layernorm_2x2_paired_tests.csv,0.6308608695652174
+LN factorial / GB1,GB1,high_k_ece_pct,k increment with LN,-0.339,0.14697,5,stage3_layernorm_2x2_paired_tests.csv,0.352728
+LN factorial / GB1,GB1,high_k_ece_pct,k increment without LN,-0.2843,0.235233,5,stage3_layernorm_2x2_paired_tests.csv,0.49814047058823524
+LN factorial / GB1,GB1,high_k_ece_pct,LN by k interaction,-0.0547,0.718011,5,stage3_layernorm_2x2_paired_tests.csv,0.9231569999999999
+LN factorial / GB1,GB1,high_k_err_pct,LN minus NoLN (no k),-2.2796,0.009404,5,stage3_layernorm_2x2_paired_tests.csv,0.06246000000000001
+LN factorial / GB1,GB1,high_k_err_pct,k increment with LN,-0.3276,0.327711,5,stage3_layernorm_2x2_paired_tests.csv,0.6308608695652174
+LN factorial / GB1,GB1,high_k_err_pct,k increment without LN,-0.3316,0.379781,5,stage3_layernorm_2x2_paired_tests.csv,0.6308608695652174
+LN factorial / GB1,GB1,high_k_err_pct,LN by k interaction,0.004,0.988877,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,hidden_linear_k_R2_allk,LN minus NoLN (no k),-0.0552,0.018827,5,stage3_layernorm_2x2_paired_tests.csv,0.09682457142857144
+LN factorial / GB1,GB1,hidden_linear_k_R2_allk,k increment with LN,0.0002,0.989255,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,hidden_linear_k_R2_allk,k increment without LN,-0.026,0.40305,5,stage3_layernorm_2x2_paired_tests.csv,0.6308608695652174
+LN factorial / GB1,GB1,hidden_linear_k_R2_allk,LN by k interaction,0.0262,0.458662,5,stage3_layernorm_2x2_paired_tests.csv,0.6350704615384616
+LN factorial / GB1,GB1,hidden_norm_k_pearson_r,LN minus NoLN (no k),-0.13,0.000791,5,stage3_layernorm_2x2_paired_tests.csv,0.009492
+LN factorial / GB1,GB1,hidden_norm_k_pearson_r,k increment with LN,0.0454,0.03172,5,stage3_layernorm_2x2_paired_tests.csv,0.12688
+LN factorial / GB1,GB1,hidden_norm_k_pearson_r,k increment without LN,-0.0012,0.894977,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,hidden_norm_k_pearson_r,LN by k interaction,0.0467,0.072157,5,stage3_layernorm_2x2_paired_tests.csv,0.19981938461538462
+LN factorial / GB1,GB1,within_k3_spearman_rho,LN minus NoLN (no k),-0.0278,0.000448,5,stage3_layernorm_2x2_paired_tests.csv,0.008064
+LN factorial / GB1,GB1,within_k3_spearman_rho,k increment with LN,0.0063,0.028345,5,stage3_layernorm_2x2_paired_tests.csv,0.12688
+LN factorial / GB1,GB1,within_k3_spearman_rho,k increment without LN,0.0006,0.76624,5,stage3_layernorm_2x2_paired_tests.csv,0.9511944827586207
+LN factorial / GB1,GB1,within_k3_spearman_rho,LN by k interaction,0.0057,4e-06,5,stage3_layernorm_2x2_paired_tests.csv,0.000144
+LN factorial / GB1,GB1,within_k4_spearman_rho,LN minus NoLN (no k),-0.0124,0.052559,5,stage3_layernorm_2x2_paired_tests.csv,0.157677
+LN factorial / GB1,GB1,within_k4_spearman_rho,k increment with LN,-0.0004,0.917549,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,within_k4_spearman_rho,k increment without LN,0.0003,0.882414,5,stage3_layernorm_2x2_paired_tests.csv,0.989255
+LN factorial / GB1,GB1,within_k4_spearman_rho,LN by k interaction,-0.0007,0.693806,5,stage3_layernorm_2x2_paired_tests.csv,0.9231569999999999
+LN factorial / cgreGFP,cgreGFP,dud_fdr_p80_pct,LN minus NoLN (no k),3.1038,0.019084,5,stage3_layernorm_2x2_paired_tests.csv,0.0458016
+LN factorial / cgreGFP,cgreGFP,dud_fdr_p80_pct,k increment with LN,-2.9794,0.035407,5,stage3_layernorm_2x2_paired_tests.csv,0.070814
+LN factorial / cgreGFP,cgreGFP,dud_fdr_p80_pct,k increment without LN,0.3067,0.640711,5,stage3_layernorm_2x2_paired_tests.csv,0.720799875
+LN factorial / cgreGFP,cgreGFP,dud_fdr_p80_pct,LN by k interaction,-3.2861,0.009779,5,stage3_layernorm_2x2_paired_tests.csv,0.027080307692307688
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top250_pct,LN minus NoLN (no k),-21.12,0.000123,5,stage3_layernorm_2x2_paired_tests.csv,0.001665
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top250_pct,k increment with LN,-4.08,0.001346,5,stage3_layernorm_2x2_paired_tests.csv,0.006057
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top250_pct,k increment without LN,-8.24,0.000882,5,stage3_layernorm_2x2_paired_tests.csv,0.004808571428571428
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top250_pct,LN by k interaction,4.16,0.041135,5,stage3_layernorm_2x2_paired_tests.csv,0.07794
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top20pct_cov_pct,LN minus NoLN (no k),-9.6536,1.7e-05,5,stage3_layernorm_2x2_paired_tests.csv,0.000612
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top20pct_cov_pct,k increment with LN,-2.6002,0.000185,5,stage3_layernorm_2x2_paired_tests.csv,0.001665
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top20pct_cov_pct,k increment without LN,0.2336,0.594149,5,stage3_layernorm_2x2_paired_tests.csv,0.7151655483870968
+LN factorial / cgreGFP,cgreGFP,dud_fdr_fixed_top20pct_cov_pct,LN by k interaction,-2.8338,0.000935,5,stage3_layernorm_2x2_paired_tests.csv,0.004808571428571428
+LN factorial / cgreGFP,cgreGFP,high_k_ece_pct,LN minus NoLN (no k),2.254,0.027136,5,stage3_layernorm_2x2_paired_tests.csv,0.05746447058823529
+LN factorial / cgreGFP,cgreGFP,high_k_ece_pct,k increment with LN,-2.1433,0.043455,5,stage3_layernorm_2x2_paired_tests.csv,0.07821900000000001
+LN factorial / cgreGFP,cgreGFP,high_k_ece_pct,k increment without LN,0.2277,0.609001,5,stage3_layernorm_2x2_paired_tests.csv,0.7151655483870968
+LN factorial / cgreGFP,cgreGFP,high_k_ece_pct,LN by k interaction,-2.371,0.014281,5,stage3_layernorm_2x2_paired_tests.csv,0.03672257142857143
+LN factorial / cgreGFP,cgreGFP,high_k_err_pct,LN minus NoLN (no k),3.3691,0.003438,5,stage3_layernorm_2x2_paired_tests.csv,0.0123768
+LN factorial / cgreGFP,cgreGFP,high_k_err_pct,k increment with LN,-2.3898,0.024487,5,stage3_layernorm_2x2_paired_tests.csv,0.05509575
+LN factorial / cgreGFP,cgreGFP,high_k_err_pct,k increment without LN,0.1853,0.661675,5,stage3_layernorm_2x2_paired_tests.csv,0.7218272727272728
+LN factorial / cgreGFP,cgreGFP,high_k_err_pct,LN by k interaction,-2.5751,0.005869,5,stage3_layernorm_2x2_paired_tests.csv,0.019207636363636364
+LN factorial / cgreGFP,cgreGFP,hidden_linear_k_R2_allk,LN minus NoLN (no k),-0.0575,0.244958,5,stage3_layernorm_2x2_paired_tests.csv,0.35273952000000003
+LN factorial / cgreGFP,cgreGFP,hidden_linear_k_R2_allk,k increment with LN,0.0189,0.361001,5,stage3_layernorm_2x2_paired_tests.csv,0.49984753846153845
+LN factorial / cgreGFP,cgreGFP,hidden_linear_k_R2_allk,k increment without LN,-0.0135,0.7504,5,stage3_layernorm_2x2_paired_tests.csv,0.7945411764705882
+LN factorial / cgreGFP,cgreGFP,hidden_linear_k_R2_allk,LN by k interaction,0.0325,0.569462,5,stage3_layernorm_2x2_paired_tests.csv,0.7151655483870968
+LN factorial / cgreGFP,cgreGFP,hidden_norm_k_pearson_r,LN minus NoLN (no k),-0.1945,0.000183,5,stage3_layernorm_2x2_paired_tests.csv,0.001665
+LN factorial / cgreGFP,cgreGFP,hidden_norm_k_pearson_r,k increment with LN,0.0024,0.934814,5,stage3_layernorm_2x2_paired_tests.csv,0.955018
+LN factorial / cgreGFP,cgreGFP,hidden_norm_k_pearson_r,k increment without LN,-0.0187,0.09463,5,stage3_layernorm_2x2_paired_tests.csv,0.1548490909090909
+LN factorial / cgreGFP,cgreGFP,hidden_norm_k_pearson_r,LN by k interaction,0.021,0.542856,5,stage3_layernorm_2x2_paired_tests.csv,0.7151655483870968
+LN factorial / cgreGFP,cgreGFP,within_k3_spearman_rho,LN minus NoLN (no k),-0.0145,0.001843,5,stage3_layernorm_2x2_paired_tests.csv,0.007372
+LN factorial / cgreGFP,cgreGFP,within_k3_spearman_rho,k increment with LN,0.0041,0.009731,5,stage3_layernorm_2x2_paired_tests.csv,0.027080307692307688
+LN factorial / cgreGFP,cgreGFP,within_k3_spearman_rho,k increment without LN,0.0001,0.955018,5,stage3_layernorm_2x2_paired_tests.csv,0.955018
+LN factorial / cgreGFP,cgreGFP,within_k3_spearman_rho,LN by k interaction,0.004,0.133638,5,stage3_layernorm_2x2_paired_tests.csv,0.20917252173913042
+LN factorial / cgreGFP,cgreGFP,within_k4_spearman_rho,LN minus NoLN (no k),0.0216,0.000636,5,stage3_layernorm_2x2_paired_tests.csv,0.0045792
+LN factorial / cgreGFP,cgreGFP,within_k4_spearman_rho,k increment with LN,0.0044,0.186219,5,stage3_layernorm_2x2_paired_tests.csv,0.2793285
+LN factorial / cgreGFP,cgreGFP,within_k4_spearman_rho,k increment without LN,-0.0012,0.615837,5,stage3_layernorm_2x2_paired_tests.csv,0.7151655483870968
+LN factorial / cgreGFP,cgreGFP,within_k4_spearman_rho,LN by k interaction,0.0056,0.070605,5,stage3_layernorm_2x2_paired_tests.csv,0.12103714285714287
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,G_L1_Static_Neural_Bounded minus G_L0_Bio_GE_Bounded,-0.1057,0.0010656288772665,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.002841677006044
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L0_Bio_GE_Bounded,-0.1154,0.0003232839787707,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0012931359150828
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L1_Static_Neural_Bounded,-0.0097,0.0935989935478378,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.13465405835739214
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L2_Mean_Dyn_Bounded,-0.0083,0.1009905437680441,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.13465405835739214
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L3_TailQuant_Bounded,-0.0026,0.2870587728398757,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.32806716895985794
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,G_L4_Full_OT_PHCM_Bounded minus Source_Mean_Baseline,-0.1306,0.0001000600879789,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0008004807038312
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,Dimensionless_4D_Tail_Plus_OT_PHCM_f3f4 minus Standalone_2D_TailQuant_f3,0.0009,0.9008102138326124,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.9008102138326124
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_Natural,avGFP_Pure_NHalf_to_Pure_CHalf_Natural,RMSE,Standalone_2D_OT_PHCM_f4 minus Standalone_2D_TailQuant_f3,0.0382,0.0287294185519404,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0574588371038808
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,G_L1_Static_Neural_Bounded minus G_L0_Bio_GE_Bounded,-0.0989,0.0002900484816154,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0023203878529232
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L0_Bio_GE_Bounded,-0.0994,0.0012160967809974,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0032429247493264003
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L1_Static_Neural_Bounded,-0.0005,0.9482327654936128,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.9482327654936128
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L2_Mean_Dyn_Bounded,-0.006,0.2934324679658937,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.39124329062119156
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L3_TailQuant_Bounded,0.0045,0.1006341189925069,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.16101459038801105
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,G_L4_Full_OT_PHCM_Bounded minus Source_Mean_Baseline,-0.1478,0.0007245915702985,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.002898366281194
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,Dimensionless_4D_Tail_Plus_OT_PHCM_f3f4 minus Standalone_2D_TailQuant_f3,-0.0021,0.6756283311593544,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.7721466641821193
+Bounded transfer / avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,avGFP_Pure_NHalf_to_Pure_CHalf_PocketShear,RMSE,Standalone_2D_OT_PHCM_f4 minus Standalone_2D_TailQuant_f3,0.0668,0.0286915758241416,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0573831516482832
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,G_L1_Static_Neural_Bounded minus G_L0_Bio_GE_Bounded,-0.1255,0.000234639699888,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.001877117599104
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L0_Bio_GE_Bounded,-0.1503,0.0019362076960294,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0077448307841176
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L1_Static_Neural_Bounded,-0.0248,0.1095675799730337,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.1460901066307116
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L2_Mean_Dyn_Bounded,-0.0202,0.0979962315534519,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.1460901066307116
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L3_TailQuant_Bounded,-0.0025,0.6953440236273412,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.6953440236273412
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,G_L4_Full_OT_PHCM_Bounded minus Source_Mean_Baseline,0.045,0.0924004940147808,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.1460901066307116
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,Dimensionless_4D_Tail_Plus_OT_PHCM_f3f4 minus Standalone_2D_TailQuant_f3,0.0048,0.6163324217640831,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.6953440236273412
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_All45,FrozenReadout_avGFP_to_AAV2_All45,RMSE,Standalone_2D_OT_PHCM_f4 minus Standalone_2D_TailQuant_f3,0.0455,0.0192029235656917,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.051207796175177865
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,G_L1_Static_Neural_Bounded minus G_L0_Bio_GE_Bounded,-0.1119,7.002536795504777e-05,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0005602029436403822
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L0_Bio_GE_Bounded,-0.1483,0.0006413046830364,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0025652187321456
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L1_Static_Neural_Bounded,-0.0363,0.0380926618065812,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.06094825889052992
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L2_Mean_Dyn_Bounded,-0.0199,0.0079033168731232,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.021075511661661866
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,G_L4_Full_OT_PHCM_Bounded minus G_L3_TailQuant_Bounded,-0.0019,0.5804938134937885,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.6045087056579261
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,G_L4_Full_OT_PHCM_Bounded minus Source_Mean_Baseline,0.0451,0.054804410459954,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.07307254727993867
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,Dimensionless_4D_Tail_Plus_OT_PHCM_f3f4 minus Standalone_2D_TailQuant_f3,0.0057,0.6045087056579261,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.6045087056579261
+Bounded transfer / FrozenReadout_avGFP_to_AAV2_Fixed_k4,FrozenReadout_avGFP_to_AAV2_Fixed_k4,RMSE,Standalone_2D_OT_PHCM_f4 minus Standalone_2D_TailQuant_f3,0.0448,0.0248704408835986,5,v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv,0.0497408817671972
+HIS7 rotated / mean error,HIS7 rotated / mean error,Mean error (pp),Adaptive minus Random,-1.554,0.0085102999360077,10,stage3_his7_rotated_isobudget_paired_tests.csv,0.019582838379631082
+HIS7 rotated / mean error,HIS7 rotated / mean error,Mean error (pp),Adaptive minus Coverage,-1.391,0.0163190319830259,10,stage3_his7_rotated_isobudget_paired_tests.csv,0.019582838379631082
+HIS7 rotated / mean error,HIS7 rotated / mean error,Mean error (pp),Adaptive minus CoreSet,-1.106,0.0079513894609197,10,stage3_his7_rotated_isobudget_paired_tests.csv,0.019582838379631082
+HIS7 rotated / mean error,HIS7 rotated / mean error,Mean error (pp),Adaptive minus Hazard,-1.41,0.0129470125881999,10,stage3_his7_rotated_isobudget_paired_tests.csv,0.019582838379631082
+HIS7 rotated / mean error,HIS7 rotated / mean error,Mean error (pp),Adaptive minus BADGE,-1.186,0.0435848402927175,10,stage3_his7_rotated_isobudget_paired_tests.csv,0.0435848402927175
+HIS7 rotated / mean error,HIS7 rotated / mean error,Mean error (pp),Adaptive minus Fixed_50_50_Static_Hybrid,-1.006,0.0142162578192735,10,stage3_his7_rotated_isobudget_paired_tests.csv,0.019582838379631082
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus haz,-6.519,0.0001276656875849,5,waveform_phase_diagram_paired_stats.csv,0.00017022091677986666
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus badge,-4.841,0.0002895876960898,5,waveform_phase_diagram_paired_stats.csv,0.0002895876960898
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus entropy,-9.09,2.49407150693005e-05,5,waveform_phase_diagram_paired_stats.csv,6.650857351813467e-05
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus rand,-3.533,1.834276148989897e-06,5,waveform_phase_diagram_paired_stats.csv,7.337104595959588e-06
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus cov,-3.051,6.431964368635917e-07,5,waveform_phase_diagram_paired_stats.csv,5.145571494908734e-06
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus coreset,-2.788,0.0001264098069826,5,waveform_phase_diagram_paired_stats.csv,0.00017022091677986666
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus fixed_50_50_static_hybrid,-4.181,4.948680311075747e-05,5,waveform_phase_diagram_paired_stats.csv,9.897360622151494e-05
+RF acquisition / mean error,RF acquisition / mean error,Mean error (pp),Adaptive minus adap_v26_legacy_heuristic,-2.488,0.0002633526353247,5,waveform_phase_diagram_paired_stats.csv,0.0002895876960898

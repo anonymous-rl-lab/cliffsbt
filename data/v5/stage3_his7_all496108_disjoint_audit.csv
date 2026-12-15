@@ -1,0 +1,6 @@
+block,pokusaeva_segments,n_residues,n_variants_all_k_unfiltered,intersect_B1,intersect_B2,intersect_B3,intersect_B4,intersect_B5
+Block_B1_pos_6_25,S1 (6..25),20,58008,20,0,0,0,0
+Block_B2_pos_56_95,S3-S4 (56..95),40,76855,0,40,0,0,0
+Block_B3_pos_96_125,S5-S6 (96..125),30,65185,0,0,30,0,0
+Block_B4_pos_136_170,S7-S8 (136..170),35,155994,0,0,0,35,0
+Block_B5_pos_171_211,S9-S12 (171..211),41,140066,0,0,0,0,41

@@ -1,0 +1,51 @@
+{\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{8}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.402282\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.108531\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.100893\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.081291\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.307003\PublicationTableWidth}@{}}
+\caption{Complete-coverage fixed monitors and the frozen two-monitor diagnostic. All methods in panel a use zero target labels during deployment and cover the same eight held-out environments with five model seeds per environment. In H5, two seeds have no realised confirmation controls; their recall is retained but false-alarm rate and $J$ are undefined. Means use three estimable H5 seeds and five in each other held-out environment (38/40 $J$ records). Each environment has equal weight. The diagnostic selects stratified PHCM when $\max(\Gamma_{\rm int}/1.25,\Gamma_{\rm strat}/1.75)\ge1$ and raw Q10 motion otherwise. Its constants and choice set are unchanged. Warning thresholds use the environment-specific labelled calibration paths. The last column is the diagnostic-minus-comparator difference with a descriptive 95\% Student interval over four paired task-family means (AAV2, cgreGFP, RF and spatial vision; $df=3$). These intervals do not establish population-wide transfer.}\label{tab:s36}\\
+\toprule
+\textbf{a.} Strategy & Mean $J$ & Timely & FA & $\Delta J$ [95\% interval]\\
+\midrule\endfirsthead
+\toprule Strategy & Mean $J$ & Timely & FA & $\Delta J$ [95\% interval]\\\midrule\endhead
+Frozen two-monitor diagnostic & 0.453 & 0.554 & 0.099 & --- \\
+Global PHCM & 0.377 & 0.470 & 0.045 & +0.076 [-0.204,\allowbreak +0.357] \\
+Stratified PHCM & 0.330 & 0.489 & 0.111 & +0.123 [-0.367,\allowbreak +0.613] \\
+Normalized Q10 motion & 0.350 & 0.470 & 0.082 & +0.103 [-0.046,\allowbreak +0.252] \\
+Raw Q10 motion & 0.362 & 0.467 & 0.104 & +0.091 [+0.008,\allowbreak +0.174] \\
+Class-normalized Q15 motion & 0.310 & 0.432 & 0.076 & +0.143 [-0.126,\allowbreak +0.412] \\
+ATC-NE & 0.199 & 0.396 & 0.148 & +0.254 [-0.283,\allowbreak +0.792] \\
+DoC & 0.169 & 0.358 & 0.142 & +0.284 [-0.106,\allowbreak +0.675] \\
+FDP/e-CUSUM adaptation & -0.023 & 0.059 & 0.032 & +0.476 [-0.313,\allowbreak +1.265] \\
+\bottomrule\end{longtable}}
+
+{\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\addtocounter{table}{-1}\renewcommand{\theHtable}{\arabic{table}b}
+\PublicationTableSetup{8}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.360128\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.067702\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.180202\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.108631\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.283337\PublicationTableWidth}@{}}
+\caption[]{Complete-coverage fixed monitors and the frozen two-monitor diagnostic (continued). \textbf{b,} Methods available on only a subset of held-out environments. The diagnostic is recomputed on exactly each comparator's recorded environment--seed subset. Missing cells are not filled. ONS with queried labels has a 15\% deployment-label budget; all other listed methods use none. These subset means cannot be ranked against eight-environment means.}\\
+\toprule Method & Env. & Target labels & Mean $J$ & Matched diagnostic $J$\\\midrule\endfirsthead
+\toprule Method & Env. & Target labels & Mean $J$ & Matched diagnostic $J$\\\midrule\endhead
+BH soft-betting adaptation & 4/8 & 0\% & -0.010 & 0.053 \\
+ONS proxy-loss adaptation & 4/8 & 0\% & -0.027 & 0.053 \\
+ONS with 15\% target labels & 4/8 & 15\% & 0.246 & 0.053 \\
+ATC-MC & 2/8 & 0\% & 0.339 & 0.781 \\
+\bottomrule\end{longtable}}
+
+{\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\addtocounter{table}{-1}\renewcommand{\theHtable}{\arabic{table}c}
+\PublicationTableSetup{10}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.366897\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.155370\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.158888\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.105789\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.103699\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.109357\PublicationTableWidth}@{}}
+\caption[]{Complete-coverage fixed monitors and the frozen two-monitor diagnostic (continued). \textbf{c,} Selected mechanistically informative comparisons; entries average estimable $J$ seeds. The per-environment event, control and valid-seed denominators are in Table~\ref{tab:s16} and Source Data. All 17 environments and every recorded method remain in the source table. D1--D9 denote development and H1--H8 held-out environments, as in Supplementary Table~\ref{tab:s16}. A dash denotes an unevaluated method--environment pair.}\\
+\toprule Environment & Global PHCM & Strat. PHCM & Raw Q10 & ATC-NE & ATC-MC\\\midrule\endfirsthead
+\toprule Environment & Global PHCM & Strat. PHCM & Raw Q10 & ATC-NE & ATC-MC\\\midrule\endhead
+D1: Low jitter; symmetric shear & 0.950 & 0.950 & 0.910 & 0.860 & ---\\
+D2: Low jitter; single-class shear & 0.960 & 0.900 & 0.680 & 0.350 & ---\\
+D3: High jitter; symmetric shear & 0.950 & 0.930 & 0.180 & 0.840 & ---\\
+D4: High jitter; single-class shear & 0.940 & 0.810 & 0.050 & 0.370 & ---\\
+D8: avGFP uniform & 0.090 & 0.190 & 0.320 & 0.580 & ---\\
+D9: avGFP pocket + jitter & 0.080 & 0.270 & 0.050 & 0.640 & ---\\
+H1: cgreGFP uniform & 0.110 & 0.223 & 0.141 & 0.300 & ---\\
+H2: cgreGFP pocket + jitter & 0.125 & 0.090 & -0.059 & 0.232 & ---\\
+H5: RF AWGN rise & -0.068 & -0.361 & 0.803 & -0.406 & -0.142\\
+H6: RF phase + fading & 0.960 & 0.760 & 0.440 & 0.800 & 0.820\\
+H8: Vision contrast + occlusion & 0.975 & 1.000 & 0.812 & 0.000 & ---\\
+\bottomrule\end{longtable}}

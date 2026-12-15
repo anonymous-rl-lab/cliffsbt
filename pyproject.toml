@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel>=0.45"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bt-monitor"
+version = "1.6.1+v18.1"
+description = "Generalization Cliffs: boundary transport, support-aware acquisition and conditional certificates"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{name = "Anonymous Authors"}]
+keywords = ["distribution shift", "model monitoring", "signed boundary transport", "machine learning reliability"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Typing :: Typed",
+]
+dependencies = ["numpy>=2.0", "scipy>=1.13.1"]
+
+[project.optional-dependencies]
+reproduce = ["pandas>=2.2.2", "matplotlib>=3.9", "PyMuPDF>=1.24.4"]
+warning = ["scikit-learn>=1.5"]
+test = ["pytest>=7", "scikit-learn>=1.5", "pandas>=2.2.2"]
+experiments = ["pandas>=2.2.2", "scikit-learn>=1.5", "torch>=2.5", "pyarrow>=17"]
+vision = ["torch>=2.5", "torchvision>=0.20", "Pillow>=10"]
+dev = ["pytest>=7", "scikit-learn>=1.5", "pandas>=2.2.2", "build>=1.2"]
+
+[project.scripts]
+bt-monitor = "bt_monitor.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bt_monitor = ["py.typed"]
+"bt_monitor.data" = ["*.md"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --strict-markers --import-mode=importlib"
+testpaths = ["tests"]
+markers = ["canonical: fixed certificate checks, not coverage experiments"]

@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{Comparator inputs and adaptation scope. Source calibration labels and contemporaneous target labels are distinguished.}\label{tab:s15}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.220505\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.381105\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.129987\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.268403\PublicationTableWidth}@{}}
+\toprule
+Family & Deployment inputs & Target labels & Reported role \\
+\midrule
+PHCM / quantile ladder & Current/previous probability batches & None & One scalar and event threshold \\
+L1--L4 forecasting & Nested summary vectors & None & Same ridge readout and loss \\
+ATC-NE / ATC-MC & Confidence or entropy & None & Source-threshold adaptation \\
+DoC & Mean confidence change & None & Confidence risk proxy \\
+FDP-selector adaptation & Source-fitted error scores & None & Sequential comparator adaptation \\
+BH soft-betting adaptation & Soft proxy weights & None & Separate heuristic adaptation \\
+Labelled ONS adaptation & Probabilities and queried losses & 15\% per window & Additional-information reference \\
+Proxy-loss ONS adaptation & Probabilities and proxy losses & None & Proxy-loss sequential comparator \\
+CURE summary baselines & Quantiles, class means; L1--L4 also mean representation norm & None & Summary-level adaptation \\
+\bottomrule\end{tabular}
+\end{table}

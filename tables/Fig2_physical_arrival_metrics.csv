@@ -1,0 +1,5 @@
+set,analysis,n_model_schedule_evaluations,n_independent_training_seeds,n_observed_crossings,n_right_censored,horizon_windows,mae,MSE,SSE,SST_within_set,zero_fit_r2,pearson_r,mean_observed_capped_arrival
+All schedules (capped),primary: both arrival endpoints capped at 24 windows,30,5,29,1,24,1.4093,4.787688233,143.630647,843.4943822,0.8297194978,0.911112844,7.568833333
+Gate-passing schedules (capped),primary: both arrival endpoints capped at 24 windows,25,5,24,1,24,1.35056,4.8421328,121.05332,607.8865882,0.800861999,0.9011772375,8.81956
+Observed crossings only,sensitivity: observed crossings only; conditions on an observed event,29,5,29,0,24,1.245482759,3.644311966,105.685047,564.2013773,0.8126820471,0.9075626173,7.002241379
+Gate-passing observed crossings,sensitivity: observed crossings only; conditions on an observed event,24,5,24,0,24,1.150166667,3.462821667,83.10772,367.838923,0.7740649104,0.9065329155,8.187041667

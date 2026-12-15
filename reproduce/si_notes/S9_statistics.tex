@@ -1,0 +1,61 @@
+
+\section{Statistical analysis and reproducibility}\label{sec:s9}
+
+\subsection{Units, pairing and descriptive summaries}
+Model-seed or head-seed comparisons preserve pairing across corresponding conditions. When the estimand is mean performance across specified support regimes or budgets, we first average those conditions within each seed. Sample standard deviations use divisor $n-1$. Continuous paired tests are two-sided Student tests on seed differences, with $95\%$ $t$ intervals. Complete seed-level results accompany the estimates so that their variation and sensitivity to small sample size can be assessed.
+
+The replication structure follows the fitted model. Physical-arrival accuracy summarizes five models over six schedules, and the 45 CIFAR-10-C seed-by-corruption cells share three models and the same images. CURE uses five classifier-head seeds on one frozen backbone. Event-level McNemar or sign calculations describe paired events conditional on these shared heads and identities. Bootstrap and calibration-subset draws describe resampling uncertainty within their fixed inputs. Environment correlations characterize the 17 constructed monitoring conditions, with shared model designs and protein resources accounted for in their interpretation.
+
+\subsection{Complete local families and multiplicity}
+All $p$ values without an adjustment label are nominal. Each analysis uses its stated comparison family and retains its registered, predeclared, development or post hoc role.
+
+Benjamini--Hochberg adjustment is applied within four specified sets of paired comparisons. The LayerNorm factorial has nine endpoints times four comparisons per protein (36 tests). Bounded transfer has eight RMSE comparisons per task. HIS7 has six Adaptive-versus-comparator mean-error tests; RF has eight, including Heuristic adaptive. Each family includes all of its specified endpoints and contrasts.
+
+For sorted $p_{(1)}\le\cdots\le p_{(m)}$, $q_{(i)}=\min_{j\ge i}\{1,mp_{(j)}/j\}$. Its error-control interpretation uses the standard assumptions on the tests and their dependence. Tables~\ref{tab:s33}--\ref{tab:s35} and the inference CSV give complete nominal and adjusted values. Functional Top-80 and exploratory environment contrasts have their own descriptive or nominal status; they are outside these families.
+\input{sections/tables/ln_inference.tex}
+\input{sections/tables/transfer_inference.tex}
+\input{sections/tables/acquisition_inference.tex}
+
+\subsection{Data, code and levels of computational reproduction}
+Source Data provides the measurements and summary records underlying every figure and supplementary table, including model-seed records where available. File manifests map each display to its inputs and checksums. Figure and table scripts regenerate the aggregations and multiplicity corrections from these inputs.
+
+The anonymized code package contains the monitoring and acquisition library, mathematical checks, figure/table scripts, cache analyses and model-training entries. The experiment registry maps each entry to its required inputs and paper results. Public datasets, including ProteinGym and CURE-OR, are obtained under their providers' terms. The protein-data format helper preserves provider labels and row order. Training commands write to separate output directories.
+
+Training routes cover physical RF arrival, RF acquisition, development and held-out warning, protein representation and global-epistasis comparisons, bounded protein transfer, rotated HIS7 acquisition and four-protein support-prior replay. The fixed-total HIS7 entry regenerates the 300- and 500-label experiments. The gate-by-occupancy entry fits all four HIS7 policies and exports initial, candidate and test identities, selected examples and predictions. Physical-arrival entries reproduce the training/probe calculation and numerical prediction curves. RF warning entries export path-level risk, scores, thresholds and event counts.
+
+Cache-based analyses reconstruct CURE and paired-trajectory results from their intermediate inputs. The certificate entry evaluates the conditional numerical grid. RF fixed-192 query composition, control-only calibration summaries and closed-loop trajectories are reconstructed from per-seed result records; training or calibration generators for those exact records are not included. Recipe risk-shape comparisons use the endpoint measurements specified in \ref{sec:s3}. The README and experiment registry distinguish these available reproduction levels and document dataset versions, row ordering, dependencies and execution requirements.
+
+Numerical checks in \ref{sec:s1} test specified identities and finite reference cases. The analytical guarantees rest on their stated assumptions and proofs, while empirical warning accuracy and acquisition outcomes are evaluated in the corresponding experiments.
+
+\subsection{Estimands and interpretation}
+The study distinguishes geometry, predictive information and intervention outcomes. Each contrast is interpreted for its measured endpoint and information set. In particular, uncertainty spanning zero leaves a difference unresolved; it is not an equivalence test. Likewise, overlapping terms in a risk-change bound describe sources of possible approximation error rather than a unique causal allocation. The progressive RF experiment evaluates continuous risk after one warning-triggered update, connecting the monitoring and acquisition questions within a shared deployment experiment.
+
+\subsection{Complete monitor comparisons and controlled acquisition tests}
+The complete-coverage monitor comparison includes all eight fixed methods evaluated on every held-out environment. Methods with partial coverage are compared with the frozen diagnostic on their observed environment subset, retaining each method's deployment-label budget. Table~\ref{tab:s36} reports both scopes and representative within-environment contrasts.
+\input{sections/tables/monitor_complete.tex}
+
+The acquisition component experiment compares five policies on matched instances. After inspecting that experiment, we fixed the support-only gate as the sole simplified candidate for a disjoint second seed set, without changing hyperparameters. The component set uses Full as its primary policy; the fresh-seed set uses Support-only. Each dataset and set defines a four-comparison BH family against its primary policy, with support conditions and budgets averaged within seed before inference. These sets assess training and selection variation within the same benchmarks. Each contrast in Tables~\ref{tab:s37}--\ref{tab:s39}, and in the broader baseline panels in Tables~25--35, uses policies trained within its own matched experiment.
+\input{sections/tables/gate_means.tex}
+\input{sections/tables/gate_inference.tex}
+\input{sections/tables/gate_conditions.tex}
+
+\subsection{Protein sample and screening denominators}
+Table~\ref{tab:s40} gives retained and split counts for the four-protein representation experiment. The split-index files identify each sequence and seed. Top-20\% denotes a fixed ranking budget; selection at predicted probability $\widehat p\ge0.8$ is a separate endpoint with per-model denominators in Source Data.
+\input{sections/tables/protein_counts.tex}
+\input{sections/tables/transfer_counts.tex}
+
+\subsection{Fixed-total comparisons and the budget-by-support interaction}
+RF fixed-total contrasts first average four query budgets within each of five seeds. HIS7 contrasts first average all five block rotations within each of ten seeds. For a declared allocation, the paired error reduction is $D_s=E_{s,\mathrm{uniform\ prior}}-E_{s,\mathrm{local}}$. Its interval is $\overline D\pm t_{n-1,0.975}s_D/\sqrt n$ and its two-sided $p$ value is nominal. Every allocation is included. Under uniform support, identical objectives reuse the same selected examples and fit; their exact equality is an algorithmic identity.
+
+The post hoc budget interaction is $I_s=D_{s,500}-D_{s,300}$, evaluated using the ten paired seed means. Table~\ref{tab:s46} reports all three allocations with empty blocks. The absolute budget change for policy $p$ at two empty blocks is $A_{s,p}=E_{s,p,500}-E_{s,p,300}$, again after rotation averaging. The four within-policy changes and their difference-of-differences use the same records and have nominal paired tests. These estimates characterize variation within this measured landscape; they do not estimate cross-assay uncertainty or inherit the adjustment of the separate baseline families.
+
+The RF query-composition comparison in Table~\ref{tab:s45}d averages the four budget-specific query shares within each seed before comparing five paired means. Query share measures the percentage of acquired examples assigned to the eight initially empty stations; station coverage instead counts stations receiving at least one query. The $B=32$ composition sensitivity uses its five corresponding seed pairs. These summaries characterize coarse allocation and do not distinguish per-station quotas from selection within a station.
+
+The baseline-to-update comparison in Table~\ref{tab:s46}e defines acquisition benefit as initial-model minus post-update error on the same test set. Policies share the initial model within seed, allocation and rotation. Budget differences use ten seed means after averaging rotations. The closed-loop timing comparison in Table~\ref{tab:s45} uses five paired seed trajectories. These analyses summarize the specified experimental records with nominal intervals and tests.
+
+\subsection{Gate-by-occupancy component family}
+The HIS7 follow-up crosses gate definition and occupancy prior at two initial budgets, holding the measured landscape, split identities, model training and query budget fixed. For each budget, the primary family contains the local-gate effect under each prior, the actual-prior effect under each gate and their difference-of-differences interaction. All ten two-sided paired tests use ten seed means after averaging five rotations. Positive component contrasts denote error reduction; the interaction is the local-gate gain under a uniform prior minus that under an actual prior.
+
+Holm adjustment is computed jointly over all ten tests. Table~\ref{tab:s47} also reports BH values and individual, unadjusted $95\%$ $t$ intervals. The design and comparison family were fixed before the four-arm outcomes, after the allocation-grid results were known. This provides a conditional mechanistic follow-up on the same assay and seeds. Source Data also gives the separate eight-comparison baseline-to-update family. Regional errors and query shares are descriptive diagnostics. Top-80 results are descriptive because 370 of 400 policy outcomes have tied probabilities at the ranking cutoff.
+
+A post hoc sensitivity analysis enumerates all $2^{10}=1{,}024$ sign assignments to the ten seed differences in each primary contrast. The two-sided $p$ value is the fraction whose absolute mean is at least the observed absolute mean; Holm adjustment again covers the complete ten-comparison family. This analysis assumes independent, sign-symmetric differences under the null and supplements the prespecified paired $t$ analysis. At 500 labels, the Holm values are 0.052734 for the gate effect under a uniform prior and for the prior effect under a global gate, and 0.019531 for the prior effect under a local gate. Table~\ref{tab:s47}c gives every contrast under both analyses, showing the sensitivity of the two larger component effects to the small-sample inferential model. The estimates continue to use the same ten seed outcomes.

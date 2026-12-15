@@ -1,0 +1,6 @@
+seed,reference_cliff_index0,reference_cliff_window1,phcm_trigger_index0,phcm_trigger_window1,reference_cliff_minus_phcm_trigger_windows,phcm_first_departure_from_no_repair_index0,reactive_first_departure_from_no_repair_index0,reactive_minus_phcm_first_departure_windows,phcm_mission_mean_pct,reactive_mission_mean_pct,reactive_minus_phcm_mission_mean_pp,rounded_trajectory_mean_difference_pp,phcm_better_windows,reactive_better_windows,equal_windows
+331,10,11,9,10,1,10,11,1,11.067708333333334,12.239583333333334,1.171875,1.1718666666666666,1,0,14
+332,10,11,11,12,-1,12,11,-1,11.09375,9.817708333333334,-1.276041666666666,-1.2760666666666665,0,1,14
+333,10,11,8,9,2,9,11,2,7.473958333333333,9.375,1.901041666666667,1.9010666666666667,2,0,13
+334,10,11,7,8,3,8,11,3,6.744791666666667,8.697916666666666,1.9531249999999991,1.9531999999999998,3,0,12
+335,10,11,8,9,2,9,11,2,6.458333333333333,8.229166666666666,1.770833333333333,1.7709333333333335,2,0,13

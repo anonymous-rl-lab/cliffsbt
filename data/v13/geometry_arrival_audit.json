@@ -1,0 +1,52 @@
+{
+  "analysis_status": "deterministic reanalysis of supplied source records; no training",
+  "inputs": [
+    {
+      "path": "data/v5/foundational_waveform_natural_recipes.csv",
+      "sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568"
+    },
+    {
+      "path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "path": "data/v13/review_inputs/review_pa.csv",
+      "sha256": "3a9c19dba8273bf13c5afe87fb42e61f000ee00de4fbe811a470149fb74de4e1"
+    },
+    {
+      "path": "data/v13/review_inputs/provenance.json",
+      "sha256": "92a3c031c0ac25c0954b5a48dd1abb83a235ed81ffce9e3e4933e607ce9364d1"
+    }
+  ],
+  "geometry": {
+    "n_seed_rows": 50,
+    "n_incompatible": 15,
+    "necessary_bound": "abs(mean-median) <= standard deviation = mean * CV for the same positive-distance distribution",
+    "root_cause": "unresolved: individual distances and original recipe statistic generator were not recovered",
+    "interpretation": "The test rejects the joint same-distribution interpretation. Passing rows do not validate the missing sample definitions. No corrected distance values are imputed. Recipe geometry columns are preserved in source data and this audit, but excluded from current recipe mechanism claims and plots."
+  },
+  "arrival": {
+    "horizon_windows": 24.0,
+    "threshold_risk": 0.25,
+    "n_model_schedule_evaluations": 30,
+    "n_independent_training_seeds": 5,
+    "n_observed_crossings": 29,
+    "n_right_censored": 1,
+    "primary_estimand": "T_24=min(T,24) and predicted T_24 on the same horizon; non-crossing observation at 24 is right censored for the uncapped T",
+    "prediction_algorithm": "0 if initial predicted risk >= 0.25; 24 if predicted risk at 24 < 0.25; otherwise brentq on [0,24]. This does not establish root uniqueness or exact stochastic first passage.",
+    "observation_algorithm": "first sampled window with empirical risk >= 0.25, linearly interpolated from the preceding window; otherwise right-censored at 24",
+    "sensitivity": "29 observed crossings only, and the 24 gate-passing members of that subset; conditional summaries, not an estimate of unobserved crossing times",
+    "rounding": "Metrics use the source endpoint times rounded to 0.001 window. Original err was rounded separately and is retained only as source provenance.",
+    "PA_evidence": "Same-model PA-heavy review replay; all five interpolated/capped endpoints match the original records to 0.00051 window. Seed 2404 has maximum 42/180 < 0.25 across all 25 windows."
+  },
+  "outputs": [
+    "physical_arrival_censoring_rows.csv",
+    "physical_arrival_metrics.csv",
+    "physical_arrival_pa_trajectory_rows.csv",
+    "physical_arrival_schedule_summary.csv",
+    "recipe_distance_compatibility_by_recipe.csv",
+    "recipe_distance_compatibility_by_seed.csv",
+    "recipe_dynamic_paired_rows.csv",
+    "recipe_dynamic_paired_summary.csv"
+  ]
+}

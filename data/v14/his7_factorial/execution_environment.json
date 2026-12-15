@@ -1,0 +1,14 @@
+{
+  "device": "cpu",
+  "model_module_sha256": "392e3960318cae8dad3d98f327cf1065722832aaae990b286f5c25527db285d0",
+  "numpy": "2.3.5",
+  "original_fixed_total_runner_sha256": "34e29c569a4e2eeadf2391ee6c52ed1252bc0ccf05890902d8ac8df34f933bed",
+  "pandas": "2.2.3",
+  "protocol_sha256": "f8b4defe5390266bf2a7ba8d84e6ed55c5aa8f804686cbf13b5bd2a0a490a6fc",
+  "python": "3.12.16",
+  "runner_sha256": "acb95865ad2963f570578eb46bbfc836e50968b4893e096b0a447a36461bded5",
+  "scipy": "1.17.0",
+  "selector_module_sha256": "5ce79bffe62b27954b8d7413df6bb44038d10e88188cef763769b9041dcc49e8",
+  "threads": 1,
+  "torch": "2.5.1+cpu"
+}

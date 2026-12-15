@@ -1,0 +1,88 @@
+\begin{table}[!htb]
+\centering
+\caption{All 17 raw-softmax environments. \textbf{a,} Diagnostic and reference-monitor results. D1--D9 are development environments and H1--H8 are held out. PHCM timely and false-alarm rates accompany $J$; the final column is the nominal paired-seed $p$ for $\Delta J$. Per-environment comparisons are exploratory.}\label{tab:s16}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{14}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.356806\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.097666\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.082982\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.066860\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.117346\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.080182\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.075262\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.122896\PublicationTableWidth}@{}}
+\toprule
+Environment & $\Gamma_{\rm comp}$ & Timely & FA & $J_{\rm PHCM}$ & $J_{Q10}$ & $\Delta J$ & Nominal $p$ \\
+\midrule
+D1: low jitter, symmetric shear & 0.76 & 1.000 & 0.050 & 0.950 & 0.910 & 0.040 & 0.4557 \\
+D2: low jitter, single-class shear & 1.15 & 1.000 & 0.100 & 0.900 & 0.680 & 0.220 & 0.0196 \\
+D3: high jitter, symmetric shear & 1.92 & 1.000 & 0.070 & 0.930 & 0.180 & 0.750 & $4.71\times10^{-6}$ \\
+D4: high jitter, single-class shear & 2.10 & 1.000 & 0.190 & 0.810 & 0.050 & 0.760 & $2.89\times10^{-4}$ \\
+D5: RF homogeneous drift & 0.85 & 0.800 & 0.222 & 0.444 & 0.333 & 0.111 & 0.7538 \\
+D6: RF subpopulation shear & 0.65 & 0.236 & 0.042 & 0.004 & 0.723 & -0.720 & 0.0020 \\
+D7: RF 16QAM PA + jitter & 2.13 & 1.000 & 0.133 & 0.867 & 0.400 & 0.467 & 0.0189 \\
+D8: avGFP uniform & 0.77 & 0.410 & 0.220 & 0.190 & 0.320 & -0.130 & 0.2714 \\
+D9: avGFP pocket + jitter & 1.42 & 0.450 & 0.180 & 0.270 & 0.050 & 0.220 & 0.1433 \\
+H1: cgreGFP uniform & 0.71 & 0.368 & 0.146 & 0.223 & 0.141 & 0.082 & 0.3310 \\
+H2: cgreGFP pocket + jitter & 1.85 & 0.090 & 0.000 & 0.090 & -0.059 & 0.149 & 0.0598 \\
+H3: AAV2 uniform & 0.83 & 0.012 & 0.050 & -0.038 & 0.004 & -0.042 & 0.4558 \\
+H4: AAV2 pocket + jitter & 2.61 & 0.018 & 0.042 & -0.023 & -0.094 & 0.071 & 0.3545 \\
+H5: RF AWGN rise & 0.69 & 0.424 & 0.400 & -0.361 & 0.803 & -1.163 & 0.0192 \\
+H6: RF 8PSK phase + fading & 2.66 & 1.000 & 0.240 & 0.760 & 0.440 & 0.320 & 0.0205 \\
+H7: vision spatial blur & 0.63 & 1.000 & 0.012 & 0.988 & 0.851 & 0.138 & 0.0628 \\
+H8: vision contrast + occlusion & 3.10 & 1.000 & 0.000 & 1.000 & 0.812 & 0.188 & 0.0090 \\
+\bottomrule\end{tabular}
+\end{table}
+\begin{table}[!htb]
+\centering
+\addtocounter{table}{-1}
+\renewcommand{\theHtable}{\arabic{table}b}
+\caption{All 17 raw-softmax environments (continued). \textbf{b,} External comparators: mean $J$ across estimable seeds for each available method--environment pair. A dash denotes an unevaluated pair. FDP/e-CUSUM, BH soft betting and ONS are task adaptations; ONS15 queries 15\% of target labels per window. Other columns use no deployment labels. Full seed s.d., timely-warning and false-alarm rates accompany the Source Data.}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{14}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.312262\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.090607\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.095450\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.066935\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.166404\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.083887\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.108126\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.076329\PublicationTableWidth}@{}}
+\toprule
+Environment & ATC-NE & ATC-MC & DoC & FDP / e-CUSUM & BH soft & ONS proxy & ONS15 \\
+\midrule
+D1: low jitter, symmetric shear & 0.860 & -- & 0.840 & 0.000 & -0.080 & 0.120 & -- \\
+D2: low jitter, single-class shear & 0.350 & -- & -0.100 & 0.000 & -0.070 & 0.000 & -- \\
+D3: high jitter, symmetric shear & 0.840 & -- & 0.200 & 0.000 & -0.010 & 0.130 & -- \\
+D4: high jitter, single-class shear & 0.370 & -- & -0.040 & 0.000 & -0.030 & -0.100 & -- \\
+D5: RF homogeneous drift & 0.000 & 0.000 & 0.111 & 0.000 & 0.000 & 0.000 & 0.000 \\
+D6: RF subpopulation shear & -0.201 & -0.371 & -0.182 & -0.042 & 0.322 & -0.352 & -0.083 \\
+D7: RF 16QAM PA + jitter & 0.533 & 0.900 & 0.467 & 0.000 & -0.200 & 0.000 & 0.133 \\
+D8: avGFP uniform & 0.580 & -- & 0.020 & 0.000 & 0.000 & 0.000 & 0.830 \\
+D9: avGFP pocket + jitter & 0.640 & -- & -0.120 & 0.050 & -0.050 & -0.040 & 0.830 \\
+H1: cgreGFP uniform & 0.300 & -- & -0.020 & 0.000 & -0.004 & 0.000 & 0.370 \\
+H2: cgreGFP pocket + jitter & 0.232 & -- & -0.039 & 0.000 & 0.018 & -0.078 & 0.310 \\
+H3: AAV2 uniform & -0.147 & -- & -0.134 & 0.000 & -0.103 & 0.000 & 0.185 \\
+H4: AAV2 pocket + jitter & -0.091 & -- & -0.057 & 0.000 & 0.050 & -0.031 & 0.119 \\
+H5: RF AWGN rise & -0.406 & -0.142 & -0.183 & -0.074 & -- & -- & -- \\
+H6: RF 8PSK phase + fading & 0.800 & 0.820 & 0.480 & 0.000 & -- & -- & -- \\
+H7: vision spatial blur & 0.902 & -- & 0.840 & -0.073 & -- & -- & -- \\
+H8: vision contrast + occlusion & 0.000 & -- & 0.463 & -0.037 & -- & -- & -- \\
+\bottomrule\end{tabular}
+\end{table}
+\begin{table}[!htb]
+\centering
+\addtocounter{table}{-1}
+\renewcommand{\theHtable}{\arabic{table}c}
+\caption{All 17 raw-softmax environments (continued). \textbf{c,} Realised confirmation denominators. Event/control counts sum paths once per seed; they are not independent model replications. Valid seeds have both an event and a control denominator. An absent denominator yields an undefined corresponding rate and $J$; event recall is retained where available. $J$ is averaged over valid seeds within an environment before equal-weight environment summaries. Consequently, separately averaged recall minus separately averaged false-alarm rate need not equal mean $J$. RF counts are recovered by unchanged-generator re-execution; other counts are the unique integer reconstruction compatible with all monitor rates and the protocol path total.}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.548012\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.145625\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.173603\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.132760\PublicationTableWidth}@{}}
+\toprule
+Environment & $n_{\rm event}$ & $n_{\rm control}$ & $n_{\rm valid}$ \\
+\midrule
+D1: low jitter, symmetric shear & 100 & 100 & 5/5 \\
+D2: low jitter, single-class shear & 100 & 100 & 5/5 \\
+D3: high jitter, symmetric shear & 100 & 100 & 5/5 \\
+D4: high jitter, single-class shear & 100 & 100 & 5/5 \\
+D5: RF homogeneous drift & 42 & 18 & 3/5 \\
+D6: RF subpopulation shear & 41 & 19 & 4/5 \\
+D7: RF 16QAM PA + jitter & 30 & 30 & 5/5 \\
+D8: avGFP uniform & 100 & 100 & 5/5 \\
+D9: avGFP pocket + jitter & 100 & 100 & 5/5 \\
+H1: cgreGFP uniform & 98 & 102 & 5/5 \\
+H2: cgreGFP pocket + jitter & 97 & 103 & 5/5 \\
+H3: AAV2 uniform & 70 & 130 & 5/5 \\
+H4: AAV2 pocket + jitter & 60 & 140 & 5/5 \\
+H5: RF AWGN rise & 78 & 22 & 3/5 \\
+H6: RF 8PSK phase + fading & 50 & 50 & 5/5 \\
+H7: vision spatial blur & 79 & 81 & 5/5 \\
+H8: vision contrast + occlusion & 80 & 80 & 5/5 \\
+\bottomrule\end{tabular}
+\end{table}

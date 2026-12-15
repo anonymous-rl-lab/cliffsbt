@@ -1,0 +1,44 @@
+{
+  "title": "Generalization Cliffs",
+  "manuscript_version": "v18",
+  "software_version": "1.6.1+v18.1",
+  "validation_date": "2026-12-15",
+  "python_version": "3.12.16",
+  "quick_command": "python scripts/reproduce.py quick --verify",
+  "quick_passed": true,
+  "source_files_checked": 693,
+  "asset_source_links_checked": 238,
+  "reference_outputs_checked": 239,
+  "byte_identical_reference_outputs": 239,
+  "figure_pairs": 14,
+  "fixed_certificate_case_groups_passed": 12,
+  "wheel_tests_passed": 76,
+  "tie_case": {
+    "observed_risk_change": 1.0,
+    "posthoc_bound": 1.0,
+    "panel_interval": [
+      -1.0,
+      1.0
+    ],
+    "unpaired_input_refused_by_paired_API": true,
+    "non_boolean_attestations_refused": true
+  },
+  "repository_release": "v18.1",
+  "patched_git_checkout_tested": true,
+  "publication_table_count": 52,
+  "publication_table_rows": 883,
+  "manuscript_pdfs_compared_at_dpi": [
+    72,
+    144
+  ],
+  "companion_pngs_checked": 14,
+  "sdist_core_tests_passed": 52,
+  "his7_replay": {
+    "initial_fits": 100,
+    "post_query_fits": 50,
+    "source_tables": 4,
+    "rows": 325,
+    "maximum_absolute_difference": 8.16e-08
+  },
+  "quick_training_performed": false
+}

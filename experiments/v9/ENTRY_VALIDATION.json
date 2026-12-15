@@ -1,0 +1,17 @@
+{
+  "new_entries": 7,
+  "registry_entries_total": 24,
+  "portable_help_passed": true,
+  "readiness_with_explicit_inputs_passed": true,
+  "actual_reconstruction": {
+    "monitor_csvs_byte_identical": 9,
+    "gate_summary_csvs_byte_identical": 5,
+    "protein_count_csvs_byte_identical": 4,
+    "transfer_readout_csvs_byte_identical": 4,
+    "protein_split_arrays_identical": 60
+  },
+  "packaging_did_not_repeat_gate_or_base_model_training": true,
+  "training_execution_evidence": "The corresponding v9 experiment runners supplied complete identification/confirmation and transfer records; formal entry readiness is distinct from those completed runs.",
+  "no_automatic_download": true,
+  "no_workspace_absolute_paths_in_new_scripts": true
+}

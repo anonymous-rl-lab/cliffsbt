@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{Complete Adaptive-versus-comparator mean-error tests: six for HIS7 and eight for RF. Effects are percentage points. BH adjustment is separate for the two families. All comparator rows use the same within-seed averaging rule.}\label{tab:s35}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.074473\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.418347\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.082480\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.142070\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.141315\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.141315\PublicationTableWidth}@{}}
+\toprule
+Task & Contrast & Seeds & Difference & Nominal $p$ & BH $q$ \\
+\midrule
+HIS7 & Adaptive minus Random & 10 & -1.554 & 0.0085 & 0.0196 \\
+HIS7 & Adaptive minus Coverage & 10 & -1.391 & 0.0163 & 0.0196 \\
+HIS7 & Adaptive minus CoreSet & 10 & -1.106 & 0.0080 & 0.0196 \\
+HIS7 & Adaptive minus Hazard & 10 & -1.410 & 0.0129 & 0.0196 \\
+HIS7 & Adaptive minus BADGE & 10 & -1.186 & 0.0436 & 0.0436 \\
+HIS7 & Adaptive minus Fixed mixture & 10 & -1.006 & 0.0142 & 0.0196 \\
+RF & Adaptive minus Hazard & 5 & -6.519 & $1.28\times10^{-4}$ & $1.70\times10^{-4}$ \\
+RF & Adaptive minus BADGE & 5 & -4.841 & $2.90\times10^{-4}$ & $2.90\times10^{-4}$ \\
+RF & Adaptive minus Entropy & 5 & -9.090 & $2.49\times10^{-5}$ & $6.65\times10^{-5}$ \\
+RF & Adaptive minus Random & 5 & -3.533 & $1.83\times10^{-6}$ & $7.34\times10^{-6}$ \\
+RF & Adaptive minus Coverage & 5 & -3.051 & $6.43\times10^{-7}$ & $5.15\times10^{-6}$ \\
+RF & Adaptive minus CoreSet & 5 & -2.788 & $1.26\times10^{-4}$ & $1.70\times10^{-4}$ \\
+RF & Adaptive minus Fixed mixture & 5 & -4.181 & $4.95\times10^{-5}$ & $9.90\times10^{-5}$ \\
+RF & Adaptive minus Heuristic adaptive & 5 & -2.488 & $2.63\times10^{-4}$ & $2.90\times10^{-4}$ \\
+\bottomrule\end{tabular}
+\end{table}

@@ -1,0 +1,41 @@
+
+\section{Paired transition accounting and dynamic-information controls}\label{sec:s5}
+
+
+\subsection{Paired measurements and distributed crossings}
+For fixed labelled identities, let $J_t^+$ and $J_t^-$ be the fractions newly entering and leaving the error state. Then $R_{t+1}-R_t=J_t^+-J_t^-$ by counting. This counting identity distinguishes net risk change from turnover, $J_t^++J_t^-$. It supplies the measurement baseline for testing whether individual transitions contain useful advance information.
+
+The paired RF experiment used five model seeds and 512 latent signals on each of two paths. Median endpoint persistence was 0.9525, crossing-time normalized entropy 0.8789, and largest three-window crossing share 0.3827. Velocity-permutation controls found no additional velocity coupling in any of the ten model--path pairs. Persistent aggregate failure can therefore accumulate from crossings spread over time. True-boundary specificity held in nine of ten pairs, and the support intervention reduced terminal risk by a mean 0.27285 in that distinct paired confirmation. The field therefore exhibits persistent failure with crossings distributed through time, complementing the synchronized-crossing mechanism in \ref{sec:s1}.
+
+Random-boundary and trained-peer controls ask different questions. Random boundaries test whether an observed flow is specific to the task-error boundary; trained peers test whether changes in another fitted classifier reconstruct the same risk increment. The counting identity holds for each declared error state. Differences in peer reconstruction instead concern how well another classifier's transitions predict the task-specific risk increment.
+
+\subsection{Identity re-pairing preserves risk but changes turnover}
+A post hoc CIFAR-10-C control retains the clean anchor and independently re-pairs identities within true class at each later severity. The class-wise number of errors is unchanged at each severity, preserving all aggregate and class-conditional risks and every risk finite difference. A common permutation across seeds and families preserves contemporaneous cross-head and cross-family associations. The permutation defines a conditional coupling null on the measured error arrays; the original corruption trajectories provide its physical reference.
+
+For class weights $w_c$ and class-specific risks $r_{c,t}$, expected turnover in one re-paired transition is
+\[
+\mathbb E[G_t]=\sum_c w_c\{r_{c,t}+r_{c,t+1}-2r_{c,t}r_{c,t+1}\}.
+\]
+Across 45 seed-by-corruption cells, observed cumulative turnover is 0.7155 and its analytic re-pairing expectation is 2.0403, a ratio of approximately 2.85. Two hundred random re-pairings reproduce the analytic expectation within 0.0023. The conditional randomization result ($p=1/201$ for the observed discrepancy) tests coupling within these shared model and image arrays.
+
+A separate prediction diagnostic asks whether labelled ledger features add forecasting information beyond past risk. The ledger features gave no improvement under either seed-and-family or family-held-out evaluation (Table~\ref{tab:s9}). This separates the additional detail in a turnover measurement from its incremental forecasting value in these tasks.
+\input{sections/tables/ledger_forecast.tex}
+
+\subsection{Fixed-terminal temporal-order intervention}
+The RF temporal-order experiment uses 120 matched event replicates and 240 permutations per event, giving 28,800 replayed sequences. Each permutation preserves the complete risk-coordinate multiset and the final pre-crossing coordinate. The frozen forecasting functional is evaluated on the reordered input history. Ordered mean integrated slope is 0.006322 versus 0.000924 under reordering. Table~\ref{tab:s10} reports the registered functional contrasts.
+
+The resampling changes temporal order while preserving the input inventory. It tests the frozen readout's dependence on order, conditional on those observed inputs. The 240 permutations characterize each event's conditional response; replication remains at the fitted-model level.
+\input{sections/tables/temporal_order.tex}
+
+\subsection{Strictly nested CURE identity-anchored comparison}
+The identity-anchored CURE monitor uses fixed objects to measure departure from each identity's baseline predicted class and return to it. Its net channel $\widetilde J_t^+-\widetilde J_t^-$ equals the one-step change in total departure (maximum numerical discrepancy $9.7\times10^{-17}$). It uses predicted-class states without confirmation labels; the label-based task-error ledger is a separate measurement.
+
+The nested analysis retains the same nine static current channels and adds the net channel, persistent departure, or both. Each comparator is fitted on calibration identities, logistic regularization is selected by leave-one-family-out calibration, and the threshold maximizes timely warning under a 7.5\% calibration false-alarm cap. These post hoc comparisons were specified after the registered confirmation result was known. They retain the disjoint calibration/confirmation identity split and reuse that confirmation field.
+
+The nine static channels give 62/72 timely warnings and 3/78 false alarms. Adding the single net channel gives 71/72 and 3/78 (Table~\ref{tab:s11}). On the labelled calibration panel, static versus net-augmented models give 61/69 versus 59/69 timely warnings, both with 6/81 false alarms; the leave-one-family-out selection counts are 31/69 versus 39/69. The gain appears in development-family validation and the confirmation field, whereas in-sample calibration favours the static readout. This result motivates monitoring dynamic information when identities are available; the unindexed analysis in \ref{sec:s6} evaluates marginal information separately.
+\input{sections/tables/cure_nested.tex}
+
+\subsection{Label-informed CIFAR-10-C surge decomposition}
+The severity-3 to severity-5 risk change can be partitioned by each image's labelled binary error history through severity 3. The covariance decomposition attributes 81.01\% of variation across the 45 model-by-corruption cells to the contribution of the previously always-correct history $(0,0,0,0)$ (Table~\ref{tab:s12}). This retrospective covariance allocation uses labelled histories to partition contributions whose sum is the total surge. It identifies which measured history groups account for variation across this condition set; it does not identify the group prospectively without labels. The 45 cells share images, model seeds and corruption families, so the allocation is descriptive rather than a causal effect estimate.
+\input{sections/tables/cifar_surge.tex}
+

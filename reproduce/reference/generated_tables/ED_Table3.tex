@@ -1,0 +1,35 @@
+\textbf{a. Development environments}\par\smallskip
+\PublicationTableSetup{14}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.233455\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.267324\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.051140\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.071945\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.079686\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.095190\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.063088\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.138172\PublicationTableWidth}@{}}
+\toprule
+Environment & Events/controls; valid seeds & $\Gamma$ & $J_{\rm OT}$ & $J_{\rm Q10}$ & $J_{\rm CQ15}$ & $\Delta J$ & 95\% interval \\
+\midrule
+Control: low / all & 100/100; 5/5 & 0.76 & 0.95 & 0.91 & 0.97 & +0.04 & [-0.09,\allowbreak +0.17] \\
+Control: low / one & 100/100; 5/5 & 1.15 & 0.90 & 0.68 & 0.92 & +0.22 & [+0.06,\allowbreak +0.38] \\
+Control: high / all & 100/100; 5/5 & 1.92 & 0.93 & 0.18 & 0.86 & +0.75 & [+0.69,\allowbreak +0.81] \\
+Control: high / one & 100/100; 5/5 & 2.10 & 0.81 & 0.05 & 0.19 & +0.76 & [+0.58,\allowbreak +0.94] \\
+RF: homogeneous & 42/18; 3/5 & 0.85 & 0.44 & 0.33 & 0.17 & +0.11 & [-1.22,\allowbreak +1.44] \\
+RF: subpopulation & 41/19; 4/5 & 0.65 & 0.00 & 0.72 & -0.18 & -0.72 & [-0.94,\allowbreak -0.50] \\
+RF: selective + jitter & 30/30; 5/5 & 2.13 & 0.87 & 0.40 & 0.80 & +0.47 & [+0.13,\allowbreak +0.81] \\
+avGFP: uniform & 100/100; 5/5 & 0.77 & 0.19 & 0.32 & 0.15 & -0.13 & [-0.41,\allowbreak +0.15] \\
+avGFP: pocket + jitter & 100/100; 5/5 & 1.42 & 0.27 & 0.05 & -0.04 & +0.22 & [-0.12,\allowbreak +0.56] \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\textbf{b. Frozen holdout environments}\par\smallskip
+\PublicationTableSetup{14}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.262670\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.256325\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.049438\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.069347\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.076741\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.091619\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.060949\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.132911\PublicationTableWidth}@{}}
+\toprule
+Environment & Events/controls; valid seeds & $\Gamma$ & $J_{\rm OT}$ & $J_{\rm Q10}$ & $J_{\rm CQ15}$ & $\Delta J$ & 95\% interval \\
+\midrule
+cgreGFP: uniform & 98/102; 5/5 & 0.71 & 0.22 & 0.14 & 0.03 & +0.08 & [-0.12,\allowbreak +0.29] \\
+cgreGFP: pocket + jitter & 97/103; 5/5 & 1.85 & 0.09 & -0.06 & -0.07 & +0.15 & [-0.01,\allowbreak +0.31] \\
+AAV2: uniform & 70/130; 5/5 & 0.83 & -0.04 & 0.00 & -0.02 & -0.04 & [-0.18,\allowbreak +0.10] \\
+AAV2: pocket + jitter & 60/140; 5/5 & 2.61 & -0.02 & -0.09 & 0.03 & +0.07 & [-0.12,\allowbreak +0.26] \\
+RF: AWGN rise & 78/22; 3/5 & 0.69 & -0.36 & 0.80 & 0.04 & -1.16 & [-1.87,\allowbreak -0.46] \\
+RF: phase + fading & 50/50; 5/5 & 2.66 & 0.76 & 0.44 & 0.76 & +0.32 & [+0.08,\allowbreak +0.56] \\
+Vision: blur & 79/81; 5/5 & 0.63 & 0.99 & 0.85 & 0.84 & +0.14 & [-0.01,\allowbreak +0.29] \\
+Vision: contrast + occlusion & 80/80; 5/5 & 3.10 & 1.00 & 0.81 & 0.86 & +0.19 & [+0.08,\allowbreak +0.30] \\
+\bottomrule
+\end{tabular}

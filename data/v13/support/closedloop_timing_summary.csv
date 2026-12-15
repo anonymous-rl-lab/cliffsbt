@@ -1,0 +1,2 @@
+contrast,n_seeds,mean_pp,sd_pp,ci95_low,ci95_high,nominal_two_sided_p,positive_seeds,negative_seeds,zero_seeds,n_mission_seed_windows,n_phcm_lower_windows,n_reactive_lower_windows,n_equal_windows,mean_reference_cliff_minus_phcm_trigger_windows,n_phcm_earlier_seeds,n_phcm_later_seeds
+reactive_minus_phcm_masked_support_mission_error_pp,5,1.1041666666666665,1.3665797260201995,-0.5926661798077788,2.800999513141112,0.14510399641947952,4,1,0,75,8,1,66,1.4,4,1

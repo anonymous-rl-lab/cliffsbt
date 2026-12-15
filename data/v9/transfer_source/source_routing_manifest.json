@@ -1,0 +1,8 @@
+{
+  "execution": "v9_transfer_reexecution",
+  "metric_rows": 220,
+  "paired_test_rows": 32,
+  "metric_schema_matches_previous": true,
+  "test_schema_matches_previous": true,
+  "stats_note": "Raw p values use full-precision paired RMSEs; display means/differences/t statistics are rounded to four decimals to match the existing table schema. Complete precision and BH q values remain in transfer_inference_reexecuted.csv."
+}

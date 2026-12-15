@@ -1,0 +1,44 @@
+{
+  "stage": "anchor_only_preparation",
+  "source_sha256": "f450fc6c0b230f922beccfc039ddd6b91255e1b4eacbad0a70212b8cc4033660",
+  "script_sha256": "f231242eeea1f86223ce628e858ac0219d5306568fa327a6d9e39c5cff7ff425",
+  "model_seeds": [
+    2401,
+    2402,
+    2403,
+    2404,
+    2405
+  ],
+  "waveform_seed_start": 95100000,
+  "waveforms_per_class": 512,
+  "schedule": "Pwr_2_Med_All",
+  "schedule_vector": [
+    0.0078,
+    0.0019,
+    0.015
+  ],
+  "theta0": [
+    0.015,
+    0.004,
+    0.16
+  ],
+  "symmetric_probe_dt": 0.05,
+  "class_composition": [
+    0.25,
+    0.25,
+    0.25,
+    0.25
+  ],
+  "eligibility": "positive true signed anchor margin and positive projected inward speed",
+  "feature_scaling": "training sample only",
+  "initial_class_labels_used": true,
+  "future_path_evaluated": false,
+  "velocity_bins": 5,
+  "max_weight_multiplier": 4.0,
+  "matching": "class-by-velocity-bin masses, first two velocity moments, conditional mean distance, class/global distance median-side masses",
+  "objectives": "min/max mean class-standardized squared anchor distance deviation",
+  "elapsed_seconds": 26.98525669299852,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "torch": "2.5.1+cpu"
+}

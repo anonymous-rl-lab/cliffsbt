@@ -1,0 +1,11 @@
+dataset,policy,mean_error_pct,seed_sd_pct,n_seeds,interpretation
+HIS7,Binary_empty,20.356571428571428,1.5155436965082125,20,pooled descriptive only
+HIS7,Fixed_mix,20.853714285714286,1.8949134468357451,20,pooled descriptive only
+HIS7,Full,20.348571428571425,1.5328620829720894,20,pooled descriptive only
+HIS7,Support_only,20.345714285714287,1.5423597081704892,20,pooled descriptive only
+HIS7,TypiClust_shared,20.809714285714282,1.5273665126672074,20,pooled descriptive only
+RF,Binary_empty,9.780208333333334,0.2292922372722253,10,pooled descriptive only
+RF,Fixed_mix,13.78828125,0.5876204611407546,10,pooled descriptive only
+RF,Full,9.626302083333334,0.24739507187991996,10,pooled descriptive only
+RF,Support_only,9.35078125,0.27123937355621525,10,pooled descriptive only
+RF,TypiClust_shared,11.495052083333333,0.3091629551804395,10,pooled descriptive only

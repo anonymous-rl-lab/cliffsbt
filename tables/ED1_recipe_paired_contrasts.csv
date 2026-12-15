@@ -1,0 +1,4 @@
+endpoint,contrast,unit,n_paired_seeds,CE_mean,SN_ETF_LS_mean,mean_difference,ci95_low,ci95_high,n_negative,n_tied,n_positive,nominal_paired_t_p,interval_method,analysis_status
+early_err_w5,SN_ETF_LS_minus_CE,percentage points,10,3,0.7777777778,-2.222222222,-3.120701221,-1.323743224,10,0,0,0.000336407297,paired Student t interval across ten training seeds; df=9,post hoc dynamic-endpoint reanalysis; no new independent experiment
+max_2step_jump,SN_ETF_LS_minus_CE,percentage points,10,29.44444444,37.77777778,8.333333333,4.372397803,12.29426886,0,1,9,0.001030669259,paired Student t interval across ten training seeds; df=9,post hoc dynamic-endpoint reanalysis; no new independent experiment
+collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,10,7.464737485,5.695036506,-1.769700978,-2.271743207,-1.26765875,10,0,0,2.271524852e-05,paired Student t interval across ten training seeds; df=9,post hoc dynamic-endpoint reanalysis; no new independent experiment

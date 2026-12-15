@@ -1,0 +1,33 @@
+{
+  "run_id": "v9_transfer_reexecution",
+  "seeds": [
+    31,
+    37,
+    41,
+    43,
+    47
+  ],
+  "original_implementation": "experiments/reproduction/_impl/run_stage3_genetics_2x2_decodability_and_rotated_his7.py",
+  "original_implementation_sha256": "9841c7b9a4b90aefb38087eaa7b1465420463671caa87e9c1e46e5139d0c6706",
+  "training_changes": null,
+  "instrumentation": "Additional prediction caches and independently reconstructed cohort denominators; exact per-cohort screening-response assertions",
+  "input_revision": "1ea2aa10a328cc085b64328e790c54755fe32b10",
+  "new_execution": true,
+  "runtime_versions": {
+    "torch": "2.5.1+cpu",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3"
+  },
+  "metric_rows": 220,
+  "cohort_seed_records": 575,
+  "empty_selection_fallback_count": 0,
+  "note": "This is a fresh execution. Differences from previous aggregate records are preserved; no old/new values are merged within a task.",
+  "thread_settings": {
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "NUMEXPR_NUM_THREADS": 1,
+    "torch.num_threads": 1
+  }
+}

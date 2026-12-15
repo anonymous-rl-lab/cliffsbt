@@ -1,0 +1,12 @@
+{
+  "advertised_script_files": 9,
+  "registry_entries": 10,
+  "cached_replays_executed": 7,
+  "cached_replays_passed": 7,
+  "source_file_hash_mismatches": [],
+  "training_runs": 0,
+  "downloads": 0,
+  "source_reference_directories_present": [],
+  "temporary_pointer_present": false,
+  "cache_bytes_original": 7303773
+}

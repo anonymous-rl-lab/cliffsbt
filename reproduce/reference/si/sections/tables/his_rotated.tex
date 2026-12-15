@@ -1,0 +1,18 @@
+\begin{table}[!htbp]
+\centering
+\caption{Controlled rotated HIS7 acquisition: all five support regimes, ten seeds and seven policies. Error is a percentage; Top-80 counts functional variants in the fixed test set ranked after updating. Regret takes the maximum after seed averaging.}\label{tab:s30}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{16}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.273719\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.067943\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.067943\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.067943\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.078874\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.108956\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.128354\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.080941\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.125327\PublicationTableWidth}@{}}
+\toprule
+Policy & 4 void & 3 void & 1 void & 0 skew & 0 uniform & Mean $\pm$ s.d. & Top-80 & Regret (pp) \\
+\midrule
+Random & 26.03 & 23.59 & 20.78 & 19.98 & 19.17 & $21.91\pm 1.81$ & 72.28 & 2.063 \\
+Coverage & 25.65 & 22.84 & 20.82 & 19.85 & 19.58 & $21.75\pm 1.75$ & 72.94 & 1.726 \\
+CoreSet & 25.16 & 22.71 & 20.25 & 19.57 & 19.62 & $21.46\pm 1.41$ & 73.14 & 1.771 \\
+Hazard & 28.09 & 24.31 & 19.69 & 18.90 & 17.85 & $21.77\pm 2.30$ & 76.14 & 3.971 \\
+BADGE & 27.93 & 22.81 & 19.37 & 19.65 & 17.96 & $21.54\pm 1.59$ & 69.42 & 3.811 \\
+Fixed 50 50 Static Hybrid & 27.54 & 23.20 & 19.34 & 18.82 & 17.90 & $21.36\pm 1.94$ & 72.08 & 3.429 \\
+Lambda Adaptive & 24.11 & 21.53 & 19.21 & 19.06 & 17.87 & $20.36\pm 1.44$ & 74.68 & 0.240 \\
+\bottomrule\end{tabular}
+\end{table}

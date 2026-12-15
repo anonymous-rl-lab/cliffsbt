@@ -1,0 +1,33 @@
+method,method_label,task_family,gamma_minus_comparator_J
+phcm_stratified,Stratified PHCM,AAV2,0.0211133699113
+phcm_stratified,Stratified PHCM,RF,0.581699346405
+phcm_stratified,Stratified PHCM,Vision,-0.06875
+phcm_stratified,Stratified PHCM,cgreGFP,-0.0410025062657
+phcm_global,Global PHCM,AAV2,0.0271156201688
+phcm_global,Global PHCM,RF,0.335403050109
+phcm_global,Global PHCM,Vision,-0.05625
+phcm_global,Global PHCM,cgreGFP,-0.00193400167084
+q15_class_normalized,Class-normalized Q15 motion,AAV2,-0.0149960035987
+q15_class_normalized,Class-normalized Q15 motion,RF,0.379718756189
+q15_class_normalized,Class-normalized Q15 motion,Vision,0.075
+q15_class_normalized,Class-normalized Q15 motion,cgreGFP,0.1314160401
+q10_normalized,Normalized Q10 motion,AAV2,0.0322245721031
+q10_normalized,Normalized Q10 motion,RF,0.24036244801
+q10_normalized,Normalized Q10 motion,Vision,0.08125
+q10_normalized,Normalized Q10 motion,cgreGFP,0.0585463659148
+q10_raw,Raw Q10 motion,AAV2,0.0354166666667
+q10_raw,Raw Q10 motion,RF,0.16
+q10_raw,Raw Q10 motion,Vision,0.09375
+q10_raw,Raw Q10 motion,cgreGFP,0.0745238095238
+atc_ne,ATC-NE,AAV2,0.109214482354
+atc_ne,ATC-NE,RF,0.584466230937
+atc_ne,ATC-NE,Vision,0.474264705882
+atc_ne,ATC-NE,cgreGFP,-0.150732133364
+doc,DoC,AAV2,0.0856552135229
+doc,DoC,RF,0.632810457516
+doc,DoC,Vision,0.274264705882
+doc,DoC,cgreGFP,0.144636591479
+fdp_ecusum,FDP/e-CUSUM adaptation,AAV2,-0.00982721668783
+fdp_ecusum,FDP/e-CUSUM adaptation,RF,0.81834422658
+fdp_ecusum,FDP/e-CUSUM adaptation,Vision,0.980514705882
+fdp_ecusum,FDP/e-CUSUM adaptation,cgreGFP,0.115350877193

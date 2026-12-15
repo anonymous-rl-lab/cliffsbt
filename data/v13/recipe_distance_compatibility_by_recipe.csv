@@ -1,0 +1,6 @@
+recipe,n_incompatible,n_seed_rows,n_compatible_with_necessary_bound_only,supports_joint_distance_interpretation
+1_Focal_g3.0,0,10,10,False
+2_Standard_CE,9,10,1,False
+3_Unconstrained_LS0.15,6,10,4,False
+4_SpectralNorm_LS0.15,0,10,10,False
+5_SN_CosineETF_LS0.20,0,10,10,False

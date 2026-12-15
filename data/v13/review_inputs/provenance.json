@@ -1,0 +1,30 @@
+{
+  "purpose": "Provenance of the geometry compatibility audit and PA-heavy censoring replay. No source numeric field was repaired or inferred from the compatibility bound.",
+  "geometry": {
+    "source_archive": "Cliff_SBT_Repro_v5.0_NMI.zip",
+    "source_archive_sha256": "1005ba0867e9f1e2abb1825e3511203577ce1b1e04838bd584c273b53782f31e",
+    "member": "cliff-sbt-repro/evidence/locked/foundational_waveform_natural_recipes.csv",
+    "source_csv_sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568",
+    "source_matches_v5_archive_byte_for_byte": true,
+    "archive_text_code_members_searched": 265,
+    "exact_token_matches": {
+      "mu_d0": [],
+      "geom_cv": [],
+      "foundational_waveform_natural_recipes": []
+    },
+    "individual_distance_samples_found": false,
+    "original_recipe_statistic_generator_found": false,
+    "scope": "The v5 source archive and available workspace Python/IPython sources were searched. No recovered sample arrays or generator establish whether mu_d0, d_med and geom_cv use the same distance definition or cohort. The compatibility test rejects their joint same-distribution interpretation, not any one field in isolation."
+  },
+  "arrival": {
+    "review_archive": "Cliff_NMI_v12_Review_Checks.zip",
+    "review_archive_sha256": "aa0589bb97b30e911d0d7a218a2ee94c6261b248c2657da5afa9d9e5062eeb2d",
+    "replay_csv": "data/v13/review_inputs/review_pa.csv",
+    "replay_csv_sha256": "3a9c19dba8273bf13c5afe87fb42e61f000ee00de4fbe811a470149fb74de4e1",
+    "replay_code": "data/v13/review_inputs/review_pa.py",
+    "replay_code_sha256": "08fd0e5c8b26b2955c7ddc7cfec1b2ecdea153d9ee7b16791e7e53eb41d79a0d",
+    "original_generator": "experiments/reproduction/_impl/run_physical_rf_local_moment_arrival.py",
+    "original_generator_sha256": "f450fc6c0b230f922beccfc039ddd6b91255e1b4eacbad0a70212b8cc4033660",
+    "scope": "Supplied review replay of the same five PA-heavy model seeds and retained original random draws. The v13 audit recalculates counts, crossings and endpoint agreement from its 25-window trajectories; it performs no training and adds no independent replicate."
+  }
+}

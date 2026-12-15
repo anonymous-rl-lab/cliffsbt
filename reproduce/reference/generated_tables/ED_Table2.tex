@@ -1,0 +1,39 @@
+\textbf{a. Identity-anchored nested reanalysis}\par\smallskip
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.487915\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.187248\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.172587\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.152250\PublicationTableWidth}@{}}
+\toprule
+Readout & Timely / cliffs & FA / controls & Median lead \\
+\midrule
+Original registered readout & 71/72 & 3/78 & 3 \\
+Static current telemetry & 62/72 & 3/78 & 3 \\
+Static + net prediction-state transport & 71/72 & 3/78 & 3 \\
+Static + persistent departure & 62/72 & 3/78 & 3 \\
+Static + both proxy channels & 70/72 & 3/78 & 3 \\
+Full temporal chart & 61/72 & 1/78 & 3 \\
+\bottomrule
+\end{tabular}
+
+\medskip
+\textbf{Extended Data Table 2 (continued). b. Monitors reconstructed from quantiles and class means}\par\smallskip
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.358662\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.097221\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.119280\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.108283\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.139363\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.098209\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.078982\PublicationTableWidth}@{}}
+\toprule
+Monitor & Inputs & Cal. FA & Timely & Conf. FA & $J$ & Lead \\
+\midrule
+Single-scalar OT-PHCM & 1 & 6/81 & 38/72 & 5/78 & 0.464 & 2 \\
+Scale-normalized Q10 & 1 & 6/81 & 10/72 & 7/78 & 0.049 & 1.5 \\
+Raw Q10 & 1 & 6/81 & 0/72 & 0/78 & 0.000 & 0 \\
+ATC adaptation & 1 & 6/81 & 21/72 & 6/78 & 0.215 & 2 \\
+DoC adaptation & 1 & 6/81 & 22/72 & 30/78 & -0.079 & 6 \\
+e-process adaptation & 1 & 0/81 & 0/72 & 2/78 & -0.026 & 0 \\
+Proxy-loss adaptation & 1 & 0/81 & 0/72 & 0/78 & 0.000 & 0 \\
+L1: static state & 7 & 6/81 & 43/72 & 3/78 & 0.559 & 4 \\
+L2: mean dynamics & 15 & 6/81 & 72/72 & 3/78 & 0.962 & 2 \\
+L3: lower-tail quantiles & 22 & 6/81 & 72/72 & 3/78 & 0.962 & 2 \\
+L4: OT-PHCM & 26 & 6/81 & 72/72 & 3/78 & 0.962 & 2 \\
+Four-channel tail & 4 & 6/81 & 17/72 & 2/78 & 0.210 & 5 \\
+Four-channel OT & 4 & 6/81 & 43/72 & 10/78 & 0.469 & 3 \\
+ATC three-lag adaptation & 3 & 6/81 & 47/72 & 5/78 & 0.589 & 3 \\
+DoC three-lag adaptation & 3 & 6/81 & 23/72 & 3/78 & 0.281 & 5 \\
+\bottomrule
+\end{tabular}

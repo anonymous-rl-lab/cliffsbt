@@ -1,0 +1,111 @@
+
+\section{Support-aware data acquisition and functional selection}\label{sec:s8}
+
+
+\subsection{Fixed acquisition objective and continuous gate}
+The selector combines facility-location coverage with logarithmic rewards for additional cell support and boundary-near candidates. Let $n_{c,0}$ denote existing support in cell $c$, $s_i\ge0$ a candidate's boundary score, and $\bar s_c$ the mean score of candidates in that cell (zero for an empty candidate cell). The gate is fixed for a batch:
+\[
+\widehat\Lambda=\frac{\min_c n_{c,0}}{n_*}
+\frac{\max_c\bar s_c}{\max\{C^{-1}\sum_c\bar s_c,10^{-15}\}},\qquad
+g(\widehat\Lambda)=
+\begin{cases}0,&\widehat\Lambda=0,\\
+[1+(\Lambda_{\rm crit}/\widehat\Lambda)^p]^{-1},&\widehat\Lambda>0.
+\end{cases}
+\]
+For a selected set $S$, write $k_c(S)=|S\cap\mathcal U_c|$ and $h_c(S)=\sum_{i\in S\cap\mathcal U_c}s_i$. The coverage branch mixes uniformly weighted facility location with the mean cell reward $\log(1+(n_{c,0}+k_c(S))/n_*)$, using weights $\alpha_V$ and $1-\alpha_V$. The boundary branch mixes facility location weighted by $s_i^2/\sum_j s_j^2$ with the mean cell reward $\log(1+\gamma_{\rm shear}h_c(S))$, using weights $\alpha_S$ and $1-\alpha_S$; the facility weights become uniform when $\sum_j s_j^2\le10^{-12}$. Defaults are $\alpha_V=0.55$, $\alpha_S=0.65$ and $\gamma_{\rm shear}=0.5$. Both facility terms start from the existing-set similarity $b_i=\max_{\ell\in\mathcal L}K_{i\ell}$, so each candidate is rewarded for improvement beyond that baseline. Proposition~\ref{prop:s1_9} gives the complete formula and normalization.
+
+As support increases, the gate continuously shifts weight toward the boundary branch, which still contains diversity and logarithmic cell rewards. Fixed 50:50 sets the objective weight $g=0.5$; the selected query proportions emerge from the resulting marginal gains. The same initial counts enter the normalized occupancy reward
+\[
+\log\!\left(1+\frac{n_{c,0}+k_c(S)}{n_*}\right)-
+\log\!\left(1+\frac{n_{c,0}}{n_*}\right)
+=\log\!\left(1+\frac{k_c(S)}{n_*+n_{c,0}}\right).
+\]
+Replacing actual local counts by uniform counts changes both this reward and the support-dependent gate. The fixed-total comparisons test that joint change; the crossed HIS7 design in \ref{sec:s10} separates its two components. RF support-by-budget, rotated-HIS7 and four-protein replay use these same logarithmic rewards.
+
+\ref{sec:s1} establishes a guarantee for the normalized, fixed surrogate under its stated non-negative-weight and kernel conditions. Downstream classification risk and functional hits are evaluated separately. Known cells are physical stations in RF and assay-library residue blocks in HIS7. The abstract construction can partition the unlabelled union of initial and candidate observations; the operational clustering experiments specified below fit centroids to candidate features and assign initial observations with a radius filter. The resulting support counts depend on both the chosen representation and the observed initial labels.
+
+\subsection{RF station task and support-by-budget design}
+The RF input concatenates 48 waveform features, a 16-dimensional station context vector and two operating coordinates, for 66 dimensions. Sixteen stations have hardware offsets; four contain controlled nonlinear mixing toward adjacent modulation prototypes. The context vector is $2e_c$ for a station. A SwiGLUNet66 learner starts from 280 clean source observations with station context zeroed and $\kappa_0\in\{0,32,64,192,512\}$ ambient labelled observations.
+
+The candidate pool has 2,240 signals (16 stations times four classes times 35). The fixed test set has 1,920 signals (16 stations times four classes times 30). Budgets are 32, 64, 128 and 256. There are five model seeds, giving 100 support-by-budget records over 20 experimental cells.
+
+Existing support counts use a radius of 0.5 around station context centres. Candidate weight is $\exp(-\widetilde m/0.22)$, with $n_*=3$, $\Lambda_{\rm crit}=5$ and gate exponent three. Coverage uniformly samples stations; Hazard ranks the candidate weights; CoreSet uses greedy farthest-point coverage; BADGE uses gradient-embedding diversity\cite{sref_coreset,sref_badge}. Each acquired batch reveals labels and retrains the same model once, with performance evaluated on the fixed test set. The progressive deployment test is specified separately below.
+
+Heuristic adaptive is an internal sequential score-based comparator. At each query it combines distance to the current labelled set and a concave cell-support bonus with a diversity-weighted boundary-proximity score, using a support-sensitive mixing gate fixed before selection. It updates nearest-set distances after each selection. Its implementation accompanies the RF acquisition entry. Proposition~\ref{prop:s1_9} concerns the fixed facility-location objective defined above.
+
+Tables~\ref{tab:s25} and \ref{tab:s26} report all policies and support--budget conditions. At $\kappa_0=64$, Hazard minus Coverage changes sign with budget: it is negative at budgets 32 and 64 and positive at 128 and 256. This dependence motivates a graded support rule rather than a single support-count threshold. The $\Lambda_{\rm crit}$ sensitivity analysis evaluates that rule over the stated station construction (Table~\ref{tab:s27}).
+\input{sections/tables/rf_acquisition.tex}
+\input{sections/tables/rf_support_budget.tex}
+\input{sections/tables/rf_lambda.tex}
+
+\subsection{Selector-only sensitivity at a fixed query budget}
+Table~\ref{tab:s28} evaluates the selector on fixed synthetic candidate geometry, separately from the trained 66-input RF task. It uses 16 Gaussian features plus 16 station-context coordinates, 80 candidates at each of 16 stations (1,280 candidates), 80 source points, five support-construction seeds 9100--9104, and query budget $B=64$. Stations 12--15 carry larger candidate weights. The endpoints characterize selection directly, without classifier fitting.
+
+Station coverage is the fraction of the 16 stations receiving at least one query. Shear share is the fraction of the 64 queries assigned to stations 12--15. In Table~\ref{tab:s28}, $\alpha_V/\alpha_S$ lists the two within-branch facility weights defined above. The intermediate construction contains 30 ambient points after removing two from the nominal 32-point prior, and leaves one station unsupported, so its gate remains zero. Station coverage and shear share quantify the selected set produced by each fixed objective.
+\input{sections/tables/rf_hyperparameters.tex}
+
+\subsection{HIS7 residue-block support and fixed-budget rotation}
+The residue-co-occurrence analysis includes all 496,137 assay records, with maximum mutation count 28, before the $k\le7$ acquisition filter. Five major residue components contain 496,108 records, and a minor 50--55 component contains 29. Off-diagonal residue overlap and cross-component genotypes are zero (Table~\ref{tab:s29}). These components identify the five major segments of the measured combinatorial library\cite{sref_pokusaeva}. They define library-support blocks within one protein, without imposing biological independence between blocks.
+
+The acquisition experiment uses the filtered discrete library, subsampled to at most 2,600 variants in each major block. Every seed constructs disjoint candidate and test subsets of 350 variants per block (1,750 each). The remaining measured variants supply the controlled initial training set. Initial size is fixed at 300, with 150 functional and 150 non-functional variants in every regime. Five regimes contain four uncovered blocks, three uncovered blocks, one uncovered block, no uncovered blocks with skewed counts, and uniform support. Ten seeds 31, 37, 41, 43, 47, 53, 59, 61, 67 and 71 rotate block allocation by seed index modulo five; each rotation appears twice.
+
+The 48-query budget reveals labels already present in the assay table. A two-hidden-layer protein classifier is refitted for 28 epochs with AdamW learning rate $5\times10^{-3}$ and weight decay $4\times10^{-4}$. Selection uses structural/context features plus hidden representations, $n_*=12$, $\Lambda_{\rm crit}=5$, gate exponent three and margin weight $\exp(-\widetilde m/0.25)$. The coverage comparator uses block-balanced quotas (10,10,10,9,9 rotated), whereas Adaptive and Fixed 50:50 optimize their respective facility objectives. Here Coverage denotes this block-balanced quota policy.
+
+Table~\ref{tab:s30} reports all seven policies and both outcomes. Adaptive's mean error is $20.36\pm1.44\%$ versus $21.36\pm1.94\%$ for Fixed 50:50, a paired difference of $-1.006$ percentage points (nominal $p=0.0142$, six-comparison BH $q=0.0196$). Mean Top-80 hits are $74.68\pm1.79$ versus $72.08\pm2.16$. Hazard gives $76.14\pm1.93$ hits but higher mean error, $21.77\pm2.30\%$. All uncertainties are sample s.d. over ten within-seed regime averages; Top-80 comparisons are descriptive. Classification and functional-priority benefits are therefore separate. In the four-uncovered-block regime, actual uncovered query shares are 100\% for Adaptive and 84.58\% for Fixed 50:50; objective weights do not specify query proportions.
+
+Regret in the summary below is computed by first averaging each policy within each support regime across seeds, subtracting the best policy's mean in that regime, and then taking the largest of those five excesses. It is not the mean of each seed's worst-case regret. Adaptive's value under this estimand is approximately 0.24 percentage points.
+
+At the same 300 initial labels and 48 queries, the Fixed-minus-Adaptive error differences are 3.429, 1.669, 0.137, $-0.240$ and 0.034 percentage points across the five regimes in the stated order. The overall advantage is therefore concentrated in the two conditions with the most uncovered blocks. These regime-specific effects are descriptive; the overall paired test averages all five regimes within each seed.
+\input{sections/tables/his_audit.tex}
+\input{sections/tables/his_rotated.tex}
+
+\subsection{Measured-landscape replay under designed support priors}
+The measured-landscape replay contains 600 policy evaluations: four proteins (avGFP, AAV2, GB1 and HIS7), five seeds, five designed initial-support priors and six policies. Measured sequences and assay labels supply the biological landscape; the support priors and cell partitions define a controlled computational benchmark.
+
+Sequences are restricted to the stated mutation range and at most 2,600 records per constructed cell. HIS7 cells follow residue segments; avGFP and AAV cells use mutation-position partitions; GB1 uses the configured first-mutant amino-acid grouping. These prescribed computational strata define the benchmark's support units. Seventy percent of each cell supplies the prior/candidate pool, and up to 400 remaining records per cell supply testing. Pool labels identify a relatively balanced cell during offline construction of the initial prior. During selection, policies receive the revealed prior labels and unlabelled candidate features.
+
+Initial totals differ across the five conditions: 120, 180, 64, 325 and 900 labels. These conditions vary both the amount and distribution of initial support. They assess performance under alternative support priors; the rotated HIS7 experiment above isolates allocation at equal initial budget. Each condition is a separate task in which every policy queries 48 labels and the updated model is evaluated on a fixed test set.
+
+The gate uses $n_*=14$, $\Lambda_{\rm crit}=2.8$ and exponent three. In R0 and R1 at least one cell remains empty, making $g=0$. In R2 every cell has labels, yet mean $g$ is only 0.128 for avGFP, 0.097 for AAV2, 0.354 for GB1 and 0.116 for HIS7 (Table~\ref{tab:s32}). These intermediate gate values retain a substantial coverage contribution. Coverage in this replay uses the same facility selector with a very large gate threshold, so Adaptive and Coverage agree when the gate is zero.
+
+Table~\ref{tab:s31} gives every strategy's mean post-update error and Top-80 functional hits. HIS7 gives Adaptive the best mean error. On GB1 it is intermediate, and avGFP/AAV2 do not show a uniform advantage. Top-80 functional hits assess offline prioritization using the measured binary assay labels.
+\input{sections/tables/natural_four.tex}
+\input{sections/tables/natural_gate.tex}
+
+\subsection{Component tests and a frozen simplified gate}
+The complete index defined above combines minimum labelled support with the heterogeneity ratio of cell mean boundary weights. We compared it with a support-only index $\widehat\Lambda_{\rm sup}=\min_c n_{c,0}/n_*$, using the same cubic gate and $\Lambda_{\rm crit}=5$, and a binary empty-cell gate that is zero if any cell is unsupported and one otherwise. All three use the same facility and cell-coverage objective. Boundary proximity still weights the shear branch of the support-only selector; removing the heterogeneity multiplier does not remove that candidate-ranking information. A fixed gate of 0.5 isolates the value of support adaptation. When HIS7 support is uniform, each cell has 60 labels, so $\widehat\Lambda_{\rm sup}=60/12=5$ and its gate is exactly 0.5; the support-only and fixed policies then select identically.
+
+TypiClust follows the published cluster-coverage and typicality query strategy\cite{sref_hacohen}, using the identical acquisition features supplied to the other methods. Existing labelled and unlabelled candidates are clustered together. The implementation caps the number of clusters at 500, uses MiniBatchKMeans above 50 clusters, prioritizes clusters with fewer labelled members and then larger size, and queries the most typical available point within that cluster. Typicality is the inverse mean squared distance to up to 20 nearest unqueried neighbours, limited to half the remaining cluster. The reference implementation, source commit and licence are included. The adaptation uses CPU distances in place of Faiss GPU distances, deterministic tie handling and exhausted-cluster skips; its small-cluster fallback is unused in these runs. All policies use the same acquisition representation, so the comparison concerns querying strategy with representation held fixed.
+
+The component set uses RF seeds 301--305 and HIS7 seeds 31, 37, 41, 43, 47, 53, 59, 61, 67 and 71. After these results, the support-only rule was fixed as the sole simplification candidate, with no hyperparameter changes. The second set uses RF seeds 331--335 and HIS7 seeds 73, 79, 83, 89, 97, 101, 103, 107, 109 and 113; each HIS7 set contains each of five support rotations twice. Every RF seed evaluates all five support levels and four query budgets. Every HIS7 seed evaluates all five fixed-count support regimes. All five policies are retrained together in each set, and paired comparisons use only results from that matched execution. Tables~\ref{tab:s37}--\ref{tab:s39} report every policy, primary contrast and support-stratified effect. Source Data retains input identities, selected indices and allocation statistics.
+
+In RF, the support-only gate reduces error relative to the full index in both sets, with improvements of 0.254 and 0.297 percentage points. Its fresh-seed improvement is 4.424 points over the fixed mixture and 2.141 points over shared-representation TypiClust. All four fresh-seed contrasts have local BH $q\le0.000991$. The minimum-support term is sufficient to retain the RF benefit; the tested heterogeneity multiplier does not improve it.
+
+The matched component study and the fixed-total comparisons below answer different allocation questions. The fixed-mixture comparator in the component study retains actual local counts in its occupancy reward. The total-count comparators below replace those counts with global or uniform assumptions. Tables~\ref{tab:s37}--\ref{tab:s39} report all component-study results, separating classification error, functional hits and allocation. Both seed sets use the same measured assay.
+
+\subsection{Fixed initial totals and measured local support}
+The RF fixed-total comparison holds 192 initial station labels constant across the distributions $(0,24)$, $(4,20)$, $(8,16)$ and $(12,12)$, with eight stations in each group. Five seeds evaluate query budgets 32, 64, 128 and 256. Error is averaged across the four budgets within each seed before paired inference. The total-count policy assigns 12 prior labels to every station and uses $\widehat\Lambda=12/3=4$, hence $g=64/(64+125)=0.3386$. The local-support policy uses actual station counts in both the occupancy reward and the support-only gate. Table~\ref{tab:s45}a reports all four regimes and their paired intervals; \ref{sec:s10} relates the error contrasts to query composition. At uniform support the two objectives, selected examples and refits coincide.
+
+The fixed-total HIS7 experiment uses all 13,000 variants in the filtered five-block cache. Each seed draws 350 test and 350 candidate variants per block; the remaining 1,900 per block supply the initial labelled sets. For each of ten seeds 73, 79, 83, 89, 97, 101, 103, 107, 109 and 113, all five cyclic rotations of each support allocation are evaluated. Initial totals are 300 (150 functional, 150 non-functional) or 500 (250 of each). At 300 labels, the allocations are $(300,0,0,0,0)$, $(150,150,0,0,0)$, $(100,100,100,0,0)$, $(108,76,74,30,12)$ and $(60,60,60,60,60)$. At 500 labels they are $(500,0,0,0,0)$, $(250,250,0,0,0)$, $(168,166,166,0,0)$, $(160,130,110,70,30)$ and $(100,100,100,100,100)$. Initial, candidate and test identities remain disjoint within each evaluation.
+
+Four selectors share these inputs, query 48 variants and refit the same classifier for 28 epochs. Total-count (pooled) treats candidates as one cell. Total-count (uniform prior) retains known blocks but substitutes their mean initial count in the occupancy reward. Both use the support-only gate evaluated at the mean count: $g=0.5$ at 300 labels and approximately 0.822 at 500. Local support uses actual known-block counts in both terms. The fourth policy clusters block-conditioned features as described below. The 2,000 policy records comprise two totals, five allocations, ten seeds, five rotations and four policies. The statistical unit is ten paired seed means, each averaging all rotations.
+
+Table~\ref{tab:s46} reports all policies, allocations and seed intervals. The results in \ref{sec:s10} compare the benefit of the initial labels with the benefit of the next acquired batch. Known-block local and uniform-prior objectives coincide under uniform allocation, where the implementation reuses their selection and refit. The clustering policy can produce different partitions and selections under the same allocation and is evaluated separately.
+
+\subsection{Clustering representations and effective support counts}
+RF context-inclusive clustering uses all 66 inputs: 48 waveform features, 16 station-context coordinates and two operating coordinates. The station-context-masked alternative removes coordinates 48--63 from partition and gate construction, leaving 50 dimensions. The downstream RF predictor still receives the full 66-dimensional input. This test removes explicit station indicators from partition construction while preserving waveform and operating coordinates and holding the predictor input fixed. Table~\ref{tab:s45}b reports both alternatives and their matched policy comparisons.
+
+HIS7 encodes each measured sequence by binary substitution indicators and 15 block-conditioned descriptors. For each of the five known blocks, three descriptor slots sum mutation count, absolute hydrophobicity change (divided by 9) and absolute normalized volume change. Let $e_{ij}$ denote descriptor $j$ for sequence $i$. The corresponding predictor inputs are
+\[
+x_{{\rm block},ij}=\frac{0.5e_{ij}}{\operatorname{sd}_{N}(e_{\cdot j})+0.15},\qquad N=13{,}000,
+\]
+where the standard deviation uses divisor $N$; the descriptors are scaled without subtracting their means. This scaling is computed once from the unlabelled features of all retained variants before the initial/candidate/test splits. It is therefore transductive preprocessing: it includes the unlabelled features later assigned to testing, while functional labels play no role in estimating the scaling. All policies share this transformation and the substitution vocabulary.
+
+Block-feature clustering then uses five clusters in $z=[1.5x_{\rm block},0.25h]$, where $h$ is the hidden representation fitted using the initial labelled set. Block identity is encoded in the descriptor layout. Candidate clustering uses $k$-means++ with 80 iterations and seed $13s+r$, for model seed $s$ and rotation $r$. Each initial observation is assigned to its nearest candidate centroid but counted as support only when its distance is at most 1.25 times that cluster's 95th-percentile candidate radius (plus $10^{-6}$). These effective counts enter the occupancy reward and gate. The experiment tests how clustering this specified representation can guide support-sensitive selection.
+
+\subsection{Alarm-triggered RF repair}
+The progressive RF replay supplies a complementary deployment test of warning followed by repair. A pooled scalar OT-PHCM threshold is calibrated from five calm windows, then triggers one 96-query acquisition and refit on a 20-window stream with initial $(0,24)$ station support. All policies use the same seed-specific drift path, and the no-repair path defines the 20\% event threshold and alarm lead. Table~\ref{tab:s45}c reports all policy outcomes.
+
+Mission error averages windows 6--20 (array indices 5--19). Comparisons use five paired seed-specific paths. The same-trigger comparisons evaluate acquisition policies; the reactive-trigger comparison holds acquisition fixed and evaluates warning timing. \ref{sec:s10} reports their effect sizes and intervals, together with individual alarm leads and residual threshold crossings.
+
+

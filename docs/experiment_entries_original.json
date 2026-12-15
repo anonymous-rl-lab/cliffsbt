@@ -1,0 +1,504 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "original_round10_training",
+      "script": "experiments/original/run_round10.py",
+      "command": "python experiments/original/run_round10.py --run",
+      "check_command": "python experiments/original/run_round10.py --check",
+      "paper_assets": [
+        "Figure 5a,b",
+        "Supplementary Note 7"
+      ],
+      "required_inputs": [
+        {
+          "path": "experiments/original/rf/configs/formal_round10_training_intervention_v1.json",
+          "bundled": true
+        },
+        {
+          "path": "vendor/torchsig_source_runtime/",
+          "bundled": true
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "not applicable / not run",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "48f4c03203f6c5e7c45991e3f355256aebda0fc4b96840d3233434f62d725ef9",
+      "source_files": [
+        {
+          "path": "experiments/original/rf/src/run_round10_training_intervention.py",
+          "source": "original_repro/experiments/torchsig/src/run_round10_training_intervention.py",
+          "source_sha256": "48f4c03203f6c5e7c45991e3f355256aebda0fc4b96840d3233434f62d725ef9",
+          "packaged_sha256": "fe6f1372aee3c4562459456d932b48cc6f0ddb11bd41788f7c51ce1cab6c81e5"
+        },
+        {
+          "path": "experiments/original/rf/configs/formal_round10_training_intervention_v1.json",
+          "source": "original_repro/experiments/torchsig/configs/formal_round10_training_intervention_v1.json",
+          "source_sha256": "1232b7bfbd5d06a02da63aeebb2a52b5dff8460b9f8dff185ec17e5239a13cf7",
+          "packaged_sha256": "1232b7bfbd5d06a02da63aeebb2a52b5dff8460b9f8dff185ec17e5239a13cf7"
+        }
+      ],
+      "packaged_script_sha256": "cf0f88591768dd7389daa8df1c2a6f67992a892669c3cd5a342e35619e15f643",
+      "limitations": "Generates local waveforms and fits the historical ExtraTrees arms. Full training was not rerun; original calibration/endpoint outputs are separate stored evidence.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_round10_effects",
+      "script": "experiments/original/run_round10_summary.py",
+      "command": "python experiments/original/run_round10_summary.py",
+      "check_command": "python experiments/original/run_round10_summary.py --check",
+      "paper_assets": [
+        "Figure 5a,b",
+        "Supplementary Note 7"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/original/torchsig_round10_trajectory_summary.csv",
+          "bundled": true,
+          "sha256": "2095864a8191b8a0672e8183fc87e34071caab2844790210f2144d1f0c89e18b"
+        }
+      ],
+      "supports_check": true,
+      "scope": "results",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "48f4c03203f6c5e7c45991e3f355256aebda0fc4b96840d3233434f62d725ef9",
+      "source_files": [
+        {
+          "path": "experiments/original/rf/src/run_round10_training_intervention.py",
+          "source": "original_repro/experiments/torchsig/src/run_round10_training_intervention.py",
+          "source_sha256": "48f4c03203f6c5e7c45991e3f355256aebda0fc4b96840d3233434f62d725ef9",
+          "packaged_sha256": "fe6f1372aee3c4562459456d932b48cc6f0ddb11bd41788f7c51ce1cab6c81e5"
+        }
+      ],
+      "packaged_script_sha256": "443168e72b549dbe0c6ffeeb06b708c30aceb1e054a289780a528cf7aec725b1",
+      "limitations": "Reconstructs paired gain decomposition from stored endpoints, not fresh trajectory predictions.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cure_warning",
+      "script": "experiments/original/run_cure_warning.py",
+      "command": "python experiments/original/run_cure_warning.py",
+      "check_command": "python experiments/original/run_cure_warning.py --check",
+      "paper_assets": [
+        "Figure 3d",
+        "Extended Data Table 2a",
+        "Supplementary Notes 5\u20136"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/cached/original/cure/reconstructed_paths.json.gz",
+          "bundled": true
+        },
+        {
+          "path": "data/cached/original/cure/fitted_scores.json.gz",
+          "bundled": true
+        },
+        {
+          "path": "experiments/original/cure/config/hybrid25_warning_model_frozen.json",
+          "bundled": true
+        }
+      ],
+      "supports_check": true,
+      "scope": "cache",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "0ad6cf0e74aa7067c22069219fcacd770bb3757bbb9bff89924fc855990d38cb",
+      "source_files": [
+        {
+          "path": "experiments/original/cure/config/hybrid25_warning_model_frozen.json",
+          "source": "original_repro/experiments/cure_or/config/hybrid25_warning_model_frozen.json",
+          "source_sha256": "0ad6cf0e74aa7067c22069219fcacd770bb3757bbb9bff89924fc855990d38cb",
+          "packaged_sha256": "0ad6cf0e74aa7067c22069219fcacd770bb3757bbb9bff89924fc855990d38cb"
+        },
+        {
+          "path": "experiments/original/cure/src/nested_readouts.py",
+          "source": "original_repro/reproduce/diagnostics/build_v6_diagnostics.py",
+          "source_sha256": "36a050967415522f1b1c442c71359d4494523c987f868c265ffd791b6573c13d",
+          "packaged_sha256": "a697c2c0c57968b3599dfff24b85105809efc7c80c3b5f180707702b68743616"
+        },
+        {
+          "path": "data/cached/original/cure/reconstructed_paths.json.gz",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/cure_branch/reconstructed_paths.pkl",
+          "source_sha256": "afc5dd4a8d49dbbbdfd0341f2d2f1b6a20e0b591d2eb3583d1ce38029b34cae6",
+          "packaged_sha256": "a34be4236cd69866c6838b27baef291912a15d2394e4f02eb723042635030b0e"
+        },
+        {
+          "path": "data/cached/original/cure/fitted_scores.json.gz",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/cure_branch/fitted_scores.pkl",
+          "source_sha256": "46618c3c9a4819e81081747df48c13f66e35d7898ec0786da653d37f56533664",
+          "packaged_sha256": "11ff1619ee6290390136aa5604ba2fd852da52475ce79be00c27e76206e3b472"
+        }
+      ],
+      "packaged_script_sha256": "f83e7f26b3f9e2e0567fb2ab804f7504a00e684fa0c9de87f632e74a0ef84a7d",
+      "limitations": "Default recomputes thresholds and registered warning scores from stored telemetry; --refit-readouts optionally fits only the original small logistic readouts. Raw images, backbone features and original commitment files are absent; this is post hoc replay, not new confirmation.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cure_repair_results",
+      "script": "experiments/original/run_cure_repair_summary.py",
+      "command": "python experiments/original/run_cure_repair_summary.py",
+      "check_command": "python experiments/original/run_cure_repair_summary.py --check",
+      "paper_assets": [
+        "Supplementary Note 6 (gated repair)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/original/cure_or_seed_level_results.csv",
+          "bundled": true,
+          "sha256": "a29c4aa391537aa3017b35ab8ad4b8a1c50af0f436dc07c3ef63d39f4954cb67"
+        }
+      ],
+      "supports_check": true,
+      "scope": "results",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "6b86e9a3123b4f1c6cc2fe29a988893170dfb6ca1817bcb3470080c3675700e6",
+      "source_files": [
+        {
+          "path": "experiments/original/cure/config/repair_protocol.json",
+          "source": "original_repro/experiments/cure_or/config/repair_protocol.json",
+          "source_sha256": "6b86e9a3123b4f1c6cc2fe29a988893170dfb6ca1817bcb3470080c3675700e6",
+          "packaged_sha256": "6b86e9a3123b4f1c6cc2fe29a988893170dfb6ca1817bcb3470080c3675700e6"
+        }
+      ],
+      "packaged_script_sha256": "2276e2d79979530957c1d041e8f685f8f3916a3df0d564c108954eb48da902a4",
+      "limitations": "Stored head-level risk effects only. Missing features.npz and blind_predictions.npz prevent rebuilding original updated heads, checking per-path gate decisions, or independently recomputing removed-cliff counts.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cifar_identity",
+      "script": "experiments/original/run_cifar_identity.py",
+      "command": "python experiments/original/run_cifar_identity.py",
+      "check_command": "python experiments/original/run_cifar_identity.py --check",
+      "paper_assets": [
+        "Supplementary Note 5 (identity-history readout)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/cached/original/cifar_identity/predictions_seed{31,47,61}.npz",
+          "bundled": true
+        },
+        {
+          "path": "paired_outputs.npz",
+          "bundled": false,
+          "required_for": "optional --paired-outputs full diagnostic-readout refit"
+        }
+      ],
+      "supports_check": true,
+      "scope": "cache",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "25dcabc75db77ab50ebd8a34cb14c8988106a25bc9a6414987edc92a8bc2303d",
+      "source_files": [
+        {
+          "path": "data/cached/original/cifar_identity/predictions_seed31.npz",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/identity_branch/predictions_seed31.npz",
+          "source_sha256": "25dcabc75db77ab50ebd8a34cb14c8988106a25bc9a6414987edc92a8bc2303d",
+          "packaged_sha256": "25dcabc75db77ab50ebd8a34cb14c8988106a25bc9a6414987edc92a8bc2303d"
+        },
+        {
+          "path": "data/cached/original/cifar_identity/predictions_seed47.npz",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/identity_branch/predictions_seed47.npz",
+          "source_sha256": "b47f0bde6e7f0136956bc20b9b4cd30a03e391c048ba7951d5df10b9abcb5a3c",
+          "packaged_sha256": "b47f0bde6e7f0136956bc20b9b4cd30a03e391c048ba7951d5df10b9abcb5a3c"
+        },
+        {
+          "path": "data/cached/original/cifar_identity/predictions_seed61.npz",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/identity_branch/predictions_seed61.npz",
+          "source_sha256": "242315b3a9285d7f7df0f0f46f7a63b11f883ded20cfff9a3def9cc17484bad0",
+          "packaged_sha256": "242315b3a9285d7f7df0f0f46f7a63b11f883ded20cfff9a3def9cc17484bad0"
+        },
+        {
+          "path": "experiments/original/cifar/src/identity_readouts.py",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/identity_branch/analyze.py",
+          "source_sha256": "5d78dc30cf46000399af3717faf523f64f604580ffcda45118bd3356361485d7",
+          "packaged_sha256": "2091ae4f13668e10e5c55ec3b5cc754e52b106141e9d9e61221032efcae99916"
+        }
+      ],
+      "packaged_script_sha256": "f19b4db89fe8fcc8efcc270c8bd00a81d6e15a331894096e56fed00df99829c1",
+      "limitations": "Bundled NPZs are OOF readout predictions, not raw paired logits. Supplying original/fresh paired_outputs enables the unchanged diagnostic refit; that mode was not run during packaging.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cifar_coupling",
+      "script": "experiments/original/run_cifar_coupling.py",
+      "command": "python experiments/original/run_cifar_coupling.py",
+      "check_command": "python experiments/original/run_cifar_coupling.py --check",
+      "paper_assets": [
+        "Supplementary Note 5 (identity re-pairing)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/cached/original/cifar_coupling/all_null_metrics.npz",
+          "bundled": true
+        },
+        {
+          "path": "paired_outputs.npz",
+          "bundled": false,
+          "required_for": "optional --paired-outputs fresh 200-draw identity permutation replay"
+        }
+      ],
+      "supports_check": true,
+      "scope": "cache",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "ce2d1f4568776d3721dbc84677c7d45d87b6fa2d15038d895f6afd1bddbeee25",
+      "source_files": [
+        {
+          "path": "data/cached/original/cifar_coupling/all_null_metrics.npz",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/structure_branch/all_null_metrics.npz",
+          "source_sha256": "ce2d1f4568776d3721dbc84677c7d45d87b6fa2d15038d895f6afd1bddbeee25",
+          "packaged_sha256": "ce2d1f4568776d3721dbc84677c7d45d87b6fa2d15038d895f6afd1bddbeee25"
+        },
+        {
+          "path": "experiments/original/cifar/src/structure_repairing.py",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/structure_branch/run_structure_a.py",
+          "source_sha256": "81a797cf06ec0c137a14d0ecbf7833ec232d87b0fe6d8df16543a57680d4b39d",
+          "packaged_sha256": "47e61823afd891c5b3473d1235dd1b29622811275d6e4826a5bf46b0f598df7d"
+        }
+      ],
+      "packaged_script_sha256": "3d44a7a9465407ee691e564f51f193bbd4d5812b6ee643bf7841883f092a9f73",
+      "limitations": "Default recomputes summaries from 200 stored null draws. No new permutations or trained models are created.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cifar_forecast",
+      "script": "experiments/original/run_cifar_forecast.py",
+      "command": "python experiments/original/run_cifar_forecast.py",
+      "check_command": "python experiments/original/run_cifar_forecast.py --check",
+      "paper_assets": [
+        "Supplementary Note 5 (future-risk forecast)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/cached/original/cifar_forecast/predictions.csv",
+          "bundled": true
+        },
+        {
+          "path": "paired_outputs.npz",
+          "bundled": false,
+          "required_for": "optional --paired-outputs feature reconstruction and ridge refit"
+        }
+      ],
+      "supports_check": true,
+      "scope": "cache",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "8fd3845303f1a1d22c7cd3890b7e5ef50cab8d13e91bd2ddb2e3386ac08f22dc",
+      "source_files": [
+        {
+          "path": "data/cached/original/cifar_forecast/features.csv",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/forecast_branch/features.csv",
+          "source_sha256": "8fd3845303f1a1d22c7cd3890b7e5ef50cab8d13e91bd2ddb2e3386ac08f22dc",
+          "packaged_sha256": "8fd3845303f1a1d22c7cd3890b7e5ef50cab8d13e91bd2ddb2e3386ac08f22dc"
+        },
+        {
+          "path": "data/cached/original/cifar_forecast/predictions.csv",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/forecast_branch/predictions.csv",
+          "source_sha256": "9a0423e972cd8f649b8010508a92b0f676f5e11b7864c6bbe8a11226f7ed0180",
+          "packaged_sha256": "9a0423e972cd8f649b8010508a92b0f676f5e11b7864c6bbe8a11226f7ed0180"
+        },
+        {
+          "path": "experiments/original/cifar/src/forecast_readouts.py",
+          "source": "original_v13/audit_addendum.zip!Cliff_v10_audit_addendum/cliff_analysis/forecast_branch/analyze_forecast.py",
+          "source_sha256": "0ca5507ed4c934dcf80c37054d0b7157bb07af19bfe4536f309b9bbb784803ee",
+          "packaged_sha256": "ed4ce362302a9e6dd2862c7edd3a66280d3f78391aa6344fdd4c023bf8a16f1d"
+        }
+      ],
+      "packaged_script_sha256": "20551291f35f5d35c596b586cc92e58659e2ebbd9e5c94d88effdb2f2b957a7c",
+      "limitations": "Default recomputes errors from existing cross-validated readout predictions. Full readout reconstruction requires paired outputs and was not run during packaging.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_temporal_order",
+      "script": "experiments/original/run_temporal_order.py",
+      "command": "python experiments/original/run_temporal_order.py",
+      "check_command": "python experiments/original/run_temporal_order.py --check",
+      "paper_assets": [
+        "Supplementary Note 5 (fixed-terminal order)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/original/torchsig_temporal_order_pairs.csv",
+          "bundled": true,
+          "sha256": "8f4139631a3dbd16e3cc01701c669a9557dd9d3647d27536ef072f22a7692afb"
+        },
+        {
+          "path": "sealed_all_time_risk_coordinates.csv or sealed_online_predictions.csv; trajectory_outcomes.csv; pretarget_formal_early_warning_gate.json",
+          "bundled": false,
+          "required_for": "optional --telemetry-dir replay"
+        }
+      ],
+      "supports_check": true,
+      "scope": "results",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "passed",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "74ed7655f0e8c342b680e89642caaaf78114424e8fac7f343dbd24bcda6f329e",
+      "source_files": [
+        {
+          "path": "experiments/original/rf/src/probe_precursor_order_knockout.py",
+          "source": "original_repro/experiments/torchsig/src/probe_precursor_order_knockout.py",
+          "source_sha256": "74ed7655f0e8c342b680e89642caaaf78114424e8fac7f343dbd24bcda6f329e",
+          "packaged_sha256": "33393ec297deb6a71defa53f25b3cdcf02423b3b8518a1f07f7e6275d7fd58da"
+        },
+        {
+          "path": "experiments/original/rf/configs/precursor_order_knockout_probe.json",
+          "source": "original_repro/experiments/torchsig/configs/precursor_order_knockout_probe.json",
+          "source_sha256": "82aafa886f18f9d3ecd5da0e5d7ce1bc4f7f51d7afeaff0fad5d5129b293b0b8",
+          "packaged_sha256": "82aafa886f18f9d3ecd5da0e5d7ce1bc4f7f51d7afeaff0fad5d5129b293b0b8"
+        }
+      ],
+      "packaged_script_sha256": "3cab382922ae9b558c79c9186f89395258214fa7a81a22f0d915993c86d13c24",
+      "limitations": "Default aggregates 120 stored event-pair rows, not 28,800 newly run permutations. The original sealed source telemetry was not recovered.",
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cifar_training",
+      "script": "experiments/original/run_cifar_pipeline.py",
+      "command": "python experiments/original/run_cifar_pipeline.py --stage train --run --out outputs/experiments/original/cifar_training",
+      "check_command": "python experiments/original/run_cifar_pipeline.py --stage train --out outputs/experiments/original/cifar_training --check",
+      "paper_assets": [
+        "Supplementary Note 5 (producer of the paired CIFAR diagnostic inputs)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/external/cifar/cifar-10-batches-py/",
+          "bundled": false,
+          "description": "Official local CIFAR-10 Python batches"
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "not applicable / not run",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "ce0ea41a0722d79553b0702beed17aeca13410780fb76a2c15a9987473925825",
+      "source_files": [
+        {
+          "path": "experiments/original/cifar/src/run_cifar10_paired_smoke.py",
+          "source": "original_repro/experiments/cifar10c/src/run_cifar10_paired_smoke.py",
+          "source_sha256": "ce0ea41a0722d79553b0702beed17aeca13410780fb76a2c15a9987473925825",
+          "packaged_sha256": "ce0ea41a0722d79553b0702beed17aeca13410780fb76a2c15a9987473925825"
+        },
+        {
+          "path": "experiments/original/cifar/src/run_cifar10_multiseed_pilot.py",
+          "source": "original_repro/experiments/cifar10c/src/run_cifar10_multiseed_pilot.py",
+          "source_sha256": "5122283c6f0252a28a6dcace4e63870b8b48a75f5fc2d35274000b0c2dd04ef7",
+          "packaged_sha256": "5122283c6f0252a28a6dcace4e63870b8b48a75f5fc2d35274000b0c2dd04ef7"
+        }
+      ],
+      "packaged_script_sha256": "166b9135833a82c1326e82816091e1654dc1469ab7fb2474e2cb7e126a8de945",
+      "limitations": "Trains three original small CNNs from local data using source defaults; produces checkpoints. No download. Full training and exact historical output matching were not tested.",
+      "default_arguments": [
+        "--stage",
+        "train"
+      ],
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    },
+    {
+      "id": "original_cifar_evaluation",
+      "script": "experiments/original/run_cifar_pipeline.py",
+      "command": "python experiments/original/run_cifar_pipeline.py --stage evaluate --run --data-root data/external/cifar/CIFAR-10-C --out outputs/experiments/original/cifar_evaluation",
+      "check_command": "python experiments/original/run_cifar_pipeline.py --stage evaluate --data-root data/external/cifar/CIFAR-10-C --out outputs/experiments/original/cifar_evaluation --check",
+      "paper_assets": [
+        "Supplementary Note 5 (producer of raw paired outputs)"
+      ],
+      "required_inputs": [
+        {
+          "path": "data/external/cifar/CIFAR-10-C/",
+          "bundled": false
+        },
+        {
+          "path": "data/external/CIFAR-10-C.tar",
+          "bundled": false
+        },
+        {
+          "path": "outputs/experiments/original/cifar_training/model_seed{31,47,61}.pt",
+          "bundled": false
+        }
+      ],
+      "supports_check": true,
+      "scope": "training",
+      "validation": {
+        "help_and_check": "passed without training or download",
+        "syntax": "compiled successfully",
+        "cached_numerical_replay": "not applicable / not run",
+        "full_model_training": "not run",
+        "scope_note": "Current checks apply only to this integration; historical experiment gate counts are not reused as package validation."
+      },
+      "source_sha256": "ce0ea41a0722d79553b0702beed17aeca13410780fb76a2c15a9987473925825",
+      "source_files": [
+        {
+          "path": "experiments/original/cifar/src/run_cifar10_paired_smoke.py",
+          "source": "original_repro/experiments/cifar10c/src/run_cifar10_paired_smoke.py",
+          "source_sha256": "ce0ea41a0722d79553b0702beed17aeca13410780fb76a2c15a9987473925825",
+          "packaged_sha256": "ce0ea41a0722d79553b0702beed17aeca13410780fb76a2c15a9987473925825"
+        },
+        {
+          "path": "experiments/original/cifar/src/run_cifar10c_official.py",
+          "source": "original_repro/experiments/cifar10c/src/run_cifar10c_official.py",
+          "source_sha256": "48cbb45de6543111e93008a9bd66850f8c091fa762a80d20caddac3a9a978bc6",
+          "packaged_sha256": "48cbb45de6543111e93008a9bd66850f8c091fa762a80d20caddac3a9a978bc6"
+        }
+      ],
+      "packaged_script_sha256": "166b9135833a82c1326e82816091e1654dc1469ab7fb2474e2cb7e126a8de945",
+      "limitations": "Evaluates supplied checkpoints against official local CIFAR-10/C data and archive checksum; writes paired_outputs.npz. It does not train new models itself. Not run during packaging.",
+      "default_arguments": [
+        "--stage",
+        "evaluate"
+      ],
+      "integration_path_note": "Repository wrapper defaults use data/external and outputs/experiments/original; original model and analysis algorithms are unchanged."
+    }
+  ],
+  "source_provenance": "experiments/original/provenance.json",
+  "validation_logs": [
+    "experiments/original/validation_entrypoints.json",
+    "experiments/original/validation_cached_replays.json"
+  ]
+}

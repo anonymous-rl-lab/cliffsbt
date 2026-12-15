@@ -1,0 +1,10 @@
+{
+  "readout_replay_max_abs_rmse_difference": 8.326672684688674e-17,
+  "cohort_predictions": 5830,
+  "task_denominator_rows": 40,
+  "local_tests": 32,
+  "tests_per_task": 8,
+  "n_seed_pairs": 5,
+  "all_base_prediction_inputs_verified": true,
+  "note": "Sequence exposures can repeat across tasks and seeds; these are not independent variant counts."
+}

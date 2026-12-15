@@ -1,0 +1,11 @@
+{
+  "Fig1": [
+    "data/v5/foundational_vision_resnet18_cifar10_shell.csv",
+    "data/v5/waveform_2x2_log_variance_decomposition.csv",
+    "data/v5/foundational_waveform_natural_recipes.csv"
+  ],
+  "Fig6": [
+    "data/v13/support/his7_two_empty_net_gain_summary.csv",
+    "data/v14/his7_factorial/policy_summary.csv"
+  ]
+}

@@ -1,0 +1,137 @@
+[
+  {
+    "script": "scripts/rebuild_figures.py",
+    "repository_sha256": "e8d8d7cf08a11ee73df93135a086d0d34e4fa395c20bb6661a9621862224ff2c",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/rebuild_si_tables.py",
+    "repository_sha256": "acf07d8f57e93663591126d92592fd1ac77e5da6bd1cdda36cd7441219e8e7ef",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v11_statistics.py",
+    "repository_sha256": "65a97205674f9343648f7b65108f6c0718496e3bdba9e9a63468bc3f6cd2cdd5",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v12_statistics.py",
+    "repository_sha256": "6c8eb9bde66cd0367ad4de6729baa4fd7b6788d83c5a642aa7cd3e053093c5ac",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v13_geometry_arrival.py",
+    "repository_sha256": "11ba0845318e82af677ce64d8b1a7737760fa31a0bc4e8bfd563e3fe4f918f1f",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v13_warning.py",
+    "repository_sha256": "411fa045c5eb62df6f03b7cd4a529d22ac6cfd10473bcc0b934518978fda8e9a",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v13_support.py",
+    "repository_sha256": "d4637855d76f4e6d517479d8a9764e3980536e61a483154a46bafa530863a757",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/v13_publication_extension.py",
+    "repository_sha256": "5f809781de9f618830e728b81b1675259bd36bac904297198b0dca914a706f75",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/build_v10_figures_and_tables.py",
+    "repository_sha256": "2681581e5317b31e70328a6bc82cce8b09601c351ffe6b0dc820cb0584a253ec",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/finalize_publication_indices.py",
+    "repository_sha256": "7ae1ae0a3788d96a2f85636e3859c754103fc60dbcb1d931c470c1e4da78ad56",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v14_his7_factorial.py",
+    "repository_sha256": "27a69701dcfd6d0fb11973e4d1c7f68cf828109a8f831e0aae24b2984d6b498e",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/build_v14_figures.py",
+    "repository_sha256": "f3c6ec5fe332a04dda750e75cf952ecb34ea9812344f57e312237584b04687bc",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/build_v14_table47.py",
+    "repository_sha256": "ad2d1e298623f29c1a49aefdf16cd4921dcba0c549c69e75b2c344b648b47895",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/format_v14_tables.py",
+    "repository_sha256": "0600e35b50eaf8a01a14a2b4b907654ed9bd262e2b44a20b85b9c06f3908e88c",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v15_component_sensitivity.py",
+    "repository_sha256": "3fac407983c01ec1d671dad172ac41299c746ab366dcff7f2de2176f9b473bd4",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/derive_v15_matched_formation.py",
+    "repository_sha256": "7421cd07cc05394d2a4c4f136ad0187e1e0c90e24d974138657d32028cd2c067",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/build_v15_formation_displays.py",
+    "repository_sha256": "ea6b2fb69e06de7cb447c324c4194c4240d5f719be232f9cdd341a26b9c0b148",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/build_v16_figures.py",
+    "repository_sha256": "c6e04dd49a5ca1558fc6492e7292287c7817908492dca83cd46c9acd7e70187f",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/format_v16_flow.py",
+    "repository_sha256": "59dcd709506d133f3b191dbc273ae096134dd5ceb12768a1fe715db8c5d992ab",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/replay_frozen_gamma.py",
+    "repository_sha256": "854c733ca53ff01a2bd65f2392798d4c47129c74744112e3621527d812763d51",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "scripts/v9_publication_extension.py",
+    "repository_sha256": "2b4ded8cd40261eb96d1a5e1819650c246b3db048e240f4fa83ae539d97651ed",
+    "scope": "Publication reconstruction from included records; no model training"
+  },
+  {
+    "script": "examples/check_certificates.py",
+    "repository_sha256": "b4853bc9d6838bbde2bea99098501ed19fb982d6c687b492eda89e064c7c555c",
+    "scope": "Fixed mathematical and implementation checks; no model training"
+  },
+  {
+    "script": "examples/check_selection_objective.py",
+    "repository_sha256": "254890e4cb42fd83acfce6e5301da7e8475d3e847f7a225dae7d037da50ab7d1",
+    "scope": "Fixed mathematical and implementation checks; no model training"
+  },
+  {
+    "script": "scripts/build_his7_mechanism_figure.py",
+    "scope": "Publication reconstruction from included records; no model training",
+    "repository_sha256": "cb3766e6cb97fc63596af08777e777ead0e0405dd6ade15293471c94f9805d9a"
+  },
+  {
+    "script": "scripts/audit_paper_decisions.py",
+    "scope": "Reanalysis of matched empirical records and paired predictions; no model fitting",
+    "repository_sha256": "5468b041dc2e2c55e90badd0d029ed2704e5c7e9c3dcf828f73c1a02d14beee8"
+  },
+  {
+    "script": "scripts/replay_his7_mechanism.py",
+    "scope": "Refits the initial and updated fixed-case yeast classifiers and replays the first-layer interventions in SI 10.6.1",
+    "repository_sha256": "e81cadbd089cbfdd4e2c2183b21be6428651a8f0f58da351894def0116c09f8f"
+  },
+  {
+    "script": "scripts/verify_reproduction.py",
+    "scope": "Checks source integrity, numerical regression outputs and final manuscript display signatures",
+    "repository_sha256": "60881c87255c9a7d7d6bd3a97b1ae974f58a15b9d6244df2a31ecd43988a090b"
+  }
+]

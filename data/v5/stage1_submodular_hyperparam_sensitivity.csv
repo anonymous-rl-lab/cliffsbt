@@ -1,0 +1,10 @@
+configuration,gate_power_p,alpha_void_fac,alpha_shear_fac,n_star,kap0_station_coverage_pct,kap0_shear_station_pct,kap32_zero_gate_shear_station_pct,kap512_deep_shear_station_pct
+"Canonical (p=3, alpha=0.55/0.65, n*=3)",3.0,0.55,0.65,3.0,100.0,25.0,23.44,96.88
+GatePower_p1 (Linear Hill p=1),1.0,0.55,0.65,3.0,100.0,25.0,23.44,96.88
+GatePower_p2 (Quadratic Hill p=2),2.0,0.55,0.65,3.0,100.0,25.0,23.44,96.88
+GatePower_p5 (Sharp Hill p=5),5.0,0.55,0.65,3.0,100.0,25.0,23.44,96.88
+Weights_0.40_0.50,3.0,0.4,0.5,3.0,100.0,25.0,23.44,91.25
+Weights_0.70_0.80,3.0,0.7,0.8,3.0,100.0,25.0,23.44,100.0
+RefScale_nStar_2.0,3.0,0.55,0.65,2.0,100.0,25.0,23.44,96.88
+RefScale_nStar_5.0,3.0,0.55,0.65,5.0,100.0,25.0,23.44,96.88
+Fixed_50_50_Static_Objective_Hybrid (g=0.50),3.0,0.55,0.65,3.0,100.0,59.06,67.5,95.31

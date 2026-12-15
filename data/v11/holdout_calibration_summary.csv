@@ -1,0 +1,13 @@
+calibration,method,mean_youden_J
+control_only,Frozen_route,0.439665445246
+labelled_paths,Frozen_route,0.453049624277
+control_only,Global_branch_variant,0.468124216259
+labelled_paths,Global_branch_variant,0.481142233674
+control_only,Global_PHCM,0.372227738472
+labelled_paths,Global_PHCM,0.376965957125
+control_only,Stratified_PHCM,0.320413550628
+labelled_paths,Stratified_PHCM,0.329784571764
+control_only,Q10,0.368640012346
+labelled_paths,Q10,0.362127005229
+control_only,ATC_NE,0.169050409948
+labelled_paths,ATC_NE,0.198746302824

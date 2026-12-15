@@ -1,0 +1,96 @@
+Evaluating 240 future times; protocol 1ab2e1d829742dc53e329bc484a7cde4a1d8516968bb1f05b7057548276d19b8
+Physical path 20/240 complete; elapsed 35.5s
+Physical path 40/240 complete; elapsed 71.8s
+Physical path 60/240 complete; elapsed 111.5s
+Physical path 80/240 complete; elapsed 150.2s
+Physical path 100/240 complete; elapsed 185.1s
+Physical path 120/240 complete; elapsed 221.8s
+Physical path 140/240 complete; elapsed 257.5s
+Physical path 160/240 complete; elapsed 291.8s
+Physical path 180/240 complete; elapsed 327.3s
+Physical path 200/240 complete; elapsed 362.8s
+Physical path 220/240 complete; elapsed 397.2s
+Physical path 240/240 complete; elapsed 429.6s
+All fixed physical-path outcomes saved.
+ seed cohort  risk_t0  risk_t24  maximum_instantaneous_risk  risk_curve_mae  risk_curve_rmse  actual_t10  censored_t10  predicted_t10  arrival_abs_error_t10  actual_t25  censored_t25  predicted_t25  arrival_abs_error_t25  actual_t50  censored_t50  predicted_t50  arrival_abs_error_t50  actual_width10_50  censored_width10_50  predicted_width10_50  width_abs_prediction_error  actual_relative_width10_50
+ 2401 narrow      0.0  0.764941                    0.764941        0.251211         0.279534    5.933432         False       1.593479               4.339953    9.039599         False       2.801260               6.238339   14.626612         False       5.944282               8.682330           8.693180                False              4.350802                    4.342378                    0.961678
+ 2401  broad      0.0  0.744396                    0.750848        0.233785         0.262110    4.846924         False       0.943117               3.903806    8.822620         False       2.223690               6.598930   13.998304         False       5.740476               8.257828           9.151380                False              4.797359                    4.354021                    1.037263
+ 2402 narrow      0.0  0.734311                    0.743136        0.148100         0.172762    4.615547         False       1.440425               3.175122    6.097611         False       2.547139               3.550472   10.408877         False       5.803804               4.605073           5.793330                False              4.363380                    1.429951                    0.950098
+ 2402  broad      0.0  0.676677                    0.700081        0.179044         0.193357    3.574587         False       0.819483               2.755104    6.329852         False       2.408044               3.921808   10.675857         False       5.525910               5.149948           7.101270                False              4.706426                    2.394844                    1.121870
+ 2403 narrow      0.0  0.656333                    0.656333        0.275660         0.294592    6.389249         False       1.638575               4.750674    8.660337         False       2.952531               5.707806   12.872165         False       5.733644               7.138521           6.482916                False              4.095070                    2.387846                    0.748576
+ 2403  broad      0.0  0.672128                    0.672128        0.267487         0.282891    5.796210         False       1.046701               4.749509    8.067889         False       2.592418               5.475472   12.874563         False       5.188398               7.686164           7.078353                False              4.141698                    2.936655                    0.877349
+ 2404 narrow      0.0  0.758544                    0.758544        0.268047         0.302612    6.775870         False       1.599145               5.176725   10.256811         False       2.819199               7.437612   15.176531         False       5.975407               9.201125           8.400661                False              4.376262                    4.024399                    0.819032
+ 2404  broad      0.0  0.736413                    0.740131        0.256633         0.288339    6.265840         False       0.859412               5.406429   10.069980         False       2.366261               7.703719   14.622688         False       5.266692               9.355996           8.356847                False              4.407280                    3.949567                    0.829877
+ 2405 narrow      0.0  0.779032                    0.779032        0.204543         0.249629    6.709755         False       1.583590               5.126165    9.716561         False       3.086037               6.630524   13.501290         False       6.343248               7.158042           6.791535                False              4.759658                    2.031877                    0.698965
+ 2405  broad      0.0  0.774111                    0.780673        0.217961         0.256908    6.883970         False       0.966949               5.917021    9.673424         False       2.548181               7.125242   14.497465         False       6.357830               8.139635           7.613495                False              5.390881                    2.222614                    0.787053
+{
+  "protocol_sha256": "1ab2e1d829742dc53e329bc484a7cde4a1d8516968bb1f05b7057548276d19b8",
+  "primary_estimand": "Mean across five model seeds of broad minus narrow actual t50-t10 width.",
+  "model_seed_count": 5,
+  "cohort_count": 10,
+  "all_widths_observed": true,
+  "censored_t10": 0,
+  "censored_t25": 0,
+  "censored_t50": 0,
+  "actual_risk_definition": "Weighted instantaneous classification error on the same physical-waveform identities; prediction state is recomputed at every time.",
+  "local_prediction_is_not_an_observed_first_passage_curve": true,
+  "group_means": {
+    "broad": {
+      "risk_t0": 0.0,
+      "risk_t24": 0.7207451051052092,
+      "maximum_instantaneous_risk": 0.7287719832825929,
+      "risk_curve_mae": 0.23098194227895413,
+      "risk_curve_rmse": 0.25672111755477023,
+      "actual_t10": 5.473506157186573,
+      "censored_t10": 0.0,
+      "predicted_t10": 0.9271324697095021,
+      "arrival_abs_error_t10": 4.54637368747707,
+      "actual_t25": 8.592752884246863,
+      "censored_t25": 0.0,
+      "predicted_t25": 2.427718730293953,
+      "arrival_abs_error_t25": 6.165034153952911,
+      "actual_t50": 13.333775298954302,
+      "censored_t50": 0.0,
+      "predicted_t50": 5.615861263554744,
+      "arrival_abs_error_t50": 7.7179140353995574,
+      "actual_width10_50": 7.860269141767729,
+      "censored_width10_50": 0.0,
+      "predicted_width10_50": 4.688728793845241,
+      "width_abs_prediction_error": 3.1715403479224875,
+      "actual_relative_width10_50": 0.9306824165812728
+    },
+    "narrow": {
+      "risk_t0": 0.0,
+      "risk_t24": 0.7386321174660798,
+      "maximum_instantaneous_risk": 0.7403969312617138,
+      "risk_curve_mae": 0.22951199534832423,
+      "risk_curve_rmse": 0.25982565422428355,
+      "actual_t10": 6.084770514375967,
+      "censored_t10": 0.0,
+      "predicted_t10": 1.571042730889228,
+      "arrival_abs_error_t10": 4.513727783486739,
+      "actual_t25": 8.754183615068827,
+      "censored_t25": 0.0,
+      "predicted_t25": 2.841233063227942,
+      "arrival_abs_error_t25": 5.912950551840885,
+      "actual_t50": 13.317095056038776,
+      "censored_t50": 0.0,
+      "predicted_t50": 5.9600769956923845,
+      "arrival_abs_error_t50": 7.357018060346393,
+      "actual_width10_50": 7.232324541662808,
+      "censored_width10_50": 0.0,
+      "predicted_width10_50": 4.389034264803156,
+      "width_abs_prediction_error": 2.8432902768596526,
+      "actual_relative_width10_50": 0.8356697940930271
+    }
+  },
+  "primary_paired_test": {
+    "mean_broad_minus_narrow": 0.6279446001049214,
+    "sd": 0.49526884759451884,
+    "ci95_low": 0.012987102614940405,
+    "ci95_high": 1.2429020975949023,
+    "paired_t_two_sided_p": 0.04710181946990974,
+    "positive_seed_count": 4,
+    "negative_seed_count": 1
+  }
+}

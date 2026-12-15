@@ -1,0 +1,11 @@
+n_total_initial,contrast,contrast_label,n_seeds,mean_pp,primary_t_holm_p,signflip_tail_count,sign_patterns,signflip_two_sided_p,signflip_holm_p_10
+300,gate_at_uniform,"Local gate, uniform prior",10,0.262857142857,0.947540809119,478,1024,0.466796875,0.93359375
+300,gate_at_actual,"Local gate, actual prior",10,0.441142857143,0.525964981169,142,1024,0.138671875,0.5546875
+300,prior_at_global_gate,"Actual prior, global gate",10,0.425142857143,0.525964981169,170,1024,0.166015625,0.5546875
+300,prior_at_local_gate,"Actual prior, local gate",10,0.603428571429,0.487682958432,104,1024,0.1015625,0.5078125
+300,interaction,Gate by prior interaction,10,-0.178285714286,0.947540809119,774,1024,0.755859375,0.93359375
+500,gate_at_uniform,"Local gate, uniform prior",10,4.49485714286,0.017537617604,6,1024,0.005859375,0.052734375
+500,gate_at_actual,"Local gate, actual prior",10,2.312,0.073629371043,8,1024,0.0078125,0.0546875
+500,prior_at_global_gate,"Actual prior, global gate",10,3.12571428571,0.0201566535414,6,1024,0.005859375,0.052734375
+500,prior_at_local_gate,"Actual prior, local gate",10,0.942857142857,0.0102547258024,2,1024,0.001953125,0.01953125
+500,interaction,Gate by prior interaction,10,2.18285714286,0.185550367367,32,1024,0.03125,0.1875

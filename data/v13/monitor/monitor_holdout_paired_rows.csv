@@ -1,0 +1,391 @@
+environment_id,environment,task_family,seed,method,method_label,deployment_label_fraction,youden_J,youden_J_gamma,delta_J_gamma_minus_method
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,phcm_stratified,Stratified PHCM,0,0.0250626566416,0.230576441103,0.205513784461
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,phcm_global,Global PHCM,0,0.135338345865,0.230576441103,0.0952380952381
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,q15_class_normalized,Class-normalized Q15 motion,0,-0.0902255639098,0.230576441103,0.320802005013
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,q10_normalized,Normalized Q10 motion,0,0.230576441103,0.230576441103,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,q10_raw,Raw Q10 motion,0,0.230576441103,0.230576441103,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,atc_ne,ATC-NE,0,0.278195488722,0.230576441103,-0.047619047619
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,doc,DoC,0,0,0.230576441103,0.230576441103
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.230576441103,0.230576441103
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,bh_soft,BH soft-betting adaptation,0,0,0.230576441103,0.230576441103
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,ons_proxy,ONS proxy-loss adaptation,0,0,0.230576441103,0.230576441103
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,51,ons_labels,ONS with 15% target labels,0.15,0.325814536341,0.230576441103,-0.0952380952381
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,phcm_stratified,Stratified PHCM,0,0.2,0.2,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,phcm_global,Global PHCM,0,0.05,0.2,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,q15_class_normalized,Class-normalized Q15 motion,0,-0.05,0.2,0.25
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,q10_normalized,Normalized Q10 motion,0,-0.1,0.2,0.3
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,q10_raw,Raw Q10 motion,0,-0.15,0.2,0.35
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,atc_ne,ATC-NE,0,0.4,0.2,-0.2
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,doc,DoC,0,0,0.2,0.2
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.2,0.2
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,bh_soft,BH soft-betting adaptation,0,-0.05,0.2,0.25
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,ons_proxy,ONS proxy-loss adaptation,0,-0.05,0.2,0.25
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,51,ons_labels,ONS with 15% target labels,0.15,0.35,0.2,-0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,phcm_stratified,Stratified PHCM,0,0.388471177945,0.172932330827,-0.215538847118
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,phcm_global,Global PHCM,0,0.062656641604,0.172932330827,0.110275689223
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,q15_class_normalized,Class-normalized Q15 motion,0,0.0576441102757,0.172932330827,0.115288220551
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,q10_normalized,Normalized Q10 motion,0,0.0827067669173,0.172932330827,0.0902255639098
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,q10_raw,Raw Q10 motion,0,0.172932330827,0.172932330827,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,atc_ne,ATC-NE,0,0.273182957393,0.172932330827,-0.100250626566
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,doc,DoC,0,0,0.172932330827,0.172932330827
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.172932330827,0.172932330827
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,bh_soft,BH soft-betting adaptation,0,-0.117794486216,0.172932330827,0.290726817043
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,ons_proxy,ONS proxy-loss adaptation,0,0,0.172932330827,0.172932330827
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,53,ons_labels,ONS with 15% target labels,0.15,0.426065162907,0.172932330827,-0.25313283208
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,phcm_stratified,Stratified PHCM,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,phcm_global,Global PHCM,0,0.222222222222,0,-0.222222222222
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,q15_class_normalized,Class-normalized Q15 motion,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,q10_normalized,Normalized Q10 motion,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,q10_raw,Raw Q10 motion,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,atc_ne,ATC-NE,0,0.207070707071,0,-0.207070707071
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,doc,DoC,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,bh_soft,BH soft-betting adaptation,0,0.136363636364,0,-0.136363636364
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,ons_proxy,ONS proxy-loss adaptation,0,-0.0909090909091,0,0.0909090909091
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,53,ons_labels,ONS with 15% target labels,0.15,0.131313131313,0,-0.131313131313
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,phcm_stratified,Stratified PHCM,0,0.2,0.05,-0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,phcm_global,Global PHCM,0,0.05,0.05,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,q15_class_normalized,Class-normalized Q15 motion,0,-0.05,0.05,0.1
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,q10_normalized,Normalized Q10 motion,0,0,0.05,0.05
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,q10_raw,Raw Q10 motion,0,0.05,0.05,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,atc_ne,ATC-NE,0,0,0.05,0.05
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,doc,DoC,0,-0.1,0.05,0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.05,0.05
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,bh_soft,BH soft-betting adaptation,0,0.05,0.05,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,ons_proxy,ONS proxy-loss adaptation,0,0,0.05,0.05
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,59,ons_labels,ONS with 15% target labels,0.15,0.45,0.05,-0.4
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,phcm_stratified,Stratified PHCM,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,phcm_global,Global PHCM,0,0.0526315789474,0,-0.0526315789474
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,q15_class_normalized,Class-normalized Q15 motion,0,-0.228070175439,0,0.228070175439
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,q10_normalized,Normalized Q10 motion,0,-0.0952380952381,0,0.0952380952381
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,q10_raw,Raw Q10 motion,0,-0.0952380952381,0,0.0952380952381
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,atc_ne,ATC-NE,0,-0.047619047619,0,0.047619047619
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,doc,DoC,0,-0.142857142857,0,0.142857142857
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,bh_soft,BH soft-betting adaptation,0,0.00501253132832,0,-0.00501253132832
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,ons_proxy,ONS proxy-loss adaptation,0,0,0,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,59,ons_labels,ONS with 15% target labels,0.15,0.268170426065,0,-0.268170426065
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,phcm_stratified,Stratified PHCM,0,0.2,0.1,-0.1
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,phcm_global,Global PHCM,0,0.25,0.1,-0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,q15_class_normalized,Class-normalized Q15 motion,0,0.1,0.1,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,q10_normalized,Normalized Q10 motion,0,0.15,0.1,-0.05
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,q10_raw,Raw Q10 motion,0,0.1,0.1,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,atc_ne,ATC-NE,0,0.4,0.1,-0.3
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,doc,DoC,0,-0.15,0.1,0.25
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.1,0.1
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,bh_soft,BH soft-betting adaptation,0,0.05,0.1,0.05
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,ons_proxy,ONS proxy-loss adaptation,0,0,0.1,0.1
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,61,ons_labels,ONS with 15% target labels,0.15,0.25,0.1,-0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,phcm_stratified,Stratified PHCM,0,0.15,0.15,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,phcm_global,Global PHCM,0,0.3,0.15,-0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,q15_class_normalized,Class-normalized Q15 motion,0,0,0.15,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,q10_normalized,Normalized Q10 motion,0,0,0.15,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,q10_raw,Raw Q10 motion,0,0,0.15,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,atc_ne,ATC-NE,0,0.35,0.15,-0.2
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,doc,DoC,0,-0.15,0.15,0.3
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.15,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,bh_soft,BH soft-betting adaptation,0,0,0.15,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,ons_proxy,ONS proxy-loss adaptation,0,-0.05,0.15,0.2
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,61,ons_labels,ONS with 15% target labels,0.15,0.35,0.15,-0.2
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,phcm_stratified,Stratified PHCM,0,0.3,0.15,-0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,phcm_global,Global PHCM,0,0.05,0.15,0.1
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,q15_class_normalized,Class-normalized Q15 motion,0,0.15,0.15,-2.77555756156e-17
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,q10_normalized,Normalized Q10 motion,0,0.25,0.15,-0.1
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,q10_raw,Raw Q10 motion,0,0.15,0.15,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,atc_ne,ATC-NE,0,0.55,0.15,-0.4
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,doc,DoC,0,0.15,0.15,0
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.15,0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,bh_soft,BH soft-betting adaptation,0,0,0.15,0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,ons_proxy,ONS proxy-loss adaptation,0,0,0.15,0.15
+H1,cgreGFP_Holdout_Uniform_Shear_LowJitter,cgreGFP,67,ons_labels,ONS with 15% target labels,0.15,0.4,0.15,-0.25
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,phcm_stratified,Stratified PHCM,0,0.1,0.1,0
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,phcm_global,Global PHCM,0,0,0.1,0.1
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,q15_class_normalized,Class-normalized Q15 motion,0,-0.05,0.1,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,q10_normalized,Normalized Q10 motion,0,0.05,0.1,0.05
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,q10_raw,Raw Q10 motion,0,-0.05,0.1,0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,atc_ne,ATC-NE,0,0.25,0.1,-0.15
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,doc,DoC,0,0.1,0.1,1.38777878078e-17
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.1,0.1
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,bh_soft,BH soft-betting adaptation,0,0,0.1,0.1
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,ons_proxy,ONS proxy-loss adaptation,0,-0.2,0.1,0.3
+H2,cgreGFP_Holdout_PocketSelective_Plus_AssayGainJitter,cgreGFP,67,ons_labels,ONS with 15% target labels,0.15,0.45,0.1,-0.35
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,phcm_stratified,Stratified PHCM,0,-0.037037037037,0.153846153846,0.190883190883
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,phcm_global,Global PHCM,0,-0.034188034188,0.153846153846,0.188034188034
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,q15_class_normalized,Class-normalized Q15 motion,0,0.116809116809,0.153846153846,0.037037037037
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,q10_normalized,Normalized Q10 motion,0,0.153846153846,0.153846153846,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,q10_raw,Raw Q10 motion,0,0.153846153846,0.153846153846,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,atc_ne,ATC-NE,0,-0.293447293447,0.153846153846,0.447293447293
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,doc,DoC,0,-0.0740740740741,0.153846153846,0.22792022792
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.153846153846,0.153846153846
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,bh_soft,BH soft-betting adaptation,0,0,0.153846153846,0.153846153846
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,ons_proxy,ONS proxy-loss adaptation,0,0,0.153846153846,0.153846153846
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,51,ons_labels,ONS with 15% target labels,0.15,0.042735042735,0.153846153846,0.111111111111
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,phcm_stratified,Stratified PHCM,0,-0.0416666666667,-0.0416666666667,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,phcm_global,Global PHCM,0,0,-0.0416666666667,-0.0416666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,q15_class_normalized,Class-normalized Q15 motion,0,0.0416666666667,-0.0416666666667,-0.0833333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,q10_normalized,Normalized Q10 motion,0,0,-0.0416666666667,-0.0416666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,q10_raw,Raw Q10 motion,0,0,-0.0416666666667,-0.0416666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,atc_ne,ATC-NE,0,-0.125,-0.0416666666667,0.0833333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,doc,DoC,0,-0.0416666666667,-0.0416666666667,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,-0.0416666666667,-0.0416666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,bh_soft,BH soft-betting adaptation,0,-0.0833333333333,-0.0416666666667,0.0416666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,ons_proxy,ONS proxy-loss adaptation,0,-0.125,-0.0416666666667,0.0833333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,51,ons_labels,ONS with 15% target labels,0.15,0.145833333333,-0.0416666666667,-0.1875
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,phcm_stratified,Stratified PHCM,0,0,-0.115384615385,-0.115384615385
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,phcm_global,Global PHCM,0,0,-0.115384615385,-0.115384615385
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,q15_class_normalized,Class-normalized Q15 motion,0,-0.00549450549451,-0.115384615385,-0.10989010989
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,q10_normalized,Normalized Q10 motion,0,-0.0384615384615,-0.115384615385,-0.0769230769231
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,q10_raw,Raw Q10 motion,0,-0.115384615385,-0.115384615385,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,atc_ne,ATC-NE,0,0,-0.115384615385,-0.115384615385
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,doc,DoC,0,-0.115384615385,-0.115384615385,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,-0.115384615385,-0.115384615385
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,bh_soft,BH soft-betting adaptation,0,-0.115384615385,-0.115384615385,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,ons_proxy,ONS proxy-loss adaptation,0,0,-0.115384615385,-0.115384615385
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,53,ons_labels,ONS with 15% target labels,0.15,0.208791208791,-0.115384615385,-0.324175824176
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,phcm_stratified,Stratified PHCM,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,phcm_global,Global PHCM,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,q15_class_normalized,Class-normalized Q15 motion,0,0.0822510822511,0,-0.0822510822511
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,q10_normalized,Normalized Q10 motion,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,q10_raw,Raw Q10 motion,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,atc_ne,ATC-NE,0,-0.030303030303,0,0.030303030303
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,doc,DoC,0,-0.0909090909091,0,0.0909090909091
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,bh_soft,BH soft-betting adaptation,0,0.268398268398,0,-0.268398268398
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,ons_proxy,ONS proxy-loss adaptation,0,-0.030303030303,0,0.030303030303
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,53,ons_labels,ONS with 15% target labels,0.15,0.246753246753,0,-0.246753246753
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,phcm_stratified,Stratified PHCM,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,phcm_global,Global PHCM,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,q15_class_normalized,Class-normalized Q15 motion,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,q10_normalized,Normalized Q10 motion,0,-0.1,0.0333333333333,0.133333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,q10_raw,Raw Q10 motion,0,0.0333333333333,0.0333333333333,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,atc_ne,ATC-NE,0,-0.0666666666667,0.0333333333333,0.1
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,doc,DoC,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,bh_soft,BH soft-betting adaptation,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,ons_proxy,ONS proxy-loss adaptation,0,0,0.0333333333333,0.0333333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,59,ons_labels,ONS with 15% target labels,0.15,0.166666666667,0.0333333333333,-0.133333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,phcm_stratified,Stratified PHCM,0,-0.166666666667,-0.166666666667,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,phcm_global,Global PHCM,0,-0.1,-0.166666666667,-0.0666666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,q15_class_normalized,Class-normalized Q15 motion,0,-0.0333333333333,-0.166666666667,-0.133333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,q10_normalized,Normalized Q10 motion,0,-0.4,-0.166666666667,0.233333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,q10_raw,Raw Q10 motion,0,-0.5,-0.166666666667,0.333333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,atc_ne,ATC-NE,0,-0.3,-0.166666666667,0.133333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,doc,DoC,0,-0.0666666666667,-0.166666666667,-0.1
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,-0.166666666667,-0.166666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,bh_soft,BH soft-betting adaptation,0,0,-0.166666666667,-0.166666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,ons_proxy,ONS proxy-loss adaptation,0,0,-0.166666666667,-0.166666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,59,ons_labels,ONS with 15% target labels,0.15,0,-0.166666666667,-0.166666666667
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,phcm_stratified,Stratified PHCM,0,-0.0833333333333,-0.0833333333333,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,phcm_global,Global PHCM,0,-0.291666666667,-0.0833333333333,0.208333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,q15_class_normalized,Class-normalized Q15 motion,0,-0.229166666667,-0.0833333333333,0.145833333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,q10_normalized,Normalized Q10 motion,0,-0.0625,-0.0833333333333,-0.0208333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,q10_raw,Raw Q10 motion,0,-0.0833333333333,-0.0833333333333,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,atc_ne,ATC-NE,0,-0.375,-0.0833333333333,0.291666666667
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,doc,DoC,0,-0.395833333333,-0.0833333333333,0.3125
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,-0.0833333333333,-0.0833333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,bh_soft,BH soft-betting adaptation,0,-0.270833333333,-0.0833333333333,0.1875
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,ons_proxy,ONS proxy-loss adaptation,0,0,-0.0833333333333,-0.0833333333333
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,61,ons_labels,ONS with 15% target labels,0.15,0.208333333333,-0.0833333333333,-0.291666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,phcm_stratified,Stratified PHCM,0,0.0909090909091,0.0909090909091,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,phcm_global,Global PHCM,0,0.0564263322884,0.0909090909091,0.0344827586207
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,q15_class_normalized,Class-normalized Q15 motion,0,0.0219435736677,0.0909090909091,0.0689655172414
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,q10_normalized,Normalized Q10 motion,0,0.0909090909091,0.0909090909091,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,q10_raw,Raw Q10 motion,0,0.0909090909091,0.0909090909091,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,atc_ne,ATC-NE,0,0,0.0909090909091,0.0909090909091
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,doc,DoC,0,0,0.0909090909091,0.0909090909091
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.0909090909091,0.0909090909091
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,bh_soft,BH soft-betting adaptation,0,0,0.0909090909091,0.0909090909091
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,ons_proxy,ONS proxy-loss adaptation,0,0,0.0909090909091,0.0909090909091
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,61,ons_labels,ONS with 15% target labels,0.15,0.0564263322884,0.0909090909091,0.0344827586207
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,phcm_stratified,Stratified PHCM,0,-0.0716112531969,0.0306905370844,0.102301790281
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,phcm_global,Global PHCM,0,0,0.0306905370844,0.0306905370844
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,q15_class_normalized,Class-normalized Q15 motion,0,0.0153452685422,0.0306905370844,0.0153452685422
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,q10_normalized,Normalized Q10 motion,0,-0.0434782608696,0.0306905370844,0.074168797954
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,q10_raw,Raw Q10 motion,0,0.0306905370844,0.0306905370844,0
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,atc_ne,ATC-NE,0,0,0.0306905370844,0.0306905370844
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,doc,DoC,0,-0.0869565217391,0.0306905370844,0.117647058824
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.0306905370844,0.0306905370844
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,bh_soft,BH soft-betting adaptation,0,-0.130434782609,0.0306905370844,0.161125319693
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,ons_proxy,ONS proxy-loss adaptation,0,0,0.0306905370844,0.0306905370844
+H3,AAV2_Capsid_Holdout_Uniform_Shear_LowJitter,AAV2,67,ons_labels,ONS with 15% target labels,0.15,0.296675191816,0.0306905370844,-0.265984654731
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,phcm_stratified,Stratified PHCM,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,phcm_global,Global PHCM,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,q15_class_normalized,Class-normalized Q15 motion,0,0.0416666666667,0,-0.0416666666667
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,q10_normalized,Normalized Q10 motion,0,-0.0208333333333,0,0.0208333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,q10_raw,Raw Q10 motion,0,-0.0625,0,0.0625
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,atc_ne,ATC-NE,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,doc,DoC,0,-0.0833333333333,0,0.0833333333333
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,bh_soft,BH soft-betting adaptation,0,0.0625,0,-0.0625
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,ons_proxy,ONS proxy-loss adaptation,0,0,0,0
+H4,AAV2_Capsid_Holdout_PocketSelective_Plus_AssayGainJitter,AAV2,67,ons_labels,ONS with 15% target labels,0.15,0.145833333333,0,-0.145833333333
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,phcm_stratified,Stratified PHCM,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,phcm_global,Global PHCM,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,q15_class_normalized,Class-normalized Q15 motion,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,q10_normalized,Normalized Q10 motion,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,q10_raw,Raw Q10 motion,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,atc_ne,ATC-NE,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,atc_mc,ATC-MC,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,doc,DoC,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2301,fdp_ecusum,FDP/e-CUSUM adaptation,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,phcm_stratified,Stratified PHCM,0,-0.549019607843,0.941176470588,1.49019607843
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,phcm_global,Global PHCM,0,0.117647058824,0.941176470588,0.823529411765
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,q15_class_normalized,Class-normalized Q15 motion,0,0.0588235294118,0.941176470588,0.882352941176
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,q10_normalized,Normalized Q10 motion,0,0.352941176471,0.941176470588,0.588235294118
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,q10_raw,Raw Q10 motion,0,0.941176470588,0.941176470588,0
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,atc_ne,ATC-NE,0,-0.607843137255,0.941176470588,1.54901960784
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,atc_mc,ATC-MC,0,-0.21568627451,0.941176470588,1.1568627451
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,doc,DoC,0,-0.549019607843,0.941176470588,1.49019607843
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2302,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.941176470588,0.941176470588
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,phcm_stratified,Stratified PHCM,0,-0.333333333333,0.666666666667,1
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,phcm_global,Global PHCM,0,-0.222222222222,0.666666666667,0.888888888889
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,q15_class_normalized,Class-normalized Q15 motion,0,0.0707070707071,0.666666666667,0.59595959596
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,q10_normalized,Normalized Q10 motion,0,0.272727272727,0.666666666667,0.393939393939
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,q10_raw,Raw Q10 motion,0,0.666666666667,0.666666666667,0
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,atc_ne,ATC-NE,0,-0.111111111111,0.666666666667,0.777777777778
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,atc_mc,ATC-MC,0,-0.111111111111,0.666666666667,0.777777777778
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,doc,DoC,0,0,0.666666666667,0.666666666667
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2303,fdp_ecusum,FDP/e-CUSUM adaptation,0,-0.222222222222,0.666666666667,0.888888888889
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,phcm_stratified,Stratified PHCM,0,-0.2,0.8,1
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,phcm_global,Global PHCM,0,-0.1,0.8,0.9
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,q15_class_normalized,Class-normalized Q15 motion,0,0,0.8,0.8
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,q10_normalized,Normalized Q10 motion,0,0.1,0.8,0.7
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,q10_raw,Raw Q10 motion,0,0.8,0.8,0
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,atc_ne,ATC-NE,0,-0.5,0.8,1.3
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,atc_mc,ATC-MC,0,-0.1,0.8,0.9
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,doc,DoC,0,0,0.8,0.8
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2304,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.8,0.8
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,phcm_stratified,Stratified PHCM,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,phcm_global,Global PHCM,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,q15_class_normalized,Class-normalized Q15 motion,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,q10_normalized,Normalized Q10 motion,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,q10_raw,Raw Q10 motion,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,atc_ne,ATC-NE,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,atc_mc,ATC-MC,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,doc,DoC,0,,,
+H5,RF_Holdout_Pure_AWGN_FloorRise,RF,2305,fdp_ecusum,FDP/e-CUSUM adaptation,0,,,
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,phcm_stratified,Stratified PHCM,0,0.9,0.9,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,phcm_global,Global PHCM,0,1,0.9,-0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,q15_class_normalized,Class-normalized Q15 motion,0,0.6,0.9,0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,q10_normalized,Normalized Q10 motion,0,0.6,0.9,0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,q10_raw,Raw Q10 motion,0,0.5,0.9,0.4
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,atc_ne,ATC-NE,0,0.5,0.9,0.4
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,atc_mc,ATC-MC,0,0.8,0.9,0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,doc,DoC,0,0.4,0.9,0.5
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2301,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.9,0.9
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,phcm_stratified,Stratified PHCM,0,0.6,0.6,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,phcm_global,Global PHCM,0,0.8,0.6,-0.2
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,q15_class_normalized,Class-normalized Q15 motion,0,0.9,0.6,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,q10_normalized,Normalized Q10 motion,0,0.9,0.6,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,q10_raw,Raw Q10 motion,0,0.5,0.6,0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,atc_ne,ATC-NE,0,0.8,0.6,-0.2
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,atc_mc,ATC-MC,0,0.9,0.6,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,doc,DoC,0,0.5,0.6,0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2302,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.6,0.6
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,phcm_stratified,Stratified PHCM,0,0.7,0.7,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,phcm_global,Global PHCM,0,1,0.7,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,q15_class_normalized,Class-normalized Q15 motion,0,0.7,0.7,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,q10_normalized,Normalized Q10 motion,0,0.8,0.7,-0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,q10_raw,Raw Q10 motion,0,0.4,0.7,0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,atc_ne,ATC-NE,0,0.9,0.7,-0.2
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,atc_mc,ATC-MC,0,0.7,0.7,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,doc,DoC,0,0.4,0.7,0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2303,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.7,0.7
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,phcm_stratified,Stratified PHCM,0,0.9,0.9,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,phcm_global,Global PHCM,0,1,0.9,-0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,q15_class_normalized,Class-normalized Q15 motion,0,0.8,0.9,0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,q10_normalized,Normalized Q10 motion,0,0.9,0.9,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,q10_raw,Raw Q10 motion,0,0.3,0.9,0.6
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,atc_ne,ATC-NE,0,0.8,0.9,0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,atc_mc,ATC-MC,0,0.8,0.9,0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,doc,DoC,0,0.6,0.9,0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2304,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.9,0.9
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,phcm_stratified,Stratified PHCM,0,0.7,0.7,0
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,phcm_global,Global PHCM,0,1,0.7,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,q15_class_normalized,Class-normalized Q15 motion,0,0.8,0.7,-0.1
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,q10_normalized,Normalized Q10 motion,0,1,0.7,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,q10_raw,Raw Q10 motion,0,0.5,0.7,0.2
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,atc_ne,ATC-NE,0,1,0.7,-0.3
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,atc_mc,ATC-MC,0,0.9,0.7,-0.2
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,doc,DoC,0,0.5,0.7,0.2
+H6,RF_Holdout_8PSK_PhaseNoise_Plus_FadingJitter,RF,2305,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.7,0.7
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,phcm_stratified,Stratified PHCM,0,1,0.6875,-0.3125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,phcm_global,Global PHCM,0,1,0.6875,-0.3125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,q15_class_normalized,Class-normalized Q15 motion,0,0.875,0.6875,-0.1875
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,q10_normalized,Normalized Q10 motion,0,0.6875,0.6875,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,q10_raw,Raw Q10 motion,0,0.6875,0.6875,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,atc_ne,ATC-NE,0,0.8125,0.6875,-0.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,doc,DoC,0,0.6875,0.6875,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5101,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.6875,0.6875
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,phcm_stratified,Stratified PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,phcm_global,Global PHCM,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,q15_class_normalized,Class-normalized Q15 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,q10_normalized,Normalized Q10 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,q10_raw,Raw Q10 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,atc_ne,ATC-NE,0,0,1,1
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,doc,DoC,0,0.5625,1,0.4375
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5101,fdp_ecusum,FDP/e-CUSUM adaptation,0,-0.125,1,1.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,phcm_stratified,Stratified PHCM,0,1,0.875,-0.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,phcm_global,Global PHCM,0,1,0.875,-0.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,q15_class_normalized,Class-normalized Q15 motion,0,0.9375,0.875,-0.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,q10_normalized,Normalized Q10 motion,0,0.875,0.875,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,q10_raw,Raw Q10 motion,0,0.875,0.875,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,atc_ne,ATC-NE,0,0.9375,0.875,-0.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,doc,DoC,0,1,0.875,-0.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5102,fdp_ecusum,FDP/e-CUSUM adaptation,0,-0.1875,0.875,1.0625
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,phcm_stratified,Stratified PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,phcm_global,Global PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,q15_class_normalized,Class-normalized Q15 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,q10_normalized,Normalized Q10 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,q10_raw,Raw Q10 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,atc_ne,ATC-NE,0,0,1,1
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,doc,DoC,0,0.4375,1,0.5625
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5102,fdp_ecusum,FDP/e-CUSUM adaptation,0,-0.0625,1,1.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,phcm_stratified,Stratified PHCM,0,1,0.8125,-0.1875
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,phcm_global,Global PHCM,0,1,0.8125,-0.1875
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,q15_class_normalized,Class-normalized Q15 motion,0,0.6875,0.8125,0.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,q10_normalized,Normalized Q10 motion,0,0.8125,0.8125,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,q10_raw,Raw Q10 motion,0,0.8125,0.8125,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,atc_ne,ATC-NE,0,0.9375,0.8125,-0.125
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,doc,DoC,0,0.75,0.8125,0.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5103,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.8125,0.8125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,phcm_stratified,Stratified PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,phcm_global,Global PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,q15_class_normalized,Class-normalized Q15 motion,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,q10_normalized,Normalized Q10 motion,0,0.9375,1,0.0625
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,q10_raw,Raw Q10 motion,0,0.6875,1,0.3125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,atc_ne,ATC-NE,0,0,1,1
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,doc,DoC,0,0.25,1,0.75
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5103,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,1,1
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,phcm_stratified,Stratified PHCM,0,1,0.9375,-0.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,phcm_global,Global PHCM,0,1,0.9375,-0.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,q15_class_normalized,Class-normalized Q15 motion,0,0.75,0.9375,0.1875
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,q10_normalized,Normalized Q10 motion,0,0.5625,0.9375,0.375
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,q10_raw,Raw Q10 motion,0,0.9375,0.9375,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,atc_ne,ATC-NE,0,1,0.9375,-0.0625
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,doc,DoC,0,0.9375,0.9375,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5104,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,0.9375,0.9375
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,phcm_stratified,Stratified PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,phcm_global,Global PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,q15_class_normalized,Class-normalized Q15 motion,0,0.8125,1,0.1875
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,q10_normalized,Normalized Q10 motion,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,q10_raw,Raw Q10 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,atc_ne,ATC-NE,0,0,1,1
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,doc,DoC,0,0.625,1,0.375
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5104,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,1,1
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,phcm_stratified,Stratified PHCM,0,0.941176470588,0.941176470588,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,phcm_global,Global PHCM,0,0.941176470588,0.941176470588,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,q15_class_normalized,Class-normalized Q15 motion,0,0.941176470588,0.941176470588,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,q10_normalized,Normalized Q10 motion,0,0.941176470588,0.941176470588,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,q10_raw,Raw Q10 motion,0,0.941176470588,0.941176470588,0
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,atc_ne,ATC-NE,0,0.823529411765,0.941176470588,0.117647058824
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,doc,DoC,0,0.823529411765,0.941176470588,0.117647058824
+H7,Vision2D_Holdout_Uniform_SpatialBlur,Vision,5105,fdp_ecusum,FDP/e-CUSUM adaptation,0,-0.176470588235,0.941176470588,1.11764705882
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,phcm_stratified,Stratified PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,phcm_global,Global PHCM,0,1,1,0
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,q15_class_normalized,Class-normalized Q15 motion,0,0.75,1,0.25
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,q10_normalized,Normalized Q10 motion,0,0.875,1,0.125
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,q10_raw,Raw Q10 motion,0,0.75,1,0.25
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,atc_ne,ATC-NE,0,0,1,1
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,doc,DoC,0,0.4375,1,0.5625
+H8,Vision2D_Holdout_ContrastJitter_Plus_2Class_Occlusion,Vision,5105,fdp_ecusum,FDP/e-CUSUM adaptation,0,0,1,1

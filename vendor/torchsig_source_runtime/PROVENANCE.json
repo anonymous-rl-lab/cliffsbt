@@ -1,0 +1,13 @@
+{
+  "upstream_repository": "https://github.com/TorchDSP/torchsig",
+  "tag": "v2.1.1",
+  "upstream_commit": "d9abfe1af2b0216d2bacc31c677407ed31878086",
+  "source_bundle_file": "tooling/torchsig_vendor/src/torchsig_official_source_numpy_runtime.py",
+  "source_sha256": "8f085fcc663ef6b24f4c4903584e0708fc89097ecd1b1eb9c863c45c4ca51bca",
+  "packaged_sha256": "74ec0a1111a5126e33b592a404bb7246ded9a37bfa82f1935c1219fad912e76c",
+  "changes": [
+    "Scope/provenance docstring corrected; numerical functions unchanged.",
+    "Separate explicit idempotent installer preserves any real torch module; module import installs nothing."
+  ],
+  "validation": "Static syntax and no-training import/installer checks only; no signal experiment rerun."
+}

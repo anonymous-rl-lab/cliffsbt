@@ -1,0 +1,31 @@
+seed,endpoint,contrast,unit,CE,SN_ETF_LS,paired_difference
+701,early_err_w5,SN_ETF_LS_minus_CE,percentage points,2.22222222222,0.555555555556,-1.66666666667
+702,early_err_w5,SN_ETF_LS_minus_CE,percentage points,4.44444444444,0.555555555556,-3.88888888889
+703,early_err_w5,SN_ETF_LS_minus_CE,percentage points,2.77777777778,2.22222222222,-0.555555555556
+704,early_err_w5,SN_ETF_LS_minus_CE,percentage points,4.44444444444,0.555555555556,-3.88888888889
+705,early_err_w5,SN_ETF_LS_minus_CE,percentage points,3.33333333333,0.555555555556,-2.77777777778
+706,early_err_w5,SN_ETF_LS_minus_CE,percentage points,2.77777777778,0.555555555556,-2.22222222222
+707,early_err_w5,SN_ETF_LS_minus_CE,percentage points,2.22222222222,0,-2.22222222222
+708,early_err_w5,SN_ETF_LS_minus_CE,percentage points,2.77777777778,1.66666666667,-1.11111111111
+709,early_err_w5,SN_ETF_LS_minus_CE,percentage points,1.66666666667,1.11111111111,-0.555555555556
+710,early_err_w5,SN_ETF_LS_minus_CE,percentage points,3.33333333333,0,-3.33333333333
+701,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,31.6666666667,33.3333333333,1.66666666667
+702,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,26.1111111111,39.4444444444,13.3333333333
+703,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,28.8888888889,33.3333333333,4.44444444444
+704,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,27.7777777778,45.5555555556,17.7777777778
+705,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,28.3333333333,36.6666666667,8.33333333333
+706,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,29.4444444444,36.6666666667,7.22222222222
+707,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,31.1111111111,45,13.8888888889
+708,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,27.2222222222,35,7.77777777778
+709,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,30.5555555556,30.5555555556,5.55111512313e-15
+710,max_2step_jump,SN_ETF_LS_minus_CE,percentage points,33.3333333333,42.2222222222,8.88888888889
+701,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.175,5.96666666667,-1.20833333333
+702,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,8,5.41754385965,-2.58245614035
+703,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.88888888889,6.25641025641,-1.63247863248
+704,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.55555555556,4.94230769231,-2.61324786325
+705,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.43055555556,5.65325077399,-1.77730478156
+706,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.07142857143,5.27922077922,-1.79220779221
+707,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.19047619048,4.80769230769,-2.38278388278
+708,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,8,7,-1
+709,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.14102564103,6.62727272727,-0.513752913753
+710,collapse_dur_10_90,SN_ETF_LS_minus_CE,protocol evaluation windows,7.19444444444,5,-2.19444444444

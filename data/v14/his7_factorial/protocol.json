@@ -1,0 +1,152 @@
+{
+  "candidate_per_block": 350,
+  "class_balanced_allocations_before_rotation": {
+    "300": [
+      [
+        50,
+        50
+      ],
+      [
+        50,
+        50
+      ],
+      [
+        50,
+        50
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "500": [
+      [
+        84,
+        84
+      ],
+      [
+        83,
+        83
+      ],
+      [
+        83,
+        83
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "descriptive_outputs": [
+    "Four policy means and per-seed values",
+    "Joint G_U minus L_A contrast at each total",
+    "Queried block counts",
+    "Fraction queried from initially unsupported blocks",
+    "Selected probabilities and functional labels revealed after selection",
+    "Initial, candidate, test and query indices",
+    "Test probabilities before and after each update",
+    "Comparison with the earlier diagonal records"
+  ],
+  "exclusions_and_stopping": "No outcome-based exclusions, seed replacement, hyperparameter adjustment or significance-based stopping. Technical failures remain recorded and must be resolved with the same design.",
+  "inference_status": "Conditional mechanistic follow-up on the same measured assay, seeds and rotations; not independent confirmation",
+  "initial_totals": [
+    300,
+    500
+  ],
+  "input": "data/v9/inputs/his7/benchmark_arrays.npz",
+  "input_sha256": "f47016e3a873a48a3e36fd1a9591cf105638f7818d63a46fdb4f0ade43a64e52",
+  "policies": {
+    "G_A": {
+      "gate": "global",
+      "label": "Global gate; actual prior",
+      "occupancy_prior": "actual"
+    },
+    "G_U": {
+      "gate": "global",
+      "label": "Global gate; uniform prior",
+      "occupancy_prior": "uniform"
+    },
+    "L_A": {
+      "gate": "local",
+      "label": "Local gate; actual prior",
+      "occupancy_prior": "actual"
+    },
+    "L_U": {
+      "gate": "local",
+      "label": "Local gate; uniform prior",
+      "occupancy_prior": "uniform"
+    }
+  },
+  "primary_endpoint": "Post-acquisition test classification error, percentage points",
+  "primary_family": {
+    "contrasts_per_initial_total": [
+      "gate_at_uniform: E(G_U)-E(L_U)",
+      "gate_at_actual: E(G_A)-E(L_A)",
+      "prior_at_global_gate: E(G_U)-E(G_A)",
+      "prior_at_local_gate: E(L_U)-E(L_A)",
+      "interaction: E(G_U)-E(L_U)-E(G_A)+E(L_A)"
+    ],
+    "inference": "Two-sided paired t tests; 95% t intervals; BH q and Holm adjusted p across all ten planned contrasts",
+    "size": 10
+  },
+  "prior_knowledge": "The G_U and L_A diagonal outcomes are known from the earlier fixed-total study.",
+  "query_budget": 48,
+  "rotations": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "scope": "Two initially empty residue blocks; all specified outcomes retained",
+  "secondary_family": {
+    "contrasts": "Baseline error minus post-acquisition error for each policy and initial total",
+    "inference": "Two-sided paired t tests; 95% t intervals; BH q and Holm adjusted p across all eight update-benefit contrasts",
+    "size": 8
+  },
+  "seeds": [
+    73,
+    79,
+    83,
+    89,
+    97,
+    101,
+    103,
+    107,
+    109,
+    113
+  ],
+  "selection": {
+    "alpha_shear_fac": 0.65,
+    "alpha_void_fac": 0.55,
+    "gamma_shear": 0.5,
+    "gate": "0 when effective support=0; otherwise 1/(1+(5/(effective_support/12))^3)",
+    "gate_power": 3.0,
+    "lambda_crit": 5.0,
+    "margin_score": "exp(-top2_probability_margin / 0.25)",
+    "n_star": 12.0,
+    "representation": "[1.5 * block-indexed 15 input features, 0.25 * fitted hidden representation]"
+  },
+  "statistical_unit": "10 paired seed means, each averaging all five rotations",
+  "study": "HIS7 conditional gate-by-occupancy follow-up",
+  "test_per_block": 350,
+  "training": {
+    "cpu_threads": 1,
+    "epochs": 28,
+    "initialization": "reset torch and numpy seeds before each baseline and refit",
+    "learning_rate": 0.005,
+    "model": "FastProteinALMLP",
+    "optimizer": "AdamW",
+    "weight_decay": 0.0004
+  },
+  "version": 1
+}

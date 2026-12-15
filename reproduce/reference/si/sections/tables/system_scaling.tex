@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Finite-batch ($N_w$), minority-class disappearance ($25\%\to 0\%$) and high-$K$ ($K=4\dots 1{,}000$) latency benchmarks in \texttt{bt-monitor}.}}\label{tab:s22}
+\normalsize\setlength{\tabcolsep}{2.0pt}\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.250870\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.145921\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.174645\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.153316\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.155962\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.119286\PublicationTableWidth}@{}}
+\toprule
+System stress condition & Metric 1 & Metric 2 & Metric 3 & Metric 4 & Status / $|\Delta|$ \\
+\midrule
+Batch $N_w=32\to 128\to 1024$ & Raw $r: .19\to .64\to .92$ & EMA $r: .38\to \mathbf{.75\to .89}$ & Raw MAE $.24\to .03$ & EMA MAE $\mathbf{.21\to .03}$ & Monotone \\
+Label shift $p_{\min}=25\%$ (balanced) & Global $r=0.9212$ & Shrink $r=\mathbf{0.9438}$ & Global MAE $0.3797$ & Shrink MAE $\mathbf{0.0342}$ & 0\% crash \\
+Label shift $p_{\min}=8\%$ & Global $r=0.8588$ & Shrink $r=\mathbf{0.9585}$ & Global MAE $0.7408$ & Shrink MAE $\mathbf{0.0349}$ & 0\% crash \\
+Label shift $p_{\min}=0\%$ (vanished class) & Global $r=0.8096$ & Shrink $r=\mathbf{0.9732}$ & Global MAE $0.8175$ & Shrink MAE $\mathbf{0.0330}$ & 0\% crash \\
+\midrule
+CPU ($K=10, N_w=512$) & Top-16 $\mathbf{1.44\text{ ms}}$ & Active strata $1.44\text{ ms}$ & $3.55\times 10^5\text{ s}^{-1}$ & Real-time & $|\Delta|=0.0000$ \\
+CPU ($K=200, N_w=512$) & Top-16 $\mathbf{3.51\text{ ms}}$ & Active strata $2.39\text{ ms}$ & $1.46\times 10^5\text{ s}^{-1}$ & Real-time & $|\Delta|=0.0000$ \\
+CPU ($K=1000, N_w=512$) & Top-16 $\mathbf{6.67\text{ ms}}$ & Active strata $7.27\text{ ms}$ & $7.68\times 10^4\text{ s}^{-1}$ & Real-time ($<7\text{ ms}$) & $|\Delta|=0.0000$ \\
+\bottomrule
+\end{tabular}
+\end{table}

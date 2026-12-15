@@ -1,0 +1,13 @@
+{
+  "source": "v5_repro/evidence/locked/cure_or_archived_paths.pkl",
+  "source_sha256": "afc5dd4a8d49dbbbdfd0341f2d2f1b6a20e0b591d2eb3583d1ce38029b34cae6",
+  "path": "data/cached/original/cure/reconstructed_paths.json.gz",
+  "sha256": "a34be4236cd69866c6838b27baef291912a15d2394e4f02eb723042635030b0e",
+  "format": "typed_numpy_json_gzip",
+  "n_splits": 2,
+  "split_lengths": [
+    150,
+    150
+  ],
+  "changes": "Lossless restricted NumPy pickle to typed JSON conversion; consumers do not load pickle"
+}

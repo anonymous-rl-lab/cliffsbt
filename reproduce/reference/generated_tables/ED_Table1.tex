@@ -1,0 +1,33 @@
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.200374\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.146877\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.123806\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.162031\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.162031\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.078584\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.126297\PublicationTableWidth}@{}}
+\toprule
+Schedule & Crossed / $n$ & Censored & $\widehat T_{24}$ & $T_{24}$ & MAE & Flag pass \\
+\midrule
+Fast all & 5/5 & 0 & 4.67 $\pm$ 0.94 & 4.97 $\pm$ 0.54 & 0.421 & 5/5 \\
+Medium all & 5/5 & 0 & 7.79 $\pm$ 1.57 & 8.66 $\pm$ 1.11 & 0.946 & 5/5 \\
+Slow all & 5/5 & 0 & 11.67 $\pm$ 2.36 & 13.20 $\pm$ 1.82 & 1.529 & 5/5 \\
+AWGN-heavy & 5/5 & 0 & 2.93 $\pm$ 0.50 & 3.35 $\pm$ 0.32 & 0.522 & 5/5 \\
+Phase wrapping & 5/5 & 0 & 3.02 $\pm$ 1.82 & 1.32 $\pm$ 0.49 & 1.703 & 0/5 \\
+PA-heavy & 4/5 & 1 & 14.77 $\pm$ 3.13 & 13.92 $\pm$ 5.88 & 3.334 & 5/5 \\
+\bottomrule
+\end{tabular}
+
+\noindent\begin{minipage}{\linewidth}
+\textbf{Extended Data Table 1 (continued). Aggregate evaluation across schedules.}\par\smallskip
+
+\smallskip
+\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.413734\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.067145\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.127423\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.080879\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.175767\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.135052\PublicationTableWidth}@{}}
+\toprule
+Evaluation set & $n$ & Censored & MAE & Zero-fit $R^2$ & Pearson $r$ \\
+\midrule
+All schedules (capped) & 30 & 1 & 1.409 & 0.8297 & 0.9111 \\
+Gate-passing schedules (capped) & 25 & 1 & 1.351 & 0.8009 & 0.9012 \\
+Observed crossings only & 29 & 0 & 1.245 & 0.8127 & 0.9076 \\
+Gate-passing observed crossings & 24 & 0 & 1.150 & 0.7741 & 0.9065 \\
+\bottomrule
+\end{tabular}
+
+\par\smallskip\normalsize Both arrival endpoints use the 24-window cap. PA-heavy seed 2404 never reaches 25\% error (maximum 42/180); its uncapped arrival is right censored. Crossing-only rows are sensitivity analyses. The same five trained models recur across six schedules.
+
+\par\end{minipage}

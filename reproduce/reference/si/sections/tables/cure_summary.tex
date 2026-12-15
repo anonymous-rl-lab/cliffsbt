@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\caption{CURE marginal-summary methods under matched calibration protocols. Adaptations use available quantile and class-mean summaries; all L1--L4 rows additionally retain mean representation norm, present among L1\textquotesingle s seven inputs. L2, L3 and L4 have 15, 22 and 26 inputs, respectively. The four-channel OT-PHCM readout produces 43/72 timely warnings and 10/78 false alarms.}\label{tab:s18}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.500859\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.114740\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.094133\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.076646\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.085375\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.128247\PublicationTableWidth}@{}}
+\toprule
+Method & Channels & Timely & False & $J$ & Mean lead \\
+\midrule
+OT-PHCM, single scalar & 1 & 38/72 & 5/78 & 0.464 & 3.342 \\
+Scale-normalized Q10 motion & 1 & 10/72 & 7/78 & 0.049 & 2.800 \\
+Raw Q10 motion & 1 & 0/72 & 0/78 & 0.000 & 0.000 \\
+ATC quantile-summary adaptation & 1 & 21/72 & 6/78 & 0.215 & 3.095 \\
+DoC mean-confidence adaptation & 1 & 22/72 & 30/78 & -0.079 & 4.500 \\
+Empirical-Bernstein e-process adaptation & 1 & 0/72 & 2/78 & -0.026 & 0.000 \\
+Unlabelled proxy-loss ONS adaptation & 1 & 0/72 & 0/78 & 0.000 & 0.000 \\
+L1: static marginals & 7 & 43/72 & 3/78 & 0.559 & 3.953 \\
+L2: mean dynamics & 15 & 72/72 & 3/78 & 0.962 & 3.278 \\
+L3: lower-tail quantiles & 22 & 72/72 & 3/78 & 0.962 & 3.444 \\
+L4: tail plus OT-PHCM & 26 & 72/72 & 3/78 & 0.962 & 3.486 \\
+Tail-only, four channels & 4 & 17/72 & 2/78 & 0.210 & 4.647 \\
+OT-PHCM-only, four channels & 4 & 43/72 & 10/78 & 0.469 & 3.419 \\
+ATC three-lag regression adaptation & 3 & 47/72 & 5/78 & 0.589 & 3.532 \\
+DoC three-lag regression adaptation & 3 & 23/72 & 3/78 & 0.281 & 5.043 \\
+\bottomrule\end{tabular}
+\end{table}

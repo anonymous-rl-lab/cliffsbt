@@ -1,0 +1,7 @@
+schedule,n_model_schedule_evaluations,n_independent_training_seeds,n_observed_crossings,n_right_censored,horizon_windows,predicted_capped_mean,predicted_capped_sd,observed_capped_mean,observed_capped_sd,capped_mae,gate_pass
+Pwr_1_Fast_All,5,5,5,0,24,4.67,0.943724801,4.9664,0.5385487907,0.4212,5
+Pwr_2_Med_All,5,5,5,0,24,7.787,1.570666737,8.659,1.112912845,0.9464,5
+Pwr_3_Slow_All,5,5,5,0,24,11.667,2.36399651,13.1964,1.81659346,1.5294,5
+Pwr_4_AWGN_Heavy,5,5,5,0,24,2.9316,0.4964889727,3.353,0.3154663215,0.5218,5
+Pwr_5_PhaseVar_Wrap,5,5,5,0,24,3.0182,1.823533712,1.3152,0.4899527528,1.703,0
+Pwr_6_PA_Heavy,5,5,4,1,24,14.773,3.125512918,13.923,5.881865903,3.334,5

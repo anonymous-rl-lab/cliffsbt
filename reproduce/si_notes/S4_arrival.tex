@@ -1,0 +1,35 @@
+
+\section{Prescribed physical arrival and dwell--reversal experiments}\label{sec:s4}
+
+
+\subsection{Initial-domain local-moment prediction}
+The physical RF experiment evaluates a frozen-coefficient local approximation under six prescribed power schedules. The initial physical coordinate is $\theta_0=(0.015,0.004,0.160)$ for additive-noise power, phase-noise variance and amplifier compression coordinate. Each schedule sets $\theta(t)=\theta_0+t\dot\theta$; Table~\ref{tab:s7} gives the actual increments and all schedule-level outcomes.
+
+For each of five FastMLP48 seeds 2401--2405, 1,040 training waveforms (260 per class) are generated near the anchor. The network uses spectral-normalized linear layers, a residual leaky-ReLU block, 30 training epochs, AdamW learning rate $4\times10^{-3}$, weight decay $3\times10^{-4}$ and label smoothing 0.18. Local probes use 240 anchor waveforms, eight Monte Carlo realizations per anchor, and physical increments $(0.012,0.0012,0.030)$. Initial margins are evaluated on individual waveforms rather than an averaged feature centroid. Mean-margin and variance-rate finite differences are computed at the initial domain. Negative estimated variance increments are clipped to zero in the implementation. After combining physical-coordinate rates for each schedule, drift and variance rates are averaged within each known initial class. The pooled variance rate is floored at $10^{-5}$; the $10^{-6}$ term in the prediction denominator is a separate numerical regularizer. These rates use initial-domain information, with class pooling shared by anchors of the same known class.
+
+Given prescribed $\dot\theta$, the initial rates define a frozen Gaussian approximation. The prediction solves
+\[
+\frac1N\sum_{i=1}^{N}\Phi\!\left(
+-\frac{m_{i,0}+\widehat\mu_{m,i}t}
+{\sqrt{\widehat\sigma^2_{m,i}t+10^{-6}}}
+\right)=0.25.
+\]
+The approximation predicts instantaneous batch risk from initial-domain moments. Its clock is fixed by the prescribed physical rates, with no fitting to future trajectory outcomes. The implementation assigns prediction zero when initial predicted risk is at least 25\%, assigns the horizon value 24 when predicted risk at window 24 is below 25\%, and otherwise applies a bracketed numerical root solver on $[0,24]$.
+
+We assessed numerical root selection for all five models and six schedules using a 0.001-window grid, supplemented by 501 logarithmically spaced points near zero. All 30 predicted curves are non-decreasing on this grid to tolerance $10^{-9}$ and have one detected 25\% root; the bracketed solver returns the earliest detected crossing in every case. This is a check of the evaluated schedules, for which a general uniqueness assumption is unnecessary. Training/probe reruns reproduce observed arrivals and phase-sector decisions, with predicted-time differences of at most 0.010 windows. Source Data provides the reported values, complete prediction curves, probe rates and run comparisons; the training entry point reproduces the calculation. The 30 curves share five trained models.
+
+Evaluation generates 180 waveforms at each of 25 windows indexed $0,\ldots,24$ for each schedule. For an observed crossing, the empirical risk first reaches 25\% in window $j$; the crossing is linearly interpolated between windows $j-1$ and $j$ (or assigned zero if the threshold is already reached at the anchor). The primary endpoint is the horizon-capped arrival $T_{24}=\min(T,24)$, with prediction $\widehat T_{24}$ using the same 24-window horizon. PA-heavy seed 2404 never crosses during observation: its maximum error is $42/180=23.33\%$, and its uncapped arrival is right censored at 24. Its prediction is 17.84 windows. Figure~2 displays this record at the cap with an open right-pointing symbol and arrow; it remains in the primary analysis. Source Data distinguishes event status, observed crossing time and capped arrival, and includes the PA-heavy risk trajectories.
+
+All 30 capped endpoints give MAE 1.409 windows and zero-fit prediction $R^2=0.8297$, where $R^2=1-\mathrm{SSE}/\mathrm{SST}$ without fitting predictions to outcomes. Restricting to the 29 observed crossings gives MAE 1.245 and $R^2=0.8127$ as a sensitivity analysis. This sensitivity analysis is conditional on an observed crossing. Both analyses use the same five trained models across six schedules; the censored trajectory contributes its capped endpoint to the primary analysis.
+
+The initial phase-excursion diagnostic uses $\widehat\Theta_{\rm wrap}(t^*)=3\sqrt{\sigma_{\phi,0}^2+t^*\dot\sigma_\phi^2}/(\pi/4)$ at the selected prediction time, including the endpoint convention above. A value below one flags a locally acceptable phase sector. The diagnostic addresses phase excursion specifically; amplifier nonlinearity remains a separate source of approximation error. The 25 records passing the flag, including the censored record, give capped-endpoint MAE 1.351 and $R^2=0.8009$; their 24 observed-crossing members give MAE 1.150 and $R^2=0.7741$. The flag excludes the five early-arrival phase-wrapping records. For capped endpoints, their exclusion reduces the sum of squared residuals by 15.7\% and the target total sum of squares by 27.9\%; the latter contracts more, so $R^2$ decreases. Mean squared error per retained record also rises slightly. The PA-heavy schedule passes the phase screen yet retains substantial prediction error, separating phase-sector validity from amplifier-related residuals. Source Data includes the complete set of flagged, censored and observed-crossing trajectories.
+\input{sections/tables/physical_arrival.tex}
+
+\subsection{Deterioration, dwell and reversal}
+Three architectures---ResNet1D, ConvNeXt1D and SwiGLU-ResMLP---are fitted under five seeds each. Each of the 15 trained networks is evaluated on both paths, giving 30 architecture--seed--path outcomes. The 21-window protocol ramps stress $u_t$ from zero to one during windows 0--8, holds it during windows 8--12, and returns to zero during windows 12--20.
+
+In the elastic-return path all physical coordinates follow reversed stress. In the thermal-lag path an additional state follows $\tau_z\dot z=-(z-\alpha u)$ with $\tau_z=4.5$ windows, so equal current stress can coexist with different hidden physical state. Table~\ref{tab:s8} reports peak and final risk, dwell and endpoint persistence, and the signed loop area $\oint R\,du$. Elastic loops are close to zero and endpoint persistence is zero; thermal-lag loops remain open. Negative signed PHCM can track recovery in this paired analysis, whereas the non-negative warning monitor in \ref{sec:s6} intentionally aggregates harmful motion. Dwell persistence, endpoint persistence, first arrival and maximum risk slope are different outcomes.
+
+These prescribed return paths isolate the role of latent physical state in persistence. The alarm-triggered intervention in \ref{sec:s8} addresses the complementary question of how a model update changes subsequent deployment risk.
+\input{sections/tables/hysteresis.tex}
+

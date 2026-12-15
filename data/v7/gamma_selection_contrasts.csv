@@ -1,0 +1,3 @@
+contrast,n_families,n_environments,n_seed_environment_pairs,n_valid_pairs,family_mean,family_sd,family_n,family_ci95_low,family_ci95_high,fixed_environment_seed_bootstrap_low,fixed_environment_seed_bootstrap_high
+Gamma_choice_minus_always_PHCM,4,8,40,38,0.123265052513,0.307923464156,4,-0.366709892894,0.613239997919,0.0872289272397,0.165346520073
+Gamma_choice_minus_always_Q10,4,8,40,38,0.0909226190476,0.0520560926495,4,0.00808975918764,0.173755478908,0.0639285714286,0.120208333333

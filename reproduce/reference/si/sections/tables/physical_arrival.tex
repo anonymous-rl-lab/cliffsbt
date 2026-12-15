@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\caption{All six prescribed physical schedules (the same five trained model seeds in each schedule). Predictions and observations use the common 24-window cap, $\widehat T_{24}$ and $T_{24}$; mean $\pm$ seed s.d. in unrescaled schedule windows. MAE uses per-run capped endpoints. PA-heavy seed 2404 is right censored for the uncapped arrival: its maximum observed risk is 42/180, below 25\%.}\label{tab:s7}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.202523\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.241476\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.137602\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.137602\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.069936\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.098464\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.112397\PublicationTableWidth}@{}}
+\toprule
+Schedule & $\dot\theta_{\rm AWGN,\phi,PA}$ & $\widehat T_{24}$ & $T_{24}$ & MAE & Crossed & Flag pass \\
+\midrule
+1 Fast All & 0.0130,\allowbreak 0.0032,\allowbreak 0.0250 & $4.67\pm 0.94$ & $4.97\pm 0.54$ & 0.421 & 5/5 & 5/5 \\
+2 Med All & 0.0078,\allowbreak 0.0019,\allowbreak 0.0150 & $7.79\pm 1.57$ & $8.66\pm 1.11$ & 0.946 & 5/5 & 5/5 \\
+3 Slow All & 0.0052,\allowbreak 0.0013,\allowbreak 0.0100 & $11.67\pm 2.36$ & $13.20\pm 1.82$ & 1.529 & 5/5 & 5/5 \\
+4 AWGN Heavy & 0.0210,\allowbreak 0.0005,\allowbreak 0.0050 & $2.93\pm 0.50$ & $3.35\pm 0.32$ & 0.522 & 5/5 & 5/5 \\
+5 PhaseVar Wrap & 0.0005,\allowbreak 0.0750,\allowbreak 0.0020 & $3.02\pm 1.82$ & $1.32\pm 0.49$ & 1.703 & 5/5 & 0/5 \\
+6 PA Heavy & 0.0045,\allowbreak 0.0014,\allowbreak 0.0360 & $14.77\pm 3.13$ & $13.92\pm 5.88$ & 3.334 & 4/5 & 5/5 \\
+\bottomrule\end{tabular}
+\end{table}
+\begin{table}[!htbp]
+\centering
+\addtocounter{table}{-1}
+\renewcommand{\theHtable}{\arabic{table}b}
+\caption{Physical-arrival prediction metrics (continued). Capped endpoints are primary; crossing-only rows condition on an observed crossing and are sensitivity analyses. $R^2=1-\mathrm{SSE}/\mathrm{SST}$ is computed directly without fitting the prediction to the outcome. All subsets reuse at most five independently trained models.}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.478335\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.077629\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.147318\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.093507\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.203211\PublicationTableWidth}@{}}
+\toprule
+Evaluation set & $n$ & Censored & MAE & Zero-fit $R^2$ \\
+\midrule
+All schedules (capped) & 30 & 1 & 1.409 & 0.8297 \\
+Gate-passing schedules (capped) & 25 & 1 & 1.351 & 0.8009 \\
+Observed crossings only & 29 & 0 & 1.245 & 0.8127 \\
+Gate-passing observed crossings & 24 & 0 & 1.150 & 0.7741 \\
+\bottomrule\end{tabular}
+\end{table}

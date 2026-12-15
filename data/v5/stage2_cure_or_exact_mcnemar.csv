@@ -1,0 +1,10 @@
+ref,comparator,ref_hits_72,comp_hits_72,timely_n10,timely_n01,timely_mcnemar_p,ref_fa_78,comp_fa_78,fa_clean_mcnemar_p
+Scalar_PHCM_d35,Scalar_L3_Q10Drop,38,0,38,0,0.0,5,0,0.0625
+Scalar_PHCM_d35,Scalar_ScaleNorm_Q10Drop,38,10,34,6,8e-06,5,7,0.774414
+Scalar_PHCM_d35,Archived_ATC_Summary,38,21,21,4,0.000911,5,6,1.0
+Scalar_PHCM_d35,Archived_DoC_Summary,38,22,27,11,0.013853,5,30,0.0
+Scalar_PHCM_d35,Archived_Amoukou_Summary_eProcess,38,0,38,0,0.0,5,2,0.25
+Scalar_PHCM_d35,Archived_ProxyLoss_ONS_Summary,38,0,38,0,0.0,5,0,0.0625
+L4,L1,72,43,29,0,0.0,3,3,1.0
+L4,L2,72,72,0,0,1.0,3,3,1.0
+L4,L3,72,72,0,0,1.0,3,3,1.0

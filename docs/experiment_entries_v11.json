@@ -1,0 +1,38 @@
+{
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v11",
+  "entries": [
+    {
+      "id": "fixed_total_statistics",
+      "script": "scripts/derive_v11_statistics.py",
+      "default_arguments": [],
+      "scope": "Recompute paired statistics from supplied RF/HIS7, monitoring and deployment records; no model training",
+      "inputs": [
+        "data/v10/"
+      ],
+      "command_run": "python scripts/derive_v11_statistics.py --output-dir outputs/statistics"
+    },
+    {
+      "id": "conditional_certificate_grid",
+      "script": "scripts/run_v10_upgrades.py",
+      "default_arguments": [
+        "--run-cert-table"
+      ],
+      "scope": "Regenerate conditional discrepancy-radius grid from explicit parameters; no model training",
+      "inputs": [],
+      "command_run": "python scripts/run_v10_upgrades.py --run-cert-table --data-dir outputs/certificates"
+    },
+    {
+      "id": "his7_fixed_total_training",
+      "script": "scripts/run_v10_upgrades.py",
+      "default_arguments": [
+        "--run-his7-spatial"
+      ],
+      "scope": "Train fixed-total HIS7 at 300/500 labels, five allocations, ten seeds and five rotations; B=48",
+      "inputs": [
+        "data/v9/inputs/his7/benchmark_arrays.npz"
+      ],
+      "command_run": "python scripts/run_v10_upgrades.py --run-his7-spatial --data-dir outputs/his7_fixed_total"
+    }
+  ]
+}

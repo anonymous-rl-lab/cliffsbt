@@ -1,0 +1,51 @@
+[
+  {
+    "script": "run_round10_summary.py",
+    "returncode": 0,
+    "stdout": "      regime  terminal_gain  anchor_gain  future_sbt_suppression\n cliff_aware         0.3331      0.17455                 0.15855\nrandom_broad         0.3211      0.16715                 0.15395\n",
+    "stderr": "",
+    "validation_scope": "existing caches/endpoints only; no model training or downloads"
+  },
+  {
+    "script": "run_cure_repair_summary.py",
+    "returncode": 0,
+    "stdout": "{'status': 'stored_results_summary', 'source_sha256': 'a29c4aa391537aa3017b35ab8ad4b8a1c50af0f436dc07c3ef63d39f4954cb67', 'n_heads': 5, 'eligible_heads': 4, 'abstaining_heads': [127], 'mean_risk_gain_all_heads': 0.06203076923076918, 'mean_event_time_gain_all_heads': 1.1400000000000001, 'not_recomputed': ['base or updated heads', 'calibration gate decisions', 'per-path risk predictions', 'number of model-family cliffs removed', 'historical registration integrity']}\n",
+    "stderr": "",
+    "validation_scope": "existing caches/endpoints only; no model training or downloads"
+  },
+  {
+    "script": "run_temporal_order.py",
+    "returncode": 0,
+    "stdout": "replicate                             29.500000\ncrossing_time                         14.500000\nordered_slope_mean                     0.006322\nshuffle_slope_mean                     0.000924\nslope_difference                       0.005398\nordered_forecast_mean                  0.241745\nshuffle_forecast_mean                  0.211670\nforecast_difference                    0.030075\nordered_positive_slope_fraction        0.928333\nshuffle_positive_slope_fraction        0.558063\npositive_slope_fraction_difference     0.370271\nordered_any_alarm                      0.725000\nshuffle_any_alarm                      0.457778\nany_alarm_difference                   0.267222\nstationary_slope_mean                 -0.000152\nstationary_forecast_mean               0.179796\nstationary_positive_slope_fraction     0.486667\nstationary_any_alarm                   0.008333\n",
+    "stderr": "",
+    "validation_scope": "existing caches/endpoints only; no model training or downloads"
+  },
+  {
+    "script": "run_cifar_identity.py",
+    "returncode": 0,
+    "stdout": " seed family               model     n      auc  logloss    brier\n   31    all                base 75417 0.759558 0.338763 0.101792\n   31    all        base_history 75417 0.772223 0.333888 0.101244\n   31    all         full_margin 75417 0.774975 0.335937 0.103640\n   31    all full_margin_history 75417 0.776258 0.334529 0.102854\n   47    all                base 74434 0.769935 0.352272 0.106734\n   47    all        base_history 74434 0.773873 0.351191 0.106993\n   47    all         full_margin 74434 0.781605 0.347491 0.106658\n   47    all full_margin_history 74434 0.786454 0.344052 0.105574\n   61    all                base 77878 0.754823 0.346190 0.104500\n   61    all        base_history 77878 0.768336 0.339338 0.102835\n   61    all         full_margin 77878 0.777328 0.336415 0.102902\n   61    all full_margin_history 77878 0.773105 0.337864 0.102683\n",
+    "stderr": "",
+    "validation_scope": "existing caches/endpoints only; no model training or downloads"
+  },
+  {
+    "script": "run_cifar_coupling.py",
+    "returncode": 0,
+    "stdout": "seed                            metric  observed  analytic_null  simulated_null_mean  null_q025  null_q975  observed_minus_analytic  randomization_two_sided_p\n all                      turnover_sum  0.715542       2.040268             2.040652   2.032425   2.049197                -1.324726                   0.004975\n all                      incident_sum  0.492062       1.154425             1.154617   1.150504   1.158890                -0.662363                   0.004975\n all                      recovery_sum  0.223480       0.885843             0.886035   0.881922   0.890307                -0.662363                   0.004975\n all               adj_error_retention  0.899468       0.590230             0.590137   0.588233   0.592032                 0.309238                   0.004975\n all         anchor_correct_ever_error  0.378976       0.601677             0.601680   0.600355   0.602856                -0.222702                   0.004975\n all anchor_correct_endpoint_retention  0.849077       0.652179             0.652137   0.649414   0.655274                 0.196898                   0.004975\n all            triplet_error_mass_sum  1.422602       0.681432             0.681360   0.677580   0.685382                 0.741170                   0.004975\n all             longest_error_run_ge3  0.483060       0.356203             0.356208   0.354452   0.358254                 0.126857                   0.004975\n",
+    "stderr": "",
+    "validation_scope": "existing caches/endpoints only; no model training or downloads"
+  },
+  {
+    "script": "run_cifar_forecast.py",
+    "returncode": 0,
+    "stdout": " t              cv            model     rmse      mae\n 3          family     risk_history 0.061070 0.052628\n 3          family  risk_plus_gross 0.062170 0.053546\n 3          family risk_plus_ledger 0.062895 0.054491\n 3 seed_and_family     risk_history 0.061115 0.052151\n 3 seed_and_family  risk_plus_gross 0.062034 0.052945\n 3 seed_and_family risk_plus_ledger 0.062694 0.053796\n",
+    "stderr": "",
+    "validation_scope": "existing caches/endpoints only; no model training or downloads"
+  },
+  {
+    "script": "run_cure_warning.py",
+    "returncode": 0,
+    "stdout": "                   kind  threshold  cal_timely  cal_cliffs  cal_false  cal_controls  cal_median_lead  conf_timely  conf_cliffs  conf_false  conf_controls  conf_median_lead\n           static_state   0.506094        61.0        69.0        6.0          81.0              5.0           62           72           3             78               3.0\n        static_plus_net   0.648090        59.0        69.0        6.0          81.0              5.0           71           72           3             78               3.0\nstatic_plus_persistence   0.512058        61.0        69.0        6.0          81.0              5.0           62           72           3             78               3.0\n          current_state   0.651571        59.0        69.0        6.0          81.0              5.0           70           72           3             78               3.0\n                 full34   0.715757        58.0        69.0        6.0          81.0              5.0           61           72           1             78               3.0\n    original_registered   0.870000         NaN         NaN        NaN           NaN              NaN           71           72           3             78               3.0\n",
+    "stderr": "",
+    "validation_scope": "cached telemetry, frozen registered readout and cached nested scores; no model training"
+  }
+]

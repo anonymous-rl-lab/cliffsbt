@@ -1,0 +1,2703 @@
+{
+  "format_version": "1.6",
+  "source_archive_manifest": "manifest_sources.json",
+  "dataset_metadata": {
+    "RF_selection": {
+      "n_stations": 16,
+      "n_classes": 4,
+      "n_candidates_per_station_class": 35,
+      "n_candidates": 2240,
+      "n_test_per_station_class": 30,
+      "n_test": 1920,
+      "n_seed_cell_rows": 100,
+      "n_seeds": 5,
+      "n_factorial_cells_per_seed": 20
+    },
+    "HIS7_fixed_total": {
+      "n_variants": 13000,
+      "n_blocks": 5,
+      "n_seeds": 10,
+      "rotations_per_seed": 5,
+      "initial_totals": [
+        300,
+        500
+      ],
+      "allocations_per_total": 5,
+      "n_policies": 4,
+      "n_records": 2000,
+      "query_budget": 48,
+      "inference_unit": "seed mean over five cyclic rotations"
+    },
+    "RF_closed_loop": {
+      "n_seeds": 5,
+      "n_policies": 8,
+      "n_windows": 20,
+      "mission_windows_one_based": [
+        6,
+        20
+      ],
+      "query_budget": 96
+    },
+    "v12_existing_record_reanalysis": {
+      "status": "Post hoc, nominal; no new model training",
+      "HIS7_empty_blocks": 2,
+      "HIS7_initial_totals": [
+        300,
+        500
+      ],
+      "HIS7_n_policies": 4,
+      "HIS7_n_seed_pairs": 10,
+      "RF_station_support_counts": [
+        0,
+        24
+      ],
+      "RF_n_seed_pairs": 5,
+      "RF_query_budgets_averaged_within_seed": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "RF_query_share_denominator": "Number of acquired examples"
+    },
+    "current_reanalysis": {
+      "geometry": "15 of 50 recipe distance triples fail a necessary same-distribution relation; all recipe geometry summaries excluded from inference, dynamic endpoints retained",
+      "physical_arrival": "24-window capped endpoint; one of 30 records right censored; 29 observed crossings retained as a sensitivity analysis",
+      "warning": "Undefined rates stay missing when event/control denominator is zero; environment means use estimable seeds",
+      "support_update": "HIS7 two-empty-block baseline-to-update gains; RF B=32 fixed-192 query-composition sensitivity; closed-loop paired timing summaries",
+      "new_independent_support_experiments": false
+    },
+    "HIS7_gate_occupancy_factorial": {
+      "initial_totals": [
+        300,
+        500
+      ],
+      "empty_blocks": 2,
+      "n_seeds": 10,
+      "rotations_per_seed": 5,
+      "n_policies": 4,
+      "n_matched_cases": 100,
+      "n_policy_records": 400,
+      "query_budget": 48,
+      "primary_test_family": "Ten paired component/interaction tests; complete BH and Holm adjustments",
+      "inference_unit": "Seed mean over five cyclic rotations",
+      "scope": "Conditional follow-up on previously studied assay and seeds; all planned outcomes retained"
+    },
+    "physical_arrival_root_check": {
+      "n_model_seeds": 5,
+      "n_schedules": 6,
+      "n_curves": 30,
+      "regular_time_grid_step": 0.001,
+      "horizon": 24,
+      "scope": "Same-protocol replay with actual prediction inputs; no general monotonicity theorem",
+      "maximum_prediction_difference_from_source_windows": 0.01,
+      "original_records_preserved": true
+    },
+    "matched_physical_formation": {
+      "model_seeds": [
+        2401,
+        2402,
+        2403,
+        2404,
+        2405
+      ],
+      "source_waveforms": 2048,
+      "classes": 4,
+      "schedule": "Pwr_2_Med_All",
+      "time_points": 241,
+      "cohorts_per_seed": 2,
+      "weight_design": "Anchor-only, then frozen before future physical paths",
+      "primary_endpoint": "Paired broad-minus-narrow actual instantaneous-risk width t50-t10",
+      "inference_unit": "Model seed",
+      "protocol": "data/v15/matched_formation/protocol_freeze.json"
+    }
+  },
+  "asset_source_map": [
+    {
+      "asset": "ED_Fig1",
+      "source_path": "data/v5/foundational_waveform_natural_recipes.csv",
+      "sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568"
+    },
+    {
+      "asset": "ED_Fig1",
+      "source_path": "data/v5/waveform_2x2_log_variance_decomposition.csv",
+      "sha256": "9f7fd1485e404646eb666ed36c017912f676d8bf9f259936312bc9305b33e1e4"
+    },
+    {
+      "asset": "ED_Fig2",
+      "source_path": "data/v5/foundational_vision_8cls_resnet_shell.csv",
+      "sha256": "e0229d0082e360e7f1227484e6cf375a3938527116c840df43d2f8d960f54558"
+    },
+    {
+      "asset": "ED_Fig2",
+      "source_path": "data/v5/foundational_vision_pixel_cifar10_shell.csv",
+      "sha256": "432841ab52c6ac24440fbc6d2f9d1c5e32773c06ab9b568fd58b29bc0db56346"
+    },
+    {
+      "asset": "ED_Fig2",
+      "source_path": "data/v5/foundational_vision_resnet18_cifar10_shell.csv",
+      "sha256": "66d0f391f18f46a30551131f9faef5cfec146f0ae71d85ab5a4e57a9d78da2b0"
+    },
+    {
+      "asset": "ED_Fig3",
+      "source_path": "data/v5/foundational_modern_backbones_hysteresis.csv",
+      "sha256": "4529c03d46717e75264fdc929d7db7509f42b5cc9014e151f0a29bdcd36c73c0"
+    },
+    {
+      "asset": "ED_Fig4",
+      "source_path": "data/v5/stage3_layernorm_2x2_and_k_decodability.csv",
+      "sha256": "42ebe8dd8da5c5c2ade51a05611dc97d26b5120705827df188ae82cd04c314b0"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v10/certificate_parameters.json",
+      "sha256": "dc67ddafb82c35938d198e86efc7d13375ede830888604f2c47c10bec435a24e"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v10/v10_three_tier_certificate_tightness.csv",
+      "sha256": "b9d46bd4a2e4b547d4d53aca8c3a1f771aa5e2b7f9562373f0de6ce4a394a11c"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v11/cohort_transition_summary.csv",
+      "sha256": "2558e0c007c710f5ceb1061343e47367546003606b7cd01a2dd67f8610221f4d"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v11/holdout_calibration_summary.csv",
+      "sha256": "c1b1b77a808c7338f4be97d6e1e7d0114c74b32452674cef28c531629d0e5183"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v5/waveform_finite_batch_Nw_scaling.csv",
+      "sha256": "6b5ed59f4b7dcd9fbcfdf9ec835ec3b096eebafc6adc1318c832492f4aac945b"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v5/waveform_highK_latency_benchmark.csv",
+      "sha256": "52252f04b72160975fb9290ab20a7f94696faf1437fd966868e59a2a366a3709"
+    },
+    {
+      "asset": "ED_Fig5",
+      "source_path": "data/v5/waveform_label_shift_robustness.csv",
+      "sha256": "5055cd6335024c73ef53db8ec6bcecb51eba7ef066bce8ef0936ee3c687c3386"
+    },
+    {
+      "asset": "ED_Fig6",
+      "source_path": "data/v10/v10_his7_unsupervised_cells_all_rows.csv",
+      "sha256": "800820a2a8ceb8bbec78e919e9fe74026ba276d9c89a161ccdedf7db2f11555d"
+    },
+    {
+      "asset": "ED_Fig6",
+      "source_path": "data/v10/v10_rf_unsupervised_cells_all_rows.csv",
+      "sha256": "15839e2cc31f39a1389f3b0968a23d79691e5808593ea6352b88aa798a78ca0b"
+    },
+    {
+      "asset": "ED_Fig6",
+      "source_path": "data/v11/his7_fixed_total_summary.csv",
+      "sha256": "96c4ce4b4d67c19c2cfc45b6e2cb642a673ee9abc071855f945497be36302b6a"
+    },
+    {
+      "asset": "ED_Fig6",
+      "source_path": "data/v11/rf_fixed192_budget_contrasts.csv",
+      "sha256": "84af73f32d1163b22eefc047da2e626f12115655c4ea0981f2a89cb59e49355c"
+    },
+    {
+      "asset": "ED_Fig6",
+      "source_path": "data/v5/genetics_his7_natural_prior_replay.csv",
+      "sha256": "93ae0e683a768618188005ea145045c2350421c0a8a8e68f32a5dc500cd78074"
+    },
+    {
+      "asset": "ED_Fig6",
+      "source_path": "data/v9/gate/results/his7/rows.csv",
+      "sha256": "4294fa4734237679f9f4c16868ee4295fa3eddf7a3402dc9f80914d1da1e1767"
+    },
+    {
+      "asset": "ED_Table1",
+      "source_path": "data/v13/review_inputs/provenance.json",
+      "sha256": "92a3c031c0ac25c0954b5a48dd1abb83a235ed81ffce9e3e4933e607ce9364d1"
+    },
+    {
+      "asset": "ED_Table1",
+      "source_path": "data/v13/review_inputs/review_pa.csv",
+      "sha256": "3a9c19dba8273bf13c5afe87fb42e61f000ee00de4fbe811a470149fb74de4e1"
+    },
+    {
+      "asset": "ED_Table1",
+      "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "asset": "ED_Table2",
+      "source_path": "data/original/cure_or_path_level_results.csv",
+      "sha256": "64e0a858512d8d12504dd227ce34b589a08ff1b78a52c0f1d872a6158ef9b203"
+    },
+    {
+      "asset": "ED_Table2",
+      "source_path": "data/original/cure_or_seed_level_results.csv",
+      "sha256": "a29c4aa391537aa3017b35ab8ad4b8a1c50af0f436dc07c3ef63d39f4954cb67"
+    },
+    {
+      "asset": "ED_Table2",
+      "source_path": "data/original/v7_diagnostics/warning_nested_channel_summary.csv",
+      "sha256": "710cfffc2581d98e2e3e470397e96b79f9087ee06896f6d9b28073e2e47fa4fa"
+    },
+    {
+      "asset": "ED_Table2",
+      "source_path": "data/v5/stage2_cure_or_reproducible_ablation_and_sota.csv",
+      "sha256": "df0334268b75a1a53a54254bee0d59cade57a00707ca61e80cfe2f4536cb6b94"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v13/warning/rf_warning_denominators.csv",
+      "sha256": "003629cafa4e685cddadaf7ecbe7609682148c9f165a1dd2ae2a6149327344e0"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v13/warning/rf_warning_seed_outcomes.csv",
+      "sha256": "4757d6e5fbe7d358478966f9323bddfee60204b51e34c9f4a4d48e613a9d207a"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v5/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "sha256": "1cb0628c6362aee1cf00e579566a9e80c33e71d7ed2225cc0d34bc42b4b6403e"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v5/stage2_blind_holdout_confirmation.csv",
+      "sha256": "c8e24a1056969e800c8362324d708804ba961502ab52c1a1e89c0b8ab0ff029f"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "sha256": "58484b0433292acd57e0d13e79fd7e186e6ff0430e4793f04c2c061cfdaf2206"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v5/stage2_pre_outcome_regime_master_summary.csv",
+      "sha256": "86406778eea14eda4d63a833d7fdcb9eca0da48a70874d51639fa998dec624bb"
+    },
+    {
+      "asset": "ED_Table3",
+      "source_path": "data/v5/stage2_rf_eulerian_warning.csv",
+      "sha256": "830477ec3ffb29c9c37235f5beadce08c002d53c689a5145d3cf78586ea52ae3"
+    },
+    {
+      "asset": "ED_Table4",
+      "source_path": "data/v5/genetics_his7_natural_prior_replay.csv",
+      "sha256": "93ae0e683a768618188005ea145045c2350421c0a8a8e68f32a5dc500cd78074"
+    },
+    {
+      "asset": "ED_Table4",
+      "source_path": "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+      "sha256": "8e2c69815c7f554d3d5ed4f4e384bf492386ca7ee698b015d5e1b8889b71b565"
+    },
+    {
+      "asset": "ED_Table4",
+      "source_path": "data/v5/waveform_phase_diagram_2d_rows.csv",
+      "sha256": "2203a1e9f0bab3871f340455f5d308a682dbe9adfa939e0c7b0ec9ec39e20583"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/analysis_summary.json",
+      "sha256": "e473e4df4924d165117b73852aae7f1161e0c2fa36be913f76d843e2f9c5f22b"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/anchor_cohort_summary.csv",
+      "sha256": "014513cd096ddbe267aadfdf14053d9dce58c30b202bbaa0421897bd3b179761"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2401.npz",
+      "sha256": "33e3c305e68fadb0bacd1cc08d9923f04f68f8f4e6dfd076c3d4d0a6e6c742bf"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2402.npz",
+      "sha256": "7ad7aec7f94afccc3b376c73f9e300af2ac0a4ed064c764695a805b13cabeea0"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2403.npz",
+      "sha256": "5716f8d0f88b8d51574b846d89321fcb3c7f934754254fd9f750296ca2bef308"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2404.npz",
+      "sha256": "7f539df5ec52dbd4191cfff644dc2f6a3b3c1d533a7ddb1458c4a536e36a13a7"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2405.npz",
+      "sha256": "aa4b2237c8b1e5b1bb0bc2c3cf31f6f3423e81b13cc1d494d0f2713751677326"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/protocol_freeze.json",
+      "sha256": "1ab2e1d829742dc53e329bc484a7cde4a1d8516968bb1f05b7057548276d19b8"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v15/matched_formation/seed_metrics.csv",
+      "sha256": "bcf91c66a35098111f6f6a2e5bb709154188290c9c3244774256a39918155549"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v5/foundational_vision_resnet18_cifar10_shell.csv",
+      "sha256": "66d0f391f18f46a30551131f9faef5cfec146f0ae71d85ab5a4e57a9d78da2b0"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v5/foundational_waveform_natural_recipes.csv",
+      "sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568"
+    },
+    {
+      "asset": "Fig1",
+      "source_path": "data/v5/waveform_2x2_log_variance_decomposition.csv",
+      "sha256": "9f7fd1485e404646eb666ed36c017912f676d8bf9f259936312bc9305b33e1e4"
+    },
+    {
+      "asset": "Fig2",
+      "source_path": "data/v13/review_inputs/provenance.json",
+      "sha256": "92a3c031c0ac25c0954b5a48dd1abb83a235ed81ffce9e3e4933e607ce9364d1"
+    },
+    {
+      "asset": "Fig2",
+      "source_path": "data/v13/review_inputs/review_pa.csv",
+      "sha256": "3a9c19dba8273bf13c5afe87fb42e61f000ee00de4fbe811a470149fb74de4e1"
+    },
+    {
+      "asset": "Fig2",
+      "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/original/v7_diagnostics/warning_nested_channel_by_seed.csv",
+      "sha256": "83bb1c43f511ff144ab37367579fa12e1b7b0dfe2338fcf0d5ba4cf5b6a977e5"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v13/warning/rf_warning_denominators.csv",
+      "sha256": "003629cafa4e685cddadaf7ecbe7609682148c9f165a1dd2ae2a6149327344e0"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v13/warning/rf_warning_seed_outcomes.csv",
+      "sha256": "4757d6e5fbe7d358478966f9323bddfee60204b51e34c9f4a4d48e613a9d207a"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v5/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "sha256": "1cb0628c6362aee1cf00e579566a9e80c33e71d7ed2225cc0d34bc42b4b6403e"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v5/stage2_blind_holdout_confirmation.csv",
+      "sha256": "c8e24a1056969e800c8362324d708804ba961502ab52c1a1e89c0b8ab0ff029f"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "sha256": "58484b0433292acd57e0d13e79fd7e186e6ff0430e4793f04c2c061cfdaf2206"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v5/stage2_pre_outcome_regime_master_summary.csv",
+      "sha256": "86406778eea14eda4d63a833d7fdcb9eca0da48a70874d51639fa998dec624bb"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v5/stage2_rf_eulerian_forecast.csv",
+      "sha256": "d651a35ff6cb7022d228c8d5bc9b71fdf3c28fddb933ea3a052dab0940b77938"
+    },
+    {
+      "asset": "Fig3",
+      "source_path": "data/v5/stage2_rf_eulerian_warning.csv",
+      "sha256": "830477ec3ffb29c9c37235f5beadce08c002d53c689a5145d3cf78586ea52ae3"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v13/monitor/monitor_complete_family_differences.csv",
+      "sha256": "b0ac51b0adf20225e2d07834bcc073010b4b5c522bab51fe1ed9f50b3f18c081"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v13/monitor/monitor_scope_summary.csv",
+      "sha256": "695ce0bc93aa335a78f905b8a3c093c99ee33b11ff9f898f783305c61ed77665"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v13/warning/rf_warning_denominators.csv",
+      "sha256": "003629cafa4e685cddadaf7ecbe7609682148c9f165a1dd2ae2a6149327344e0"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v13/warning/rf_warning_seed_outcomes.csv",
+      "sha256": "4757d6e5fbe7d358478966f9323bddfee60204b51e34c9f4a4d48e613a9d207a"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v5/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "sha256": "1cb0628c6362aee1cf00e579566a9e80c33e71d7ed2225cc0d34bc42b4b6403e"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v5/stage2_blind_holdout_confirmation.csv",
+      "sha256": "c8e24a1056969e800c8362324d708804ba961502ab52c1a1e89c0b8ab0ff029f"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "sha256": "58484b0433292acd57e0d13e79fd7e186e6ff0430e4793f04c2c061cfdaf2206"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v5/stage2_pre_outcome_regime_master_summary.csv",
+      "sha256": "86406778eea14eda4d63a833d7fdcb9eca0da48a70874d51639fa998dec624bb"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v5/stage2_rf_eulerian_warning.csv",
+      "sha256": "830477ec3ffb29c9c37235f5beadce08c002d53c689a5145d3cf78586ea52ae3"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v7/gamma_selection_family_summary.csv",
+      "sha256": "3f42172b2c31fe8ad5f5159f3fca71507d97e1b6be5eb03f1fcb1c4384091f40"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v7/gamma_selection_strategy_summary.csv",
+      "sha256": "3b2a0cde901c4d28ae999d19d384adec78e96b4a88ef8078838921571ee439a8"
+    },
+    {
+      "asset": "Fig4",
+      "source_path": "data/v9/transfer_source/stage3_bounded_cross_protein_transfer.csv",
+      "sha256": "7f3c91c21bcd93a542d03c7f252ad5763db70e26108ddad994bb8ae945fea663"
+    },
+    {
+      "asset": "Fig5",
+      "source_path": "data/original/torchsig_round10_trajectory_summary.csv",
+      "sha256": "2095864a8191b8a0672e8183fc87e34071caab2844790210f2144d1f0c89e18b"
+    },
+    {
+      "asset": "Fig5",
+      "source_path": "data/original/training_gain_decomposition.csv",
+      "sha256": "d765b7390f35752111dfc23436f25f6cb3a69294e8d60a4a4b5163d3e0c033f9"
+    },
+    {
+      "asset": "Fig5",
+      "source_path": "data/v5/waveform_phase_diagram_2d_rows.csv",
+      "sha256": "2203a1e9f0bab3871f340455f5d308a682dbe9adfa939e0c7b0ec9ec39e20583"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+      "sha256": "b4aba70ba0087266d2d947a0c535eee958ed89483d2fcd92a121c88d6cc77d1d"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/closed_loop_summary.csv",
+      "sha256": "aead3b23753cf49050a10db978c67f249515a99ec03409f8924e25bb2a427c50"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/closed_loop_trajectories.csv",
+      "sha256": "e3575a336830bcff8a2879fc26d5195a0c11f42f072030304096f6483c9c7471"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/his7_budget_interactions.csv",
+      "sha256": "cb43e571d1b447669a9697fcdd940a8b50d9bb962eb4f1fc2b59d821b5f1b3d6"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/his7_fixed_total_contrasts.csv",
+      "sha256": "265cb4291282a02c7eb08f9f783b18fcc1c72f8182b1581ad378b5bcacf9bce9"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/rf_confirmation_contrasts.csv",
+      "sha256": "1e20e1ed756844da38206b2a5d7531d57291b046cc9d4e286e85d5114967663f"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/rf_confirmation_seed_means.csv",
+      "sha256": "900152b124d5d6d010172a2a572ab068a46d2415d832ad22ba5f31e3cb5c3abb"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/rf_confirmation_summary.csv",
+      "sha256": "5da1ed43835d12e2292847f5f687d4b9547ba7b32187c4ab22488caf95bdf366"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v11/rf_fixed192_contrasts.csv",
+      "sha256": "2d44f72be8ed1836aa6854afa1b9a64a6325368e9de0a423b4425feda65c6ced"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v13/support/his7_two_empty_net_gain_summary.csv",
+      "sha256": "8140c28ac9cff439db013dcb8f02e060e0493be92da2b05fa72cbb578660b72c"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v14/his7_factorial/policy_summary.csv",
+      "sha256": "163deedda2a2268d5430123cddca35b53767c2354331b9848bca6373cb9d0eec"
+    },
+    {
+      "asset": "Fig6",
+      "source_path": "data/v5/genetics_his7_natural_prior_replay.csv",
+      "sha256": "93ae0e683a768618188005ea145045c2350421c0a8a8e68f32a5dc500cd78074"
+    },
+    {
+      "asset": "Main_numeric_macros",
+      "source_path": "data/original/training_gain_decomposition.csv",
+      "sha256": "d765b7390f35752111dfc23436f25f6cb3a69294e8d60a4a4b5163d3e0c033f9"
+    },
+    {
+      "asset": "Main_numeric_macros",
+      "source_path": "data/v5/foundational_waveform_natural_recipes.csv",
+      "sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568"
+    },
+    {
+      "asset": "Main_numeric_macros",
+      "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "asset": "Main_numeric_macros",
+      "source_path": "data/v5/stage2_rf_eulerian_forecast.csv",
+      "sha256": "d651a35ff6cb7022d228c8d5bc9b71fdf3c28fddb933ea3a052dab0940b77938"
+    },
+    {
+      "asset": "Main_numeric_macros",
+      "source_path": "data/v5/waveform_phase_diagram_2d_rows.csv",
+      "sha256": "2203a1e9f0bab3871f340455f5d308a682dbe9adfa939e0c7b0ec9ec39e20583"
+    },
+    {
+      "asset": "Supplementary Table 1",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 1",
+      "source_path": "data/v5/stage3_his7_all496108_audit_summary.json",
+      "sha256": "1d04c5ebb463d8573f27f4e8a37c43a399c4eeb96ea9f50cded81708c82d1237"
+    },
+    {
+      "asset": "Supplementary Table 10",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 10",
+      "source_path": "data/original/torchsig_temporal_order_pairs.csv",
+      "sha256": "8f4139631a3dbd16e3cc01701c669a9557dd9d3647d27536ef072f22a7692afb"
+    },
+    {
+      "asset": "Supplementary Table 11",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 11",
+      "source_path": "data/original/v7_diagnostics/warning_nested_channel_summary.csv",
+      "sha256": "710cfffc2581d98e2e3e470397e96b79f9087ee06896f6d9b28073e2e47fa4fa"
+    },
+    {
+      "asset": "Supplementary Table 12",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 13",
+      "source_path": "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "sha256": "58484b0433292acd57e0d13e79fd7e186e6ff0430e4793f04c2c061cfdaf2206"
+    },
+    {
+      "asset": "Supplementary Table 13",
+      "source_path": "data/v5/stage2_inband_cross_stratum_knockout.csv",
+      "sha256": "e2fff0fbb2e8594540af6a60cacea4d3b7b527fa8ef6b9d44d7b7fbadec5d790"
+    },
+    {
+      "asset": "Supplementary Table 14",
+      "source_path": "data/v5/stage2_rf_eulerian_forecast.csv",
+      "sha256": "d651a35ff6cb7022d228c8d5bc9b71fdf3c28fddb933ea3a052dab0940b77938"
+    },
+    {
+      "asset": "Supplementary Table 15",
+      "source_path": "reproduce/si_notes/S6_warning.tex",
+      "sha256": "ef5a7e9a91d0f184556b69e3b4545255b5f32daee5dc863596e28a8f45bccb94"
+    },
+    {
+      "asset": "Supplementary Table 16",
+      "source_path": "data/v13/warning/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "sha256": "c219c1a9e9704bd74e76a99569cda6d197255876f8de869887f248e98e6d7eb1"
+    },
+    {
+      "asset": "Supplementary Table 16",
+      "source_path": "data/v13/warning/stage2_blind_holdout_confirmation.csv",
+      "sha256": "914f7048de183d70af4e21b6191889750771908a770c09f2d3a11a6cae92f376"
+    },
+    {
+      "asset": "Supplementary Table 16",
+      "source_path": "data/v13/warning/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "sha256": "54583b4e3fea5caa5911e266d5bf26ec3e7816af8073998fb57f39e09875e6f5"
+    },
+    {
+      "asset": "Supplementary Table 16",
+      "source_path": "data/v13/warning/stage2_pre_outcome_regime_master_summary.csv",
+      "sha256": "96ed2d1257652e6f6070b8f47979b6483b21098b6ff4fb7a02de52d9754bf584"
+    },
+    {
+      "asset": "Supplementary Table 16",
+      "source_path": "data/v13/warning/stage2_rf_eulerian_warning.csv",
+      "sha256": "b635af9f4be32101d2272b27a084d37ed2cd2ce13b77224134a0687ce95dc0e1"
+    },
+    {
+      "asset": "Supplementary Table 16",
+      "source_path": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "asset": "Supplementary Table 17",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 17",
+      "source_path": "data/original/cure_or_seed_level_results.csv",
+      "sha256": "a29c4aa391537aa3017b35ab8ad4b8a1c50af0f436dc07c3ef63d39f4954cb67"
+    },
+    {
+      "asset": "Supplementary Table 18",
+      "source_path": "data/v5/stage2_cure_or_reproducible_ablation_and_sota.csv",
+      "sha256": "df0334268b75a1a53a54254bee0d59cade57a00707ca61e80cfe2f4536cb6b94"
+    },
+    {
+      "asset": "Supplementary Table 19",
+      "source_path": "data/v5/stage2_cure_or_small_sample_efficiency.csv",
+      "sha256": "8e4052b6c98986bf016797753fb735efd328bb53cc4a82112dea8150d03c9e3e"
+    },
+    {
+      "asset": "Supplementary Table 2",
+      "source_path": "data/v5/waveform_2x2_log_variance_decomposition.csv",
+      "sha256": "9f7fd1485e404646eb666ed36c017912f676d8bf9f259936312bc9305b33e1e4"
+    },
+    {
+      "asset": "Supplementary Table 20",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 20",
+      "source_path": "data/original/cure_or_seed_level_results.csv",
+      "sha256": "a29c4aa391537aa3017b35ab8ad4b8a1c50af0f436dc07c3ef63d39f4954cb67"
+    },
+    {
+      "asset": "Supplementary Table 21",
+      "source_path": "data/v9/transfer_source/stage3_bounded_cross_protein_transfer.csv",
+      "sha256": "7f3c91c21bcd93a542d03c7f252ad5763db70e26108ddad994bb8ae945fea663"
+    },
+    {
+      "asset": "Supplementary Table 22",
+      "source_path": "data/v5/waveform_finite_batch_Nw_scaling.csv",
+      "sha256": "6b5ed59f4b7dcd9fbcfdf9ec835ec3b096eebafc6adc1318c832492f4aac945b"
+    },
+    {
+      "asset": "Supplementary Table 22",
+      "source_path": "data/v5/waveform_highK_latency_benchmark.csv",
+      "sha256": "52252f04b72160975fb9290ab20a7f94696faf1437fd966868e59a2a366a3709"
+    },
+    {
+      "asset": "Supplementary Table 22",
+      "source_path": "data/v5/waveform_label_shift_robustness.csv",
+      "sha256": "5055cd6335024c73ef53db8ec6bcecb51eba7ef066bce8ef0936ee3c687c3386"
+    },
+    {
+      "asset": "Supplementary Table 23",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 23",
+      "source_path": "data/original/torchsig_round10_trajectory_summary.csv",
+      "sha256": "2095864a8191b8a0672e8183fc87e34071caab2844790210f2144d1f0c89e18b"
+    },
+    {
+      "asset": "Supplementary Table 24",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary Table 24",
+      "source_path": "data/original/torchsig_round10_trajectory_summary.csv",
+      "sha256": "2095864a8191b8a0672e8183fc87e34071caab2844790210f2144d1f0c89e18b"
+    },
+    {
+      "asset": "Supplementary Table 25",
+      "source_path": "data/v5/waveform_phase_diagram_2d_rows.csv",
+      "sha256": "2203a1e9f0bab3871f340455f5d308a682dbe9adfa939e0c7b0ec9ec39e20583"
+    },
+    {
+      "asset": "Supplementary Table 26",
+      "source_path": "data/v5/waveform_phase_diagram_2d_rows.csv",
+      "sha256": "2203a1e9f0bab3871f340455f5d308a682dbe9adfa939e0c7b0ec9ec39e20583"
+    },
+    {
+      "asset": "Supplementary Table 27",
+      "source_path": "data/v5/waveform_lambda_c_sensitivity.csv",
+      "sha256": "367766b79ffcf25367e272dff8de87e026e1f586243490418a4444628059da70"
+    },
+    {
+      "asset": "Supplementary Table 28",
+      "source_path": "data/v5/stage1_submodular_hyperparam_sensitivity.csv",
+      "sha256": "6ddd19f2366be099ea90f008818504e33e8809dd6fbee9dd8141fc5516bf94a8"
+    },
+    {
+      "asset": "Supplementary Table 29",
+      "source_path": "data/v5/stage3_his7_all496108_audit_summary.json",
+      "sha256": "1d04c5ebb463d8573f27f4e8a37c43a399c4eeb96ea9f50cded81708c82d1237"
+    },
+    {
+      "asset": "Supplementary Table 29",
+      "source_path": "data/v5/stage3_his7_all496108_disjoint_audit.csv",
+      "sha256": "16f5ac643ba5da25d201b4e80045fb24cebcf906f7f964b5882c379f8f56d413"
+    },
+    {
+      "asset": "Supplementary Table 3",
+      "source_path": "data/v13/recipe_distance_compatibility_by_seed.csv",
+      "sha256": "537b359ace91c598f3980bb0a316262c55b97022ff6a6c2fd7a27614b0b7dc83"
+    },
+    {
+      "asset": "Supplementary Table 3",
+      "source_path": "data/v13/recipe_dynamic_paired_rows.csv",
+      "sha256": "c26a1808809ee19bdccbe24f31b4eba6fbb90961d02d6711fe4fdbb25d9bcbfb"
+    },
+    {
+      "asset": "Supplementary Table 3",
+      "source_path": "data/v5/foundational_waveform_natural_recipes.csv",
+      "sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568"
+    },
+    {
+      "asset": "Supplementary Table 30",
+      "source_path": "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+      "sha256": "8e2c69815c7f554d3d5ed4f4e384bf492386ca7ee698b015d5e1b8889b71b565"
+    },
+    {
+      "asset": "Supplementary Table 31",
+      "source_path": "data/v5/genetics_his7_natural_prior_replay.csv",
+      "sha256": "93ae0e683a768618188005ea145045c2350421c0a8a8e68f32a5dc500cd78074"
+    },
+    {
+      "asset": "Supplementary Table 32",
+      "source_path": "data/v5/genetics_his7_natural_prior_replay.csv",
+      "sha256": "93ae0e683a768618188005ea145045c2350421c0a8a8e68f32a5dc500cd78074"
+    },
+    {
+      "asset": "Supplementary Table 33",
+      "source_path": "data/v5/stage3_layernorm_2x2_paired_tests.csv",
+      "sha256": "169c242e000d216b6cc27472e3a1271d231b3e93c09e376f94a4eaeaaeab0f95"
+    },
+    {
+      "asset": "Supplementary Table 34",
+      "source_path": "data/v9/transfer_source/stage3_bounded_cross_protein_transfer_paired_tests.csv",
+      "sha256": "f503251bfc21cd426358e9ba96da612c3ead3b18ee1460e91db624cc80cbc6b9"
+    },
+    {
+      "asset": "Supplementary Table 35",
+      "source_path": "data/v5/stage3_his7_rotated_isobudget_paired_tests.csv",
+      "sha256": "529b92767b9422b369f46cc70fe4187cea34c9ecbd0c502850b5c8bcde8d0af3"
+    },
+    {
+      "asset": "Supplementary Table 35",
+      "source_path": "data/v5/waveform_phase_diagram_paired_stats.csv",
+      "sha256": "ae783b1caa8530097fd58cbfd42de151b41c61da9ad12043166a6f928365ac53"
+    },
+    {
+      "asset": "Supplementary Table 36",
+      "source_path": "data/v13/monitor/monitor_all_seed_records.csv",
+      "sha256": "4dca0bce1bab863a33bea27565b9ada059ba3a7426b6ec3887123368ca63c6ea"
+    },
+    {
+      "asset": "Supplementary Table 36",
+      "source_path": "data/v13/monitor/monitor_complete_family_contrasts.csv",
+      "sha256": "d9bef58ca8a8d48b6d157e2fc93e4555b2edd70daa91cba0593a68cec4eea738"
+    },
+    {
+      "asset": "Supplementary Table 36",
+      "source_path": "data/v13/monitor/monitor_scope_summary.csv",
+      "sha256": "695ce0bc93aa335a78f905b8a3c093c99ee33b11ff9f898f783305c61ed77665"
+    },
+    {
+      "asset": "Supplementary Table 37",
+      "source_path": "data/v9/gate/confirmation/his7/policy_summary.csv",
+      "sha256": "4b0c1465352cbc9f7cc7357e1a4f2aa20568166653ca2c7903d34fc8ca1d456e"
+    },
+    {
+      "asset": "Supplementary Table 37",
+      "source_path": "data/v9/gate/confirmation/rf/policy_summary.csv",
+      "sha256": "75553629e96daedb6e39761665251dbced1144be8982be6432da2582e6621771"
+    },
+    {
+      "asset": "Supplementary Table 37",
+      "source_path": "data/v9/gate/results/his7/policy_summary.csv",
+      "sha256": "d70679d5f5d900f9deec1edc1ed6ae8a10907ff7a006a8cc8ddbaaedff2ca401"
+    },
+    {
+      "asset": "Supplementary Table 37",
+      "source_path": "data/v9/gate/results/rf/policy_summary.csv",
+      "sha256": "4f666dd24461f86b4382531e9916a55e7b04af9c6b449981020a1f2b9f01d64f"
+    },
+    {
+      "asset": "Supplementary Table 38",
+      "source_path": "data/v9/gate/confirmation/his7/paired_inference.csv",
+      "sha256": "55cd02a98c837d1306009c461efbc9d2b8251839fab0885044d10776867f3a9a"
+    },
+    {
+      "asset": "Supplementary Table 38",
+      "source_path": "data/v9/gate/confirmation/rf/paired_inference.csv",
+      "sha256": "de4b1118ab4b482f79b4cee2acbf6420396f295a5b43f3f336c6f98624653f2f"
+    },
+    {
+      "asset": "Supplementary Table 38",
+      "source_path": "data/v9/gate/results/his7/paired_inference.csv",
+      "sha256": "ab460ac0023d19ae2272b5fe8fd225b3e7f01b25b939f714d870e1dd4c03763f"
+    },
+    {
+      "asset": "Supplementary Table 38",
+      "source_path": "data/v9/gate/results/rf/paired_inference.csv",
+      "sha256": "780a92d5073f8a555291f7e80c151274f6e82f6d0860610a6dea4a04fe3ba97e"
+    },
+    {
+      "asset": "Supplementary Table 39",
+      "source_path": "data/v9/gate/summary/gate_condition_vs_fixed.csv",
+      "sha256": "d6049f7ca46d69daa04337eed3f34a483781417d41a10eae485af7988d46ae40"
+    },
+    {
+      "asset": "Supplementary Table 4",
+      "source_path": "data/v5/foundational_vision_8cls_resnet_shell.csv",
+      "sha256": "e0229d0082e360e7f1227484e6cf375a3938527116c840df43d2f8d960f54558"
+    },
+    {
+      "asset": "Supplementary Table 4",
+      "source_path": "data/v5/foundational_vision_pixel_cifar10_shell.csv",
+      "sha256": "432841ab52c6ac24440fbc6d2f9d1c5e32773c06ab9b568fd58b29bc0db56346"
+    },
+    {
+      "asset": "Supplementary Table 4",
+      "source_path": "data/v5/foundational_vision_resnet18_cifar10_shell.csv",
+      "sha256": "66d0f391f18f46a30551131f9faef5cfec146f0ae71d85ab5a4e57a9d78da2b0"
+    },
+    {
+      "asset": "Supplementary Table 40",
+      "source_path": "data/v9/protein_counts/protein_sample_counts.csv",
+      "sha256": "ccf1e25039a53c93d1981da584d5ba76c5a196c94ecd55ec02c7af8012a6f551"
+    },
+    {
+      "asset": "Supplementary Table 41",
+      "source_path": "data/v9/transfer/transfer_cohort_metadata.csv",
+      "sha256": "4444a3dc42ac17426787d45dec24e8490970756bc9834d1f5e2a5f4a05130513"
+    },
+    {
+      "asset": "Supplementary Table 41",
+      "source_path": "data/v9/transfer/transfer_task_denominators.csv",
+      "sha256": "57e8541f0ac089e1bb040182662ae40c0feab358df2b92ee82573acb4202dbee"
+    },
+    {
+      "asset": "Supplementary Table 42",
+      "source_path": "data/v10/certificate_parameters.json",
+      "sha256": "dc67ddafb82c35938d198e86efc7d13375ede830888604f2c47c10bec435a24e"
+    },
+    {
+      "asset": "Supplementary Table 42",
+      "source_path": "data/v10/v10_three_tier_certificate_tightness.csv",
+      "sha256": "b9d46bd4a2e4b547d4d53aca8c3a1f771aa5e2b7f9562373f0de6ce4a394a11c"
+    },
+    {
+      "asset": "Supplementary Table 43",
+      "source_path": "data/v11/holdout_calibration_environment_means.csv",
+      "sha256": "c1e64dfb6838656db3b98034fdedda4e019932be28076c4c80c8d0e873327946"
+    },
+    {
+      "asset": "Supplementary Table 43",
+      "source_path": "data/v11/holdout_calibration_family_contrasts.csv",
+      "sha256": "ebabf312dc2fb6d31822db584a4ac7429361a39507ffe5729c07d9dbe7c4b6a4"
+    },
+    {
+      "asset": "Supplementary Table 43",
+      "source_path": "data/v11/holdout_calibration_summary.csv",
+      "sha256": "c1b1b77a808c7338f4be97d6e1e7d0114c74b32452674cef28c531629d0e5183"
+    },
+    {
+      "asset": "Supplementary Table 43",
+      "source_path": "data/v13/warning/holdout_calibration_corrected_rows.csv",
+      "sha256": "92930ead3dc05a7c6b63add9510f0b403487d39d46da797e23c9c370a1f79cb6"
+    },
+    {
+      "asset": "Supplementary Table 43",
+      "source_path": "data/v13/warning/warning_seed_denominators.csv",
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "asset": "Supplementary Table 44",
+      "source_path": "data/v11/cohort_transition_summary.csv",
+      "sha256": "2558e0c007c710f5ceb1061343e47367546003606b7cd01a2dd67f8610221f4d"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+      "sha256": "b4aba70ba0087266d2d947a0c535eee958ed89483d2fcd92a121c88d6cc77d1d"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v11/closed_loop_contrasts.csv",
+      "sha256": "9954f672626deecd60ed63e3feaa3a1ad94f4a7504d6c32fa737c03c9af5d9c7"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v11/closed_loop_summary.csv",
+      "sha256": "aead3b23753cf49050a10db978c67f249515a99ec03409f8924e25bb2a427c50"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v11/rf_confirmation_contrasts.csv",
+      "sha256": "1e20e1ed756844da38206b2a5d7531d57291b046cc9d4e286e85d5114967663f"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v11/rf_confirmation_summary.csv",
+      "sha256": "5da1ed43835d12e2292847f5f687d4b9547ba7b32187c4ab22488caf95bdf366"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v11/rf_fixed192_contrasts.csv",
+      "sha256": "2d44f72be8ed1836aa6854afa1b9a64a6325368e9de0a423b4425feda65c6ced"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v12/rf192_half_empty_contrast_summary.csv",
+      "sha256": "7adf1beb1f316a40b994acb3dfdb2fd1aa5743fa611aa03fa02b02700fc21795"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v12/rf192_half_empty_summary.csv",
+      "sha256": "9949003dadce31dddb08c4c78a5787d0ec930655f6d9896d0da1032b5a54839a"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v13/support/closedloop_timing_summary.csv",
+      "sha256": "7a0fbe421c1fb596e3fb8b8e7674511ec5ec62af5c6df0dd3f3d416a380edddc"
+    },
+    {
+      "asset": "Supplementary Table 45",
+      "source_path": "data/v13/support/rf192_b32_half_empty_contrasts.csv",
+      "sha256": "2b6d75c56c3360bbcf91472a1fe1cd96d8406ebb69c664c437970364580e8012"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v11/his7_budget_interactions.csv",
+      "sha256": "cb43e571d1b447669a9697fcdd940a8b50d9bb962eb4f1fc2b59d821b5f1b3d6"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v11/his7_fixed_total_contrasts.csv",
+      "sha256": "265cb4291282a02c7eb08f9f783b18fcc1c72f8182b1581ad378b5bcacf9bce9"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v11/his7_fixed_total_summary.csv",
+      "sha256": "96c4ce4b4d67c19c2cfc45b6e2cb642a673ee9abc071855f945497be36302b6a"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v11/his7_protocol_definitions.csv",
+      "sha256": "e962d6e4ce3d710f625f579e1ece6fc87b80f2589961ad41d4e107dc0f621ef2"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v12/his7_two_empty_change_summary.csv",
+      "sha256": "20917e27e4f42c47ce247216fc672304ae53955e03909e46947122c125798ba8"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v12/his7_two_empty_policy_seed_means.csv",
+      "sha256": "2adce7d4740c8a4532265ce13dc081635fe57e4ad47d2c1a0778dee18dff813e"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v12/his7_two_empty_policy_summary.csv",
+      "sha256": "a0a4e1de8b2ba52deec855e8ff3fc6b7a2311234cf9ab130cc94f8e85469fcbe"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v13/support/his7_two_empty_net_gain_contrasts.csv",
+      "sha256": "c1d820d808b7923d66a235473c1897b78b01f7f6c3ad7eb121e3c473f975c8c4"
+    },
+    {
+      "asset": "Supplementary Table 46",
+      "source_path": "data/v13/support/his7_two_empty_net_gain_summary.csv",
+      "sha256": "8140c28ac9cff439db013dcb8f02e060e0493be92da2b05fa72cbb578660b72c"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v14/his7_factorial/factorial_rows.csv",
+      "sha256": "00eaa51ddf2e7fce1414de3b4204992f5fdcf89bad8568202ea3e705f06e555c"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v14/his7_factorial/policy_summary.csv",
+      "sha256": "163deedda2a2268d5430123cddca35b53767c2354331b9848bca6373cb9d0eec"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v14/his7_factorial/primary_component_contrasts.csv",
+      "sha256": "f9511b98fdf245e2447fab825403bfb5d2808c6d6427872418196e59e1f6b45d"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v14/his7_factorial/primary_component_seed_differences.csv",
+      "sha256": "9757ca51bf67f23262061a4e47b97f8afaf7e8fe20770db83ad0538d26ef73a6"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v14/his7_factorial/protocol.json",
+      "sha256": "f8b4defe5390266bf2a7ba8d84e6ed55c5aa8f804686cbf13b5bd2a0a490a6fc"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v14/his7_factorial/query_records.csv",
+      "sha256": "9d4a8c1d73c302cbd7515f8425e62ee5cde4bbd2288e492db42fb7f1958c0d0d"
+    },
+    {
+      "asset": "Supplementary Table 47",
+      "source_path": "data/v15/component_sensitivity/component_sensitivity.csv",
+      "sha256": "f9339fce323a0026fba5f0a7f9da010ac4d5ca7228048ca4e6d9e86a06cd2e31"
+    },
+    {
+      "asset": "Supplementary Table 48",
+      "source_path": "data/v15/matched_formation/analysis_summary.json",
+      "sha256": "e473e4df4924d165117b73852aae7f1161e0c2fa36be913f76d843e2f9c5f22b"
+    },
+    {
+      "asset": "Supplementary Table 48",
+      "source_path": "data/v15/matched_formation/anchor_cohort_summary.csv",
+      "sha256": "014513cd096ddbe267aadfdf14053d9dce58c30b202bbaa0421897bd3b179761"
+    },
+    {
+      "asset": "Supplementary Table 48",
+      "source_path": "data/v15/matched_formation/anchor_matching_diagnostics.json",
+      "sha256": "7f16d5947d11ca08d515f61005e8c32bbe27dc13cccfb05de3422f481fcb35cb"
+    },
+    {
+      "asset": "Supplementary Table 48",
+      "source_path": "data/v15/matched_formation/paired_seed_contrasts.csv",
+      "sha256": "b01cf5d505c87feb043de7f09d2348c8dbb3f8c5a6a60347a5ddd903706f1ba4"
+    },
+    {
+      "asset": "Supplementary Table 48",
+      "source_path": "data/v15/matched_formation/protocol_freeze.json",
+      "sha256": "1ab2e1d829742dc53e329bc484a7cde4a1d8516968bb1f05b7057548276d19b8"
+    },
+    {
+      "asset": "Supplementary Table 48",
+      "source_path": "data/v15/matched_formation/seed_metrics.csv",
+      "sha256": "bcf91c66a35098111f6f6a2e5bb709154188290c9c3244774256a39918155549"
+    },
+    {
+      "asset": "Supplementary Table 5",
+      "source_path": "data/v5/genetics_natural_discrete_shell_ge.csv",
+      "sha256": "60eec289b01d737ee87f572a872b50b748464c557ecc572daa26abb6ba3b3469"
+    },
+    {
+      "asset": "Supplementary Table 6",
+      "source_path": "data/v5/stage3_layernorm_2x2_and_k_decodability.csv",
+      "sha256": "42ebe8dd8da5c5c2ade51a05611dc97d26b5120705827df188ae82cd04c314b0"
+    },
+    {
+      "asset": "Supplementary Table 7",
+      "source_path": "data/v13/physical_arrival_censoring_rows.csv",
+      "sha256": "b07e8ac61adc736b362032d9f1b68087103c49fa7c5190b5759961695cc70b11"
+    },
+    {
+      "asset": "Supplementary Table 7",
+      "source_path": "data/v13/physical_arrival_metrics.csv",
+      "sha256": "48f5fa0e51927cfc7b50fe2a14fdb864fdf8ac4b7852643d3154c0670e672772"
+    },
+    {
+      "asset": "Supplementary Table 7",
+      "source_path": "data/v13/review_inputs/review_pa.csv",
+      "sha256": "3a9c19dba8273bf13c5afe87fb42e61f000ee00de4fbe811a470149fb74de4e1"
+    },
+    {
+      "asset": "Supplementary Table 7",
+      "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "asset": "Supplementary Table 8",
+      "source_path": "data/v5/foundational_modern_backbones_hysteresis.csv",
+      "sha256": "4529c03d46717e75264fdc929d7db7509f42b5cc9014e151f0a29bdcd36c73c0"
+    },
+    {
+      "asset": "Supplementary Table 9",
+      "source_path": "archive/source_numeric_excerpts.md",
+      "sha256": "82466bcbdef38a47bcf50cfa1950d440134a5661ca5d2e0b5c2202b22c212713"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/anchor_cohort_summary.csv",
+      "sha256": "014513cd096ddbe267aadfdf14053d9dce58c30b202bbaa0421897bd3b179761"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2401.npz",
+      "sha256": "33e3c305e68fadb0bacd1cc08d9923f04f68f8f4e6dfd076c3d4d0a6e6c742bf"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2402.npz",
+      "sha256": "7ad7aec7f94afccc3b376c73f9e300af2ac0a4ed064c764695a805b13cabeea0"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2403.npz",
+      "sha256": "5716f8d0f88b8d51574b846d89321fcb3c7f934754254fd9f750296ca2bef308"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2404.npz",
+      "sha256": "7f539df5ec52dbd4191cfff644dc2f6a3b3c1d533a7ddb1458c4a536e36a13a7"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/cohorts/seed2405.npz",
+      "sha256": "aa4b2237c8b1e5b1bb0bc2c3cf31f6f3423e81b13cc1d494d0f2713751677326"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/protocol_freeze.json",
+      "sha256": "1ab2e1d829742dc53e329bc484a7cde4a1d8516968bb1f05b7057548276d19b8"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/risk_curves.csv",
+      "sha256": "5f267bee54f159662e7930ad3fa9be5790d603bc910df9db61bdb899bbbcd243"
+    },
+    {
+      "asset": "Supplementary_Fig1",
+      "source_path": "data/v15/matched_formation/seed_metrics.csv",
+      "sha256": "bcf91c66a35098111f6f6a2e5bb709154188290c9c3244774256a39918155549"
+    },
+    {
+      "asset": "Supplementary_Fig2",
+      "source_path": "data/his7_mechanism/allocation_by_seed.csv",
+      "sha256": "c90125ec90ed19d4dd92a7fee78054aea91144c218e4e5aa1ebab39f83355e34"
+    },
+    {
+      "asset": "Supplementary_Fig2",
+      "source_path": "data/his7_mechanism/initial_by_seed.csv",
+      "sha256": "d2f5a1322edeadbd19247942c5050d2122f480ed22474c5b201f7310dbc88f12"
+    },
+    {
+      "asset": "Supplementary_Fig2",
+      "source_path": "data/his7_mechanism/reset_by_seed_and_group.csv",
+      "sha256": "5cec88f6e278aafdbdb72565339c7801b64dc3c11a70ae8c0d2f27b81ba42b8a"
+    },
+    {
+      "asset": "Supplementary_Fig2",
+      "source_path": "data/his7_mechanism/test_by_seed.csv",
+      "sha256": "7daaf1cbf0d1e6b26253d182b3352cd9e9d7fd0caa76c1f48acacfd8797a9a51"
+    },
+    {
+      "asset": "V13_geometry_arrival_audit",
+      "source_path": "data/v13/review_inputs/provenance.json",
+      "sha256": "92a3c031c0ac25c0954b5a48dd1abb83a235ed81ffce9e3e4933e607ce9364d1"
+    },
+    {
+      "asset": "V13_geometry_arrival_audit",
+      "source_path": "data/v13/review_inputs/review_pa.csv",
+      "sha256": "3a9c19dba8273bf13c5afe87fb42e61f000ee00de4fbe811a470149fb74de4e1"
+    },
+    {
+      "asset": "V13_geometry_arrival_audit",
+      "source_path": "data/v5/foundational_waveform_natural_recipes.csv",
+      "sha256": "4d30c8301ce4566c80155b6689256e9c207b1439957d98645cad44ae27ac1568"
+    },
+    {
+      "asset": "V13_geometry_arrival_audit",
+      "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v5/physical_rf_local_moment_arrival.csv",
+      "sha256": "e26fbc33e074fe12a8387a555324ea8570452ad5201bbd728c7f9982e2089fc6"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v5/stage2_blind_holdout_confirmation.csv",
+      "sha256": "c8e24a1056969e800c8362324d708804ba961502ab52c1a1e89c0b8ab0ff029f"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/gamma_selection_contrasts.csv",
+      "sha256": "e93f230098b89411b81c45d528e0b0605669a6aa6825dca7441b8f141204e743"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/gamma_selection_environment_summary.csv",
+      "sha256": "d1b67b2e164538d373ec4c824dd7b03e0973640bd7c4495836d448b524b90d0c"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/gamma_selection_family_summary.csv",
+      "sha256": "3f42172b2c31fe8ad5f5159f3fca71507d97e1b6be5eb03f1fcb1c4384091f40"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/gamma_selection_replay.json",
+      "sha256": "8745c58b361337bd534f3a11b97ba9518315d453fa84e452ddb6e6e30fd5942b"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/gamma_selection_seed_rows.csv",
+      "sha256": "782953adf2eeaac0f98890479832f07036b771126558a31392d89274769e8008"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/gamma_selection_strategy_summary.csv",
+      "sha256": "3b2a0cde901c4d28ae999d19d384adec78e96b4a88ef8078838921571ee439a8"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/physical_arrival_metric_audit.csv",
+      "sha256": "1cb79833aa77877f5483e1f525c2589c43659a325d57dc3f68d547b5ce9bc7b8"
+    },
+    {
+      "asset": "V7_existing_result_analyses",
+      "source_path": "data/v7/physical_arrival_metric_audit.json",
+      "sha256": "099604f2d51a53d32231c25b1429f261ccdf40fdfde6544b76ef72381f653abd"
+    }
+  ],
+  "derived_tables": [
+    {
+      "path": "tables/Fig1_factorial_all_metrics.csv",
+      "asset": "Fig1",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/waveform_2x2_log_variance_decomposition.csv"
+      ],
+      "sha256": "f58f0ffdf492f31d278fb9fb7d08dac3da86adfdd9d9594749dbb84e8127f881"
+    },
+    {
+      "path": "tables/Fig1_recipe_all_metrics.csv",
+      "asset": "Fig1",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/waveform_2x2_log_variance_decomposition.csv"
+      ],
+      "sha256": "322f4eee7b1339306eaed60a216d8aeea7015a11969880b6b2ee48a47adb489f"
+    },
+    {
+      "path": "tables/Fig2_physical_arrival_rows.csv",
+      "asset": "Fig2",
+      "inputs": [
+        "data/v5/physical_rf_local_moment_arrival.csv"
+      ],
+      "sha256": "c6b96a06d20425b2b1ed5fde2da6db50e93b0632bd580f4f6f17ccdd90baa855"
+    },
+    {
+      "path": "tables/Fig2_physical_arrival_summary.csv",
+      "asset": "Fig2",
+      "inputs": [
+        "data/v5/physical_rf_local_moment_arrival.csv"
+      ],
+      "sha256": "d6b7510d1ad39c43e7ccf25d7547a81a43768df6770b8ccda9155ef41e022c9d"
+    },
+    {
+      "path": "tables/Fig3_mechanism_ladder.csv",
+      "asset": "Fig3",
+      "inputs": [
+        "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv"
+      ],
+      "sha256": "74dcf20ff015956aa2f0c8366b244f3a215d6d793ac98a76d885db68b076ddb3"
+    },
+    {
+      "path": "tables/Fig3_RF_forecasts_all_models.csv",
+      "asset": "Fig3",
+      "inputs": [
+        "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+        "data/v5/stage2_rf_eulerian_forecast.csv"
+      ],
+      "sha256": "af3ecbc163bc231c66fa084caab02ef02392e16c05627d5142847b07f9349586"
+    },
+    {
+      "path": "tables/Fig3_RF_warning_all_monitors.csv",
+      "asset": "Fig3",
+      "inputs": [
+        "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+        "data/v5/stage2_rf_eulerian_forecast.csv",
+        "data/v5/stage2_rf_eulerian_warning.csv"
+      ],
+      "sha256": "7c8d233cb11994296cde202ec61e8ae5ed370d34b944936d1cacc8c7b3ea8d75"
+    },
+    {
+      "path": "tables/Fig3_CURE_nested_seed_results.csv",
+      "asset": "Fig3",
+      "inputs": [
+        "data/original/v7_diagnostics/warning_nested_channel_by_seed.csv",
+        "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+        "data/v5/stage2_rf_eulerian_forecast.csv",
+        "data/v5/stage2_rf_eulerian_warning.csv"
+      ],
+      "sha256": "c0290e1c3d0410578ddb70431de6decd6832d243b0d4e3a4e4c02e5b0de852d1"
+    },
+    {
+      "path": "tables/Fig3_CURE_nested_pooled_counts.csv",
+      "asset": "Fig3",
+      "inputs": [
+        "data/original/v7_diagnostics/warning_nested_channel_by_seed.csv",
+        "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+        "data/v5/stage2_rf_eulerian_forecast.csv",
+        "data/v5/stage2_rf_eulerian_warning.csv"
+      ],
+      "sha256": "85a267256ccb666b69bbf99b569fb7399a4a8d6e3aaa178e8ba18d9c9d5e5f05"
+    },
+    {
+      "path": "tables/Fig4_Development_diagnostics.csv",
+      "asset": "Fig4",
+      "inputs": [
+        "data/v5/stage2_pre_outcome_regime_master_summary.csv"
+      ],
+      "sha256": "f2240fe2ecdf3ae21b5ce9517a42e5da22cd262fe94dd77a367f92bd9a03b2fe"
+    },
+    {
+      "path": "tables/Fig4_Blind_Holdout_diagnostics.csv",
+      "asset": "Fig4",
+      "inputs": [
+        "data/v5/stage2_pre_outcome_regime_master_summary.csv"
+      ],
+      "sha256": "7f4a3d7dc0df4b51c42d4542e3352b8c0fbb2320e821306c924254907d857d83"
+    },
+    {
+      "path": "tables/Fig4_frozen_choice_family_gains.csv",
+      "asset": "Fig4",
+      "inputs": [
+        "data/v5/stage2_blind_holdout_confirmation.csv",
+        "data/v5/stage2_pre_outcome_regime_master_summary.csv",
+        "data/v7/gamma_selection_family_summary.csv",
+        "data/v7/gamma_selection_strategy_summary.csv",
+        "data/v13/monitor/monitor_complete_family_differences.csv",
+        "data/v13/monitor/monitor_scope_summary.csv"
+      ],
+      "sha256": "b2a48ef0b5df82926eacbd4ac0fd4751b27a10269bdec33b7429d60cdfb37342"
+    },
+    {
+      "path": "tables/Fig4_protein_transfer_all_models.csv",
+      "asset": "Fig4",
+      "inputs": [
+        "data/v5/stage2_blind_holdout_confirmation.csv",
+        "data/v5/stage2_pre_outcome_regime_master_summary.csv",
+        "data/v7/gamma_selection_family_summary.csv",
+        "data/v7/gamma_selection_strategy_summary.csv",
+        "data/v13/monitor/monitor_complete_family_differences.csv",
+        "data/v13/monitor/monitor_scope_summary.csv",
+        "data/v9/transfer_source/stage3_bounded_cross_protein_transfer.csv"
+      ],
+      "sha256": "a4cfa30ee6d2f3abd7baa13118b7c39535be71f16ba7a7da404ec71ea5e571d2"
+    },
+    {
+      "path": "tables/Fig5_original_support_seed_means.csv",
+      "asset": "Fig5",
+      "inputs": [
+        "data/original/torchsig_round10_trajectory_summary.csv"
+      ],
+      "sha256": "1c7f098403cfa832a0ca21f9a12e863c341c5f1c68fb7b36337cd6ae094cd900"
+    },
+    {
+      "path": "tables/Fig5_original_gain_decomposition.csv",
+      "asset": "Fig5",
+      "inputs": [
+        "data/original/torchsig_round10_trajectory_summary.csv",
+        "data/original/training_gain_decomposition.csv"
+      ],
+      "sha256": "d765b7390f35752111dfc23436f25f6cb3a69294e8d60a4a4b5163d3e0c033f9"
+    },
+    {
+      "path": "tables/Fig5_RF_hazard_minus_coverage.csv",
+      "asset": "Fig5",
+      "inputs": [
+        "data/original/torchsig_round10_trajectory_summary.csv",
+        "data/original/training_gain_decomposition.csv",
+        "data/v5/waveform_phase_diagram_2d_rows.csv"
+      ],
+      "sha256": "047968452df27ac0a09a3b7a9bac17722f6bd0da5416c374cc7213ab784d95cb"
+    },
+    {
+      "path": "tables/Fig5_RF_allocation_seed_means.csv",
+      "asset": "Fig5",
+      "inputs": [
+        "data/original/torchsig_round10_trajectory_summary.csv",
+        "data/original/training_gain_decomposition.csv",
+        "data/v5/waveform_phase_diagram_2d_rows.csv"
+      ],
+      "sha256": "c2116c9af8c03493131ad8bb271b4a5c036ec473c7967c3217d80e08534cb877"
+    },
+    {
+      "path": "tables/Fig6_rf_results_seed_means.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "cd1c0a4ed0a110bb36d252cdcafc85e90ca80d6f67e6f69a729918ca2e338fdd"
+    },
+    {
+      "path": "tables/Fig6_rf_results_all_rows.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "eb345e534bf668495913256c7bb45fc7dea683dd2a868e5d81450f0a7456be8d"
+    },
+    {
+      "path": "tables/Fig6_rf_confirmation_seed_means.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "2a85349d15b4e2c3c7f3b209074adcb1b9f266cbd278ebc9bf0abfa18363a736"
+    },
+    {
+      "path": "tables/Fig6_rf_confirmation_all_rows.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "de4f1be5b7ac07ffd93348be43643b20e3fb9b2931d2ba702a85cfcf762a1dfa"
+    },
+    {
+      "path": "tables/Fig6_RF_fresh_support_Support_only.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "b2d6683ede89b9fe5db8bd1ee02d4749b8101fd474729fbb00973bdec685584d"
+    },
+    {
+      "path": "tables/Fig6_RF_fresh_support_Fixed_mix.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "34c35339ef2c8cf1d83b193ff4a6879576a4821a841a00a8faa6b6fae0d0035d"
+    },
+    {
+      "path": "tables/Fig6_RF_fresh_support_TypiClust_shared.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "75522910c4b671e99248154ee40d517da745332571473fd7dd34ae90bcd3f84b"
+    },
+    {
+      "path": "tables/Fig6_rf_fresh_paired_contrasts.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v9/gate/confirmation/rf/paired_inference.csv",
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "7e7360844722cabf6870e78938e1c18abf43a3b69e7e870cb17af2013ee20ab0"
+    },
+    {
+      "path": "tables/Fig6_measured_landscape_absolute_errors.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/genetics_his7_natural_prior_replay.csv",
+        "data/v9/gate/confirmation/rf/paired_inference.csv",
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "4d115e0ac2b535223c98508b937dea493b544c2f4a813e39580749237f2793a5"
+    },
+    {
+      "path": "tables/Fig6_measured_landscape_error_differences.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/genetics_his7_natural_prior_replay.csv",
+        "data/v9/gate/confirmation/rf/paired_inference.csv",
+        "data/v9/gate/confirmation/rf/rows.csv",
+        "data/v9/gate/results/rf/rows.csv"
+      ],
+      "sha256": "a0c7f4a9ce5a42151efae30d6eec12b2bc35328ccb1315f9751ea8e00cb8fa02"
+    },
+    {
+      "path": "tables/ED1_natural_recipe_seed_rows.csv",
+      "asset": "ED_Fig1",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/waveform_2x2_log_variance_decomposition.csv"
+      ],
+      "sha256": "b80585701fee83cffb44b5649b98f13e3c8cd498ceb0437354182b47eb131923"
+    },
+    {
+      "path": "tables/ED1_factorial_seed_rows.csv",
+      "asset": "ED_Fig1",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/waveform_2x2_log_variance_decomposition.csv"
+      ],
+      "sha256": "791c2ada99f1592ab03e4d38c81a7a1a167121169bf3e78a2a725ae0f6a50e1f"
+    },
+    {
+      "path": "tables/ED2_1_summary.csv",
+      "asset": "ED_Fig2",
+      "inputs": [
+        "data/v5/foundational_vision_8cls_resnet_shell.csv"
+      ],
+      "sha256": "5d461f14d0e954364836d8b8c3afd837a268ca8096cb205fbbebc5839accfbc8"
+    },
+    {
+      "path": "tables/ED2_2_summary.csv",
+      "asset": "ED_Fig2",
+      "inputs": [
+        "data/v5/foundational_vision_8cls_resnet_shell.csv",
+        "data/v5/foundational_vision_pixel_cifar10_shell.csv"
+      ],
+      "sha256": "d8c9d546e8e9686179e92fc2ffcb93c98d5e08de5ed9cdc6314377ad84a281be"
+    },
+    {
+      "path": "tables/ED2_3_summary.csv",
+      "asset": "ED_Fig2",
+      "inputs": [
+        "data/v5/foundational_vision_8cls_resnet_shell.csv",
+        "data/v5/foundational_vision_pixel_cifar10_shell.csv",
+        "data/v5/foundational_vision_resnet18_cifar10_shell.csv"
+      ],
+      "sha256": "8ac65ba6568fe3c54e02df585cd1339a9df456a02425062aaaa5d0df10e7c75a"
+    },
+    {
+      "path": "tables/ED3_architecture_path_summary.csv",
+      "asset": "ED_Fig3",
+      "inputs": [
+        "data/v5/foundational_modern_backbones_hysteresis.csv"
+      ],
+      "sha256": "35b0cb4880b54700c6d438c140b4b1fee6d310028db8312648df3ce0bb42f0fb"
+    },
+    {
+      "path": "tables/ED4_protein_factorial_all_metrics.csv",
+      "asset": "ED_Fig4",
+      "inputs": [
+        "data/v5/stage3_layernorm_2x2_and_k_decodability.csv"
+      ],
+      "sha256": "208991dfe4adbe7732889d1ae25a9dbe9a55f1b8f5f664cf290b1cbf480aa30f"
+    },
+    {
+      "path": "tables/ED6_gate_scale_seed_means.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/waveform_lambda_c_sensitivity.csv"
+      ],
+      "sha256": "af212c255c083f42d0115bf68839f37d912a9f4f86d60df482817d6fba44905b"
+    },
+    {
+      "path": "tables/ED6_HIS7_results_error_seed_means.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "ea5758fa6764cf2e3c4a14c4659ca3ccafa7fc1b1ddea8564e3bf979f404dbe5"
+    },
+    {
+      "path": "tables/ED6_HIS7_results_all_rows.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "6cf686ebfb68f3ec62275d5a63245a5d66827f5f431b1b108d1191a21b77b70c"
+    },
+    {
+      "path": "tables/ED6_HIS7_confirmation_error_seed_means.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/confirmation/his7/rows.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "736371b1c0acb3bd17d458bf33b1496780ecde7971cc7de9430a2dc2070d826a"
+    },
+    {
+      "path": "tables/ED6_HIS7_confirmation_all_rows.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/confirmation/his7/rows.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "0f1a8ea6fccf21dead80f30333bf658bf78359813c3ac61db56d8039def3c6d7"
+    },
+    {
+      "path": "tables/ED6_natural_cellwise_regret.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/genetics_his7_natural_prior_replay.csv",
+        "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/confirmation/his7/rows.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "d369e38a6eaafb919966b8c71e38376c9d8a47d38f427888a10b95319e60588a"
+    },
+    {
+      "path": "tables/ED6_HIS7_results_top80.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/genetics_his7_natural_prior_replay.csv",
+        "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/confirmation/his7/rows.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "74960e07ac824484d6608344ff0e5c7562313993c3e5d8042f8a85cca0e62d43"
+    },
+    {
+      "path": "tables/ED6_HIS7_confirmation_top80.csv",
+      "asset": "Supporting acquisition analyses",
+      "inputs": [
+        "data/v5/genetics_his7_natural_prior_replay.csv",
+        "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+        "data/v5/waveform_lambda_c_sensitivity.csv",
+        "data/v9/gate/confirmation/his7/rows.csv",
+        "data/v9/gate/results/his7/rows.csv"
+      ],
+      "sha256": "3d10efc755adfe9fa68c7ebbd02cd6abfd2ddf090ffbdd0755d004072edf1067"
+    },
+    {
+      "path": "tables/ED_Table1_schedule_arrival.csv",
+      "asset": "ED_Table1",
+      "inputs": [
+        "data/v5/physical_rf_local_moment_arrival.csv"
+      ],
+      "sha256": "d6b7510d1ad39c43e7ccf25d7547a81a43768df6770b8ccda9155ef41e022c9d"
+    },
+    {
+      "path": "tables/ED_Table1_overall_arrival.csv",
+      "asset": "ED_Table1",
+      "inputs": [
+        "data/v5/physical_rf_local_moment_arrival.csv"
+      ],
+      "sha256": "e4a3216547100421c6dfb08ab68c89e8d591d8530311be219772a20e59ab1bda"
+    },
+    {
+      "path": "tables/ED_Table2_original_registered_seed_results.csv",
+      "asset": "ED_Table2",
+      "inputs": [
+        "data/original/cure_or_path_level_results.csv",
+        "data/original/cure_or_seed_level_results.csv",
+        "data/original/v7_diagnostics/warning_nested_channel_summary.csv"
+      ],
+      "sha256": "8069f1fec021821ecda133dc2b42b7b804b65a28ae1acb6617a19f31b0a1c966"
+    },
+    {
+      "path": "tables/ED_Table2_original_nested_warning.csv",
+      "asset": "ED_Table2",
+      "inputs": [
+        "data/original/cure_or_path_level_results.csv",
+        "data/original/cure_or_seed_level_results.csv",
+        "data/original/v7_diagnostics/warning_nested_channel_summary.csv"
+      ],
+      "sha256": "5e79f57b3e92de00fcc7c57975f7dcc3b108b4e02c795f7b6de1a6d35f777717"
+    },
+    {
+      "path": "tables/ED_Table2_archived_summary_warning.csv",
+      "asset": "ED_Table2",
+      "inputs": [
+        "data/original/cure_or_path_level_results.csv",
+        "data/original/cure_or_seed_level_results.csv",
+        "data/original/v7_diagnostics/warning_nested_channel_summary.csv",
+        "data/v5/stage2_cure_or_reproducible_ablation_and_sota.csv"
+      ],
+      "sha256": "8d815e855a53f7841ef80b8b3eb0cef613d895e7f3c5b1b7b02736436ca0c716"
+    },
+    {
+      "path": "tables/ED_Table3_development_and_holdout.csv",
+      "asset": "ED_Table3",
+      "inputs": [
+        "data/v5/stage2_pre_outcome_regime_master_summary.csv"
+      ],
+      "sha256": "04ae2d5a855396f00655ae46e28db1b116cab750ca1ddce09c2dd74ca6cae479"
+    },
+    {
+      "path": "tables/ED_Table4_RF_policies.csv",
+      "asset": "ED_Table4",
+      "inputs": [
+        "data/v5/waveform_phase_diagram_2d_rows.csv"
+      ],
+      "sha256": "a68243033155fb7e734b5f5e9c10bda1a97d77a18009d2f9c7e91865db8b7ef0"
+    },
+    {
+      "path": "tables/ED_Table4_HIS7_policies.csv",
+      "asset": "ED_Table4",
+      "inputs": [
+        "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+        "data/v5/waveform_phase_diagram_2d_rows.csv"
+      ],
+      "sha256": "e4d0801fff836603e3bf640510ba4bf8203a0ca7787998cb524e519223e61bc0"
+    },
+    {
+      "path": "tables/ED_Table4_natural_seed_means.csv",
+      "asset": "ED_Table4",
+      "inputs": [
+        "data/v5/genetics_his7_natural_prior_replay.csv",
+        "data/v5/stage3_his7_rotated_isobudget_and_fixed_mix.csv",
+        "data/v5/waveform_phase_diagram_2d_rows.csv"
+      ],
+      "sha256": "f152dfe62411c1c261a3b2018041063156e26ac2d9062de1227ad1b0c0bb0838"
+    },
+    {
+      "path": "tables/numeric_macros.csv",
+      "asset": "Main_numeric_macros",
+      "inputs": [
+        "data/original/training_gain_decomposition.csv",
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v5/stage2_rf_eulerian_forecast.csv",
+        "data/v5/waveform_phase_diagram_2d_rows.csv"
+      ],
+      "sha256": "1a5c8278d1e01f41f505decc447faf630a9837a9a12f484bd1186a20859c16c2"
+    },
+    {
+      "path": "data/v11/closed_loop_contrasts.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "9954f672626deecd60ed63e3feaa3a1ad94f4a7504d6c32fa737c03c9af5d9c7"
+    },
+    {
+      "path": "data/v11/closed_loop_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "aead3b23753cf49050a10db978c67f249515a99ec03409f8924e25bb2a427c50"
+    },
+    {
+      "path": "data/v11/closed_loop_trajectories.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "e3575a336830bcff8a2879fc26d5195a0c11f42f072030304096f6483c9c7471"
+    },
+    {
+      "path": "data/v11/cohort_transition_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "2558e0c007c710f5ceb1061343e47367546003606b7cd01a2dd67f8610221f4d"
+    },
+    {
+      "path": "data/v11/his7_budget_interactions.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "cb43e571d1b447669a9697fcdd940a8b50d9bb962eb4f1fc2b59d821b5f1b3d6"
+    },
+    {
+      "path": "data/v11/his7_fixed_total_contrasts.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "265cb4291282a02c7eb08f9f783b18fcc1c72f8182b1581ad378b5bcacf9bce9"
+    },
+    {
+      "path": "data/v11/his7_fixed_total_seed_means.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "0bec430fe804a20e21ef720453c0f2c6f2b95b6398733335f8f8d48a78dba64d"
+    },
+    {
+      "path": "data/v11/his7_fixed_total_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "96c4ce4b4d67c19c2cfc45b6e2cb642a673ee9abc071855f945497be36302b6a"
+    },
+    {
+      "path": "data/v11/his7_protocol_definitions.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "e962d6e4ce3d710f625f579e1ece6fc87b80f2589961ad41d4e107dc0f621ef2"
+    },
+    {
+      "path": "data/v11/holdout_calibration_environment_means.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "c1e64dfb6838656db3b98034fdedda4e019932be28076c4c80c8d0e873327946"
+    },
+    {
+      "path": "data/v11/holdout_calibration_family_contrasts.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "ebabf312dc2fb6d31822db584a4ac7429361a39507ffe5729c07d9dbe7c4b6a4"
+    },
+    {
+      "path": "data/v11/holdout_calibration_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "c1b1b77a808c7338f4be97d6e1e7d0114c74b32452674cef28c531629d0e5183"
+    },
+    {
+      "path": "data/v11/rf_confirmation_contrasts.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "1e20e1ed756844da38206b2a5d7531d57291b046cc9d4e286e85d5114967663f"
+    },
+    {
+      "path": "data/v11/rf_confirmation_seed_means.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "900152b124d5d6d010172a2a572ab068a46d2415d832ad22ba5f31e3cb5c3abb"
+    },
+    {
+      "path": "data/v11/rf_confirmation_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "5da1ed43835d12e2292847f5f687d4b9547ba7b32187c4ab22488caf95bdf366"
+    },
+    {
+      "path": "data/v11/rf_fixed192_budget_contrasts.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "84af73f32d1163b22eefc047da2e626f12115655c4ea0981f2a89cb59e49355c"
+    },
+    {
+      "path": "data/v11/rf_fixed192_contrasts.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "2d44f72be8ed1836aa6854afa1b9a64a6325368e9de0a423b4425feda65c6ced"
+    },
+    {
+      "path": "data/v11/rf_fixed192_seed_means.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "4852b66975ec61e718b1e7cae67eb40a24d3aaa36b3c8970042c2a56107d349c"
+    },
+    {
+      "path": "data/v12/his7_two_empty_change_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "20917e27e4f42c47ce247216fc672304ae53955e03909e46947122c125798ba8"
+    },
+    {
+      "path": "data/v12/his7_two_empty_paired_changes.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "b0e5bcceafff4191de66161b293928d36536e840046bef8f53a5ada98c144a35"
+    },
+    {
+      "path": "data/v12/his7_two_empty_policy_seed_means.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "2adce7d4740c8a4532265ce13dc081635fe57e4ad47d2c1a0778dee18dff813e"
+    },
+    {
+      "path": "data/v12/his7_two_empty_policy_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "a0a4e1de8b2ba52deec855e8ff3fc6b7a2311234cf9ab130cc94f8e85469fcbe"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_contrast_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "7adf1beb1f316a40b994acb3dfdb2fd1aa5743fa611aa03fa02b02700fc21795"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_paired_changes.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "12577b1bea527423d6c4777393efb6b7244f7387d36a98919c0e1d548de49f47"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_policy_seed_means.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "2c50121d43b77e95b8170b936685d43dcc6ff1e7c670d2a855ba71732727ce28"
+    },
+    {
+      "path": "data/v12/rf192_half_empty_summary.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv"
+      ],
+      "sha256": "9949003dadce31dddb08c4c78a5787d0ec930655f6d9896d0da1032b5a54839a"
+    },
+    {
+      "path": "data/v13/monitor/monitor_all_seed_records.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "4dca0bce1bab863a33bea27565b9ada059ba3a7426b6ec3887123368ca63c6ea"
+    },
+    {
+      "path": "data/v13/monitor/monitor_complete_family_contrasts.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "d9bef58ca8a8d48b6d157e2fc93e4555b2edd70daa91cba0593a68cec4eea738"
+    },
+    {
+      "path": "data/v13/monitor/monitor_complete_family_differences.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "b0ac51b0adf20225e2d07834bcc073010b4b5c522bab51fe1ed9f50b3f18c081"
+    },
+    {
+      "path": "data/v13/monitor/monitor_environment_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "24f8d44f1c4315b61cc0d6f702d1f8154db131487c0447c9ec15807d177d8334"
+    },
+    {
+      "path": "data/v13/monitor/monitor_gamma_seed_records.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "4ac967f5c07c089c9d215b721e65c067e150f6828882c88f2b06d29f33a30989"
+    },
+    {
+      "path": "data/v13/monitor/monitor_holdout_family_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "31e7e4c9643927fba41c5de988414c10ff449180beb19f23a51ffbb512549255"
+    },
+    {
+      "path": "data/v13/monitor/monitor_holdout_paired_rows.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "3ab17c445b1ffa6801bcb1102edd2edcf1ede22376b5f8c2602eac69279d668e"
+    },
+    {
+      "path": "data/v13/monitor/monitor_scope_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "695ce0bc93aa335a78f905b8a3c093c99ee33b11ff9f898f783305c61ed77665"
+    },
+    {
+      "path": "data/v13/monitor/monitor_within_environment_rankings.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/derive_v13_warning.py",
+        "experiments/v9/_impl/compare_all_monitors.py",
+        "data/v13/warning/warning_seed_denominators.csv"
+      ],
+      "sha256": "efaf71b802e153a25934674fc5a6dec39f4d9e247d59ac830e0ad0b61cf66551"
+    },
+    {
+      "path": "data/v13/physical_arrival_censoring_rows.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "b07e8ac61adc736b362032d9f1b68087103c49fa7c5190b5759961695cc70b11"
+    },
+    {
+      "path": "data/v13/physical_arrival_metrics.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "48f5fa0e51927cfc7b50fe2a14fdb864fdf8ac4b7852643d3154c0670e672772"
+    },
+    {
+      "path": "data/v13/physical_arrival_pa_trajectory_rows.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "f49fd1356ff811cf2ad91f0a209e3d5bcf0d34d8a6d696aaccdf53492acb2866"
+    },
+    {
+      "path": "data/v13/physical_arrival_schedule_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "bdac7e97ef3830f794f67cefd465085025baa0cb05d30608bdcdac93ed2010b6"
+    },
+    {
+      "path": "data/v13/recipe_distance_compatibility_by_recipe.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "b6183b167950b24e286014877d3e74fcda88b93d90f444670ac44c639dc5d719"
+    },
+    {
+      "path": "data/v13/recipe_distance_compatibility_by_seed.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "537b359ace91c598f3980bb0a316262c55b97022ff6a6c2fd7a27614b0b7dc83"
+    },
+    {
+      "path": "data/v13/recipe_dynamic_paired_rows.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "c26a1808809ee19bdccbe24f31b4eba6fbb90961d02d6711fe4fdbb25d9bcbfb"
+    },
+    {
+      "path": "data/v13/recipe_dynamic_paired_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v5/foundational_waveform_natural_recipes.csv",
+        "data/v5/physical_rf_local_moment_arrival.csv",
+        "data/v13/review_inputs/review_pa.csv"
+      ],
+      "sha256": "84eb44950ac3d9f7c6ea908571054e3f51f6216e56047ea98b50a4ecd869384c"
+    },
+    {
+      "path": "data/v13/support/closedloop_mission_window_differences.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "2da65fe3fc0c4b22547b8b7fdff3b374e0e404f68b10031611d77311733bfd07"
+    },
+    {
+      "path": "data/v13/support/closedloop_timing_seed_pairs.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "799660bad38b7cd4fab58e586d0cb404ee7378b274e4f01bb8657a16f2dac471"
+    },
+    {
+      "path": "data/v13/support/closedloop_timing_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "7a0fbe421c1fb596e3fb8b8e7674511ec5ec62af5c6df0dd3f3d416a380edddc"
+    },
+    {
+      "path": "data/v13/support/closedloop_window_difference_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "8501e0cd2d860db01449e87fa721a010d2b67557c693b049c71ee3c74e77c163"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_contrasts.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "c1d820d808b7923d66a235473c1897b78b01f7f6c3ad7eb121e3c473f975c8c4"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_paired_changes.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "439b1c246e08f6f98e3fd9021e727d66ede1c743a58eb5833a4c0127625e2cf3"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_seed_means.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "3f04bdd1c9348a4f450c57a58849929ca1920a4daba93b8dda50d9fdb40b19b4"
+    },
+    {
+      "path": "data/v13/support/his7_two_empty_net_gain_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "8140c28ac9cff439db013dcb8f02e060e0493be92da2b05fa72cbb578660b72c"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_contrasts.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "2b6d75c56c3360bbcf91472a1fe1cd96d8406ebb69c664c437970364580e8012"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_paired_changes.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "8efa721f45408b9c72234c50287ad144958ce354de8f3d626327b8e0885f7bb2"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_policy_seed_rows.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "e53053fe9afc6da27d50c51818553b14c0680a67708c484a95124323b0c2a224"
+    },
+    {
+      "path": "data/v13/support/rf192_b32_half_empty_policy_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "377044521baab23d5a9859ec0447caac489f228bd2061c4ffe6c547cc1bf8239"
+    },
+    {
+      "path": "data/v13/support/source_provenance.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv"
+      ],
+      "sha256": "5b2d4f644d706ed1482f350d6a51d61ff70465c7cd37ea20e376f7932867d24a"
+    },
+    {
+      "path": "data/v13/warning/holdout_calibration_corrected_rows.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "92930ead3dc05a7c6b63add9510f0b403487d39d46da797e23c9c370a1f79cb6"
+    },
+    {
+      "path": "data/v13/warning/rf_warning_archive_validation.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "429938836bf205240bd3136f6478ed24c345a98c140c921b7b21297cade4a51c"
+    },
+    {
+      "path": "data/v13/warning/rf_warning_denominators.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "003629cafa4e685cddadaf7ecbe7609682148c9f165a1dd2ae2a6149327344e0"
+    },
+    {
+      "path": "data/v13/warning/rf_warning_path_results.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "1ca7c43f44610df39c6b3a08863c7fa6a092195b829a9c04cbf79d98fe78c5b7"
+    },
+    {
+      "path": "data/v13/warning/rf_warning_seed_outcomes.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "4757d6e5fbe7d358478966f9323bddfee60204b51e34c9f4a4d48e613a9d207a"
+    },
+    {
+      "path": "data/v13/warning/stage2_avgfp_raw_softmax_regime_warning.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "c219c1a9e9704bd74e76a99569cda6d197255876f8de869887f248e98e6d7eb1"
+    },
+    {
+      "path": "data/v13/warning/stage2_blind_holdout_confirmation.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "914f7048de183d70af4e21b6191889750771908a770c09f2d3a11a6cae92f376"
+    },
+    {
+      "path": "data/v13/warning/stage2_controlled_2x2_phcm_vs_tail.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "54583b4e3fea5caa5911e266d5bf26ec3e7816af8073998fb57f39e09875e6f5"
+    },
+    {
+      "path": "data/v13/warning/stage2_pre_outcome_regime_master_summary.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "96ed2d1257652e6f6070b8f47979b6483b21098b6ff4fb7a02de52d9754bf584"
+    },
+    {
+      "path": "data/v13/warning/stage2_rf_eulerian_warning.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "b635af9f4be32101d2272b27a084d37ed2cd2ce13b77224134a0687ce95dc0e1"
+    },
+    {
+      "path": "data/v13/warning/warning_environment_denominators.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "f501f574993b8c410ef03a3d64cae4c786c864107c3467fe5780147929b9ac2e"
+    },
+    {
+      "path": "data/v13/warning/warning_seed_denominators.csv",
+      "asset": "Current denominator, geometry, support and timing analyses",
+      "inputs": [
+        "scripts/recover_rf_warning_paths.py",
+        "scripts/derive_v13_warning.py",
+        "data/v13/warning/rf_warning_denominators.csv"
+      ],
+      "sha256": "56624cd56a2fb6fbba0e5b52201bee93b10d1f06ae0360eabcaf2e96c9b5a449"
+    },
+    {
+      "path": "data/v11/holdout_calibration_route_seed_rows.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "575f9bf689d1bd80fb6e05f722ee172ac4e4ab6fa1c44d17563d4396219d2712"
+    },
+    {
+      "path": "data/v11/holdout_calibration_table43_column_audit.csv",
+      "asset": "Current statistical analyses",
+      "inputs": [
+        "data/v10/v10_1_his7_fixed_total_spatial_support_rows.csv",
+        "data/v10/v10_closed_loop_phcm_acquisition_rows.csv",
+        "data/v10/v10_holdout8_zero_cliff_and_supervised_cal_rows.csv",
+        "data/v10/v10_iso192_spatial_support_mechanism_rows.csv",
+        "data/v10/v10_prop_s1_5_five_term_decomposition.csv",
+        "data/v10/v10_rf_unsupervised_cells_all_rows.csv"
+      ],
+      "sha256": "6ffdf3450e83ae534ef261647dce61e6bcd6e485ad5666425e4cbb4c1e047780"
+    },
+    {
+      "path": "data/v14/his7_factorial/earlier_diagonal_comparison.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "0ee5199c1eebe5367425569b7c5bbeace131e2838d6a393d03e2de8eeab5d8ca"
+    },
+    {
+      "path": "data/v14/his7_factorial/joint_policy_contrasts.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "c687dd3b883b4b345b08af0ae48c60ea14a5c1e5d35f60e3596338ad27812360"
+    },
+    {
+      "path": "data/v14/his7_factorial/policy_summary.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "163deedda2a2268d5430123cddca35b53767c2354331b9848bca6373cb9d0eec"
+    },
+    {
+      "path": "data/v14/his7_factorial/primary_component_contrasts.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "f9511b98fdf245e2447fab825403bfb5d2808c6d6427872418196e59e1f6b45d"
+    },
+    {
+      "path": "data/v14/his7_factorial/primary_component_seed_differences.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "9757ca51bf67f23262061a4e47b97f8afaf7e8fe20770db83ad0538d26ef73a6"
+    },
+    {
+      "path": "data/v14/his7_factorial/regional_error_rows.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "cb5866afd3598e17e76e80770737dca03a525704bcb318cf9b1f721bb6a67441"
+    },
+    {
+      "path": "data/v14/his7_factorial/regional_error_seed_means.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "e9bf232af30c68b73426b4ee419cda2cc9c067294cb929b622f24154ac991d3a"
+    },
+    {
+      "path": "data/v14/his7_factorial/regional_error_summary.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "d78ca463b1511d561f9cac05d85a863c39eba024a2984f7cedae18a953f85720"
+    },
+    {
+      "path": "data/v14/his7_factorial/seed_means.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "69f7156bfdac252a83be89547cafc7366774cfaefd88ebe6965e989cf5a278c0"
+    },
+    {
+      "path": "data/v14/his7_factorial/selection_overlap_rows.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "3a0c2b9be45ab81789948519842c08c370e0efb8eb523fac29cadde2033bbfa9"
+    },
+    {
+      "path": "data/v14/his7_factorial/top80_tie_diagnostic.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "2c4740915866df12de0870e8c1cbe9e8c6088880132da435e61e540658ee3afd"
+    },
+    {
+      "path": "data/v14/his7_factorial/update_benefit_contrasts.csv",
+      "asset": "HIS7 matched component follow-up",
+      "inputs": [
+        "data/v14/his7_factorial/factorial_rows.csv",
+        "data/v14/his7_factorial/protocol.json"
+      ],
+      "sha256": "f451b1cc3fb03effd186f216a6a6a3da6a636069de37956aa42485cd24fb9235"
+    },
+    {
+      "path": "data/v15/component_sensitivity/component_sensitivity.csv",
+      "asset": "Current matched formation and component sensitivity analyses",
+      "inputs": [
+        "data/v14/his7_factorial/primary_component_seed_differences.csv",
+        "data/v14/his7_factorial/primary_component_contrasts.csv"
+      ],
+      "sha256": "f9339fce323a0026fba5f0a7f9da010ac4d5ca7228048ca4e6d9e86a06cd2e31"
+    },
+    {
+      "path": "data/v15/matched_formation/paired_seed_contrasts.csv",
+      "asset": "Current matched formation and component sensitivity analyses",
+      "inputs": [
+        "data/v15/matched_formation/protocol_freeze.json",
+        "data/v15/matched_formation/physical_paths.npz"
+      ],
+      "sha256": "b01cf5d505c87feb043de7f09d2348c8dbb3f8c5a6a60347a5ddd903706f1ba4"
+    },
+    {
+      "path": "data/v15/matched_formation/risk_curves.csv",
+      "asset": "Current matched formation and component sensitivity analyses",
+      "inputs": [
+        "data/v15/matched_formation/protocol_freeze.json",
+        "data/v15/matched_formation/physical_paths.npz"
+      ],
+      "sha256": "5f267bee54f159662e7930ad3fa9be5790d603bc910df9db61bdb899bbbcd243"
+    },
+    {
+      "path": "data/v15/matched_formation/seed_metrics.csv",
+      "asset": "Current matched formation and component sensitivity analyses",
+      "inputs": [
+        "data/v15/matched_formation/protocol_freeze.json",
+        "data/v15/matched_formation/physical_paths.npz"
+      ],
+      "sha256": "bcf91c66a35098111f6f6a2e5bb709154188290c9c3244774256a39918155549"
+    }
+  ],
+  "inference_note": "A plotted seed is the replication unit stated in its caption. Repeated paths, schedules and factorial cells are not independent trained models. No new whole-manuscript BH family is claimed.",
+  "manuscript_title": "Generalization Cliffs",
+  "manuscript_version": "v18",
+  "software_version": "1.6.1+v18.1",
+  "repository_version": "v18.1"
+}

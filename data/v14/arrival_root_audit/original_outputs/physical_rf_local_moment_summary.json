@@ -1,0 +1,14 @@
+{
+  "all_30_unscreened": {
+    "n_runs": 30,
+    "mae_win": 1.408,
+    "pearson_r": 0.9111,
+    "zero_fit_R2": 0.8298
+  },
+  "t0_gate_trusted": {
+    "n_runs": 25,
+    "mae_win": 1.349,
+    "pearson_r": 0.9011,
+    "zero_fit_R2": 0.8009
+  }
+}

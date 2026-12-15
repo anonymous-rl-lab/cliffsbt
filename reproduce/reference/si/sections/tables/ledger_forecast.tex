@@ -1,0 +1,17 @@
+\begin{table}[!htbp]
+\centering
+\caption{Post hoc CIFAR-10-C ledger forecasting diagnostic at the primary landmark (severity 3). The same three model seeds and 15 corruption families are reused.}\label{tab:s9}
+\normalsize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.08}
+\PublicationTableSetup{6}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.244991\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.544011\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.116866\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.094132\PublicationTableWidth}@{}}
+\toprule
+Hold-out rule & Predictor & RMSE & MAE \\
+\midrule
+Seed and family & Risk history & .0611 & .0522 \\
+Seed and family & Risk history + most recent turnover & .0620 & .0529 \\
+Seed and family & Risk history + four ledger features & .0627 & .0538 \\
+Family & Risk history & .0611 & .0526 \\
+Family & Risk history + most recent turnover & .0622 & .0535 \\
+Family & Risk history + four ledger features & .0629 & .0545 \\
+\bottomrule\end{tabular}
+\end{table}

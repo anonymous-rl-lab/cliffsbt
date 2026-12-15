@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/avihu111/TypiClust",
+  "upstream_file": "deep-al/pycls/al/typiclust.py",
+  "last_file_commit": "2e14a16aa6f950095bb0b52307e403265019cfe9",
+  "upstream_source_sha256": "f53ee21251e0d58115a340ba8eb57ca7a1e6b93fcdec0ac14fa13f07d777d229",
+  "license": "MIT",
+  "retrieved_utc": "2026-12-14",
+  "adaptation": "Shared acquisition features; CPU MiniBatchKMeans and within-cluster squared Euclidean distance; fixed declared random seeds; guards for exhausted clusters."
+}

@@ -1,0 +1,10 @@
+{
+  "completed_at_utc": "2026-12-14T15:57:29.815636+00:00",
+  "elapsed_seconds": 430.2343712560032,
+  "protocol_sha256": "1ab2e1d829742dc53e329bc484a7cde4a1d8516968bb1f05b7057548276d19b8",
+  "physical_paths_sha256": "09c20780ad8e291916127bad0a9074f379fc2ebadb90bbc973743ab60036addf",
+  "physical_generator_calls": 491520,
+  "n_time_points": 241,
+  "n_physical_identities": 2048,
+  "n_models": 5
+}

@@ -1,0 +1,41 @@
+protocol,config_label,config_order,n_empty_blocks,policy,n_seeds,mean_error_pct,sd_error_pct,mean_top80_hits
+Iso300,"4/5 empty (300,0,0,0,0)",0,4,Global_Count_Blind,10,29.1394285714,2.52211220554,59.68
+Iso300,"4/5 empty (300,0,0,0,0)",0,4,Global_Count_CellUnif,10,25.7268571429,1.28967376212,66.72
+Iso300,"4/5 empty (300,0,0,0,0)",0,4,Local_Support_Oracle,10,24.2011428571,1.38591502392,69.32
+Iso300,"4/5 empty (300,0,0,0,0)",0,4,Local_Support_UnsupK5,10,24.368,1.31342746304,68.86
+Iso300,"3/5 empty (150,150,0,0,0)",1,3,Global_Count_Blind,10,28.7371428571,2.88346100932,56.5
+Iso300,"3/5 empty (150,150,0,0,0)",1,3,Global_Count_CellUnif,10,22.8514285714,1.21914582938,64.22
+Iso300,"3/5 empty (150,150,0,0,0)",1,3,Local_Support_Oracle,10,21.504,1.42527314484,71.78
+Iso300,"3/5 empty (150,150,0,0,0)",1,3,Local_Support_UnsupK5,10,21.6571428571,1.36969202225,70.58
+Iso300,"2/5 empty (100,100,100,0,0)",2,2,Global_Count_Blind,10,25.2822857143,2.93399522526,57.94
+Iso300,"2/5 empty (100,100,100,0,0)",2,2,Global_Count_CellUnif,10,20.4708571429,0.806842393858,65.54
+Iso300,"2/5 empty (100,100,100,0,0)",2,2,Local_Support_Oracle,10,19.6274285714,1.16342383134,74.96
+Iso300,"2/5 empty (100,100,100,0,0)",2,2,Local_Support_UnsupK5,10,19.6788571429,1.18814949776,74.34
+Iso300,"0 empty, skewed (108..12)",3,0,Global_Count_Blind,10,18.7508571429,0.902142373286,75.8
+Iso300,"0 empty, skewed (108..12)",3,0,Global_Count_CellUnif,10,18.7737142857,0.849499038716,75.4
+Iso300,"0 empty, skewed (108..12)",3,0,Local_Support_Oracle,10,18.92,1.02850440699,76.76
+Iso300,"0 empty, skewed (108..12)",3,0,Local_Support_UnsupK5,10,18.9291428571,1.13274318368,76.82
+Iso300,"0 empty, uniform (60x5)",4,0,Global_Count_Blind,10,17.4742857143,1.18242611578,76.5
+Iso300,"0 empty, uniform (60x5)",4,0,Global_Count_CellUnif,10,17.7714285714,1.19833595886,77.3
+Iso300,"0 empty, uniform (60x5)",4,0,Local_Support_Oracle,10,17.7714285714,1.19833595886,77.3
+Iso300,"0 empty, uniform (60x5)",4,0,Local_Support_UnsupK5,10,17.8582857143,1.2013863496,77.06
+Iso500,"4/5 empty (500,0,0,0,0)",0,4,Global_Count_Blind,10,31.4662857143,3.43472484845,58.08
+Iso500,"4/5 empty (500,0,0,0,0)",0,4,Global_Count_CellUnif,10,26.5657142857,1.56006628152,63.58
+Iso500,"4/5 empty (500,0,0,0,0)",0,4,Local_Support_Oracle,10,24.0742857143,1.57468637773,69.7
+Iso500,"4/5 empty (500,0,0,0,0)",0,4,Local_Support_UnsupK5,10,24.4251428571,1.75107860508,69.6
+Iso500,"3/5 empty (250,250,0,0,0)",1,3,Global_Count_Blind,10,29.1177142857,4.62827449567,53.56
+Iso500,"3/5 empty (250,250,0,0,0)",1,3,Global_Count_CellUnif,10,24.1497142857,1.40838512564,58.94
+Iso500,"3/5 empty (250,250,0,0,0)",1,3,Local_Support_Oracle,10,20.4308571429,1.84864419277,70.88
+Iso500,"3/5 empty (250,250,0,0,0)",1,3,Local_Support_UnsupK5,10,20.3405714286,1.71626383227,70.98
+Iso500,"2/5 empty (168,166,166,0,0)",2,2,Global_Count_Blind,10,24.2434285714,2.04299224772,53.54
+Iso500,"2/5 empty (168,166,166,0,0)",2,2,Global_Count_CellUnif,10,23.3862857143,2.38207089918,54.98
+Iso500,"2/5 empty (168,166,166,0,0)",2,2,Local_Support_Oracle,10,17.9245714286,0.885125457113,74.08
+Iso500,"2/5 empty (168,166,166,0,0)",2,2,Local_Support_UnsupK5,10,17.8057142857,1.33860183598,73.58
+Iso500,"0 empty, skewed (160..30)",3,0,Global_Count_Blind,10,15.6868571429,0.655286819894,76.96
+Iso500,"0 empty, skewed (160..30)",3,0,Global_Count_CellUnif,10,15.5931428571,0.650150793602,77.14
+Iso500,"0 empty, skewed (160..30)",3,0,Local_Support_Oracle,10,15.3885714286,0.74404300951,77.32
+Iso500,"0 empty, skewed (160..30)",3,0,Local_Support_UnsupK5,10,15.5874285714,0.870714982356,77.44
+Iso500,"0 empty, uniform (100x5)",4,0,Global_Count_Blind,10,14.3942857143,1.0657989668,78.3
+Iso500,"0 empty, uniform (100x5)",4,0,Global_Count_CellUnif,10,14.3885714286,1.30383700274,77.9
+Iso500,"0 empty, uniform (100x5)",4,0,Local_Support_Oracle,10,14.3885714286,1.30383700274,77.9
+Iso500,"0 empty, uniform (100x5)",4,0,Local_Support_UnsupK5,10,14.4685714286,1.21465876623,78.04

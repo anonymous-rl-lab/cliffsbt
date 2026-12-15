@@ -1,0 +1,5 @@
+comparator,dataset,contrast,primary_policy,primary_error_pct,comparator_error_pct,improvement_pp,paired_sd_pp,ci95_low_pp,ci95_high_pp,n_seeds,n_primary_better,nominal_p,BH_q
+Full,RF,Support_only vs Full,Support_only,9.359375,9.656770833,0.2973958333,0.06240226734,0.2199131846,0.3748784821,5,5,0.0004391358458,0.0005855144611
+Binary_empty,RF,Support_only vs Binary_empty,Support_only,9.359375,9.792708333,0.4333333333,0.1122604268,0.2939436029,0.5727230637,5,5,0.0009906791297,0.0009906791297
+Fixed_mix,RF,Support_only vs Fixed_mix,Support_only,9.359375,13.78333333,4.423958333,0.7247503911,3.524061865,5.323854802,5,5,0.0001668544049,0.0003579023253
+TypiClust_shared,RF,Support_only vs TypiClust_shared,Support_only,9.359375,11.5,2.140625,0.3569893643,1.697364159,2.583885841,5,5,0.0001789511627,0.0003579023253

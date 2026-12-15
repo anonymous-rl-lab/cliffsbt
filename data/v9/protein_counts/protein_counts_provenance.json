@@ -1,0 +1,45 @@
+{
+  "analysis": "Deterministic denominator reconstruction under the existing stage-3 preprocessing and split rules",
+  "new_training": false,
+  "source_dataset": "OATML-Markslab/ProteinGym_v1",
+  "revision": "1ea2aa10a328cc085b64328e790c54755fe32b10",
+  "binary_labels": "Original DMS_score_bin; no thresholds refitted",
+  "row_order": "Retained within the original five shards read in filename order",
+  "seeds": [
+    31,
+    37,
+    41,
+    43,
+    47
+  ],
+  "cap_seed": 2026,
+  "filter": "k<=7; if more than 65000 retained, keep all k<=2 and a seed-2026 sample of 50000 higher-order rows",
+  "sources": [
+    {
+      "benchmark": "avGFP",
+      "input_file": "proteingym_dms_avGFP.parquet",
+      "sha256": "97fd842192820b6fe301a253de3597b48cf14dbddbe7d849eab3f7da07a1342f",
+      "DMS_id": "GFP_AEQVI_Sarkisyan_2016"
+    },
+    {
+      "benchmark": "AAV2_Capsid",
+      "input_file": "proteingym_dms_AAV2.parquet",
+      "sha256": "e2b853e7bea40db7a506d19395fd59f18b744763b67bfe98add48c7e90d789d0",
+      "DMS_id": "CAPSD_AAV2S_Sinai_2021"
+    },
+    {
+      "benchmark": "GB1_Domain",
+      "input_file": "proteingym_dms_GB1.parquet",
+      "sha256": "1225b8ef842b1e5b31d7734c36f4d39db549534084fff344f19369d760c963f8",
+      "DMS_id": "SPG1_STRSG_Wu_2016"
+    },
+    {
+      "benchmark": "cgreGFP",
+      "input_file": "proteingym_dms_cgreGFP.parquet",
+      "sha256": "5a1bc07482aa1c8452764fc98390edc28e4d758a9ce663ed30449ef6cc06d620",
+      "DMS_id": "D7PM05_CLYGR_Somermeyer_2022"
+    }
+  ],
+  "probability_threshold_selection_count_source": "stage3_layernorm_2x2_and_k_decodability.csv",
+  "probability_threshold_selection_count_note": "p80 means predicted functional probability >=0.80, not the top-20% ranking budget"
+}

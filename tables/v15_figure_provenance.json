@@ -1,0 +1,13 @@
+{
+  "Fig1": [
+    "data/v15/matched_formation/protocol_freeze.json",
+    "data/v15/matched_formation/anchor_cohort_summary.csv",
+    "data/v15/matched_formation/seed_metrics.csv"
+  ],
+  "Supplementary_Fig1": [
+    "data/v15/matched_formation/protocol_freeze.json",
+    "data/v15/matched_formation/anchor_cohort_summary.csv",
+    "data/v15/matched_formation/risk_curves.csv",
+    "data/v15/matched_formation/seed_metrics.csv"
+  ]
+}

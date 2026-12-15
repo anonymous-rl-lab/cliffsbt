@@ -1,0 +1,6 @@
+cliffs,false,false_rate,median_lead,noncliffs,repair_eligible,repair_mean_event_time_gain,repair_mean_risk_gain,seed,timely,timely_rate
+15,0,0,2,15,True,2.066666667,0.09046153846,113,15,1
+12,3,0.1666666667,2,18,False,0,0,127,12,1
+15,0,0,3,15,True,1.066666667,0.05979487179,139,15,1
+15,0,0,3,15,True,1.333333333,0.07451282051,151,15,1
+15,0,0,4,15,True,1.233333333,0.08538461538,163,14,0.9333333333

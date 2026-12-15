@@ -1,0 +1,6 @@
+set,analysis,n_evaluations,n_trained_seeds,n_observed_crossings,n_right_censored,horizon_windows,SSE,SST_within_set,MAE,MSE,zero_fit_R2,mean_observed_capped_arrival
+Full (capped),primary: 24-window cap,30,5,29,1,24,143.630647,843.494382167,1.4093,4.78768823333,0.829719497798,7.56883333333
+Gate passing (capped),primary: 24-window cap,25,5,24,1,24,121.05332,607.88658816,1.35056,4.8421328,0.800861999001,8.81956
+Excluded (capped),descriptive: 24-window cap,5,5,5,0,24,22.577327,0.9602148,1.703,4.5154654,-22.512787972,1.3152
+Observed crossings only,crossing-only sensitivity,29,5,29,0,24,105.685047,564.20137731,1.24548275862,3.64431196552,0.812682047137,7.00224137931
+Gate-passing observed crossings,crossing-only sensitivity,24,5,24,0,24,83.10772,367.838922958,1.15016666667,3.46282166667,0.774064910446,8.18704166667

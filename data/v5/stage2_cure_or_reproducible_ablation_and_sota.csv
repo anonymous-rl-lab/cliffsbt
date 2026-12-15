@@ -1,0 +1,16 @@
+method,category,representation_level,n_channels,cal_hits,cal_fa,conf_hits,conf_timely_rate,conf_fa,conf_fa_rate,conf_youden_J,conf_median_lead,conf_mean_lead
+"1Scalar_OT_PHCM (H=5, delta=0.35)",SingleThreshold_0RegWeight,archived_window_5quantiles_and_class_means,1,30/69,6/81,38,0.5278,5,0.0641,0.4637,2.0,3.342
+1Scalar_ScaleNorm_Q10Drop (-5*dQ10/Q10),SingleThreshold_0RegWeight,archived_window_5quantiles_and_class_means,1,21/69,6/81,10,0.1389,7,0.0897,0.0491,1.5,2.8
+1Scalar_L3_Q10Drop (-Delta Q10),SingleThreshold_0RegWeight,archived_window_5quantiles_and_class_means,1,22/69,6/81,0,0.0,0,0.0,0.0,0.0,0.0
+Archived_ATC_Quantile_Monitor (Garg et al. 2022 summary),Archived_Summary_Baseline,archived_window_5quantiles_and_class_means,1,14/69,6/81,21,0.2917,6,0.0769,0.2147,2.0,3.095
+Archived_DoC_MeanConf_Monitor (Guillory et al. 2021 summary),Archived_Summary_Baseline,archived_window_5quantiles_and_class_means,1,15/69,6/81,22,0.3056,30,0.3846,-0.0791,6.0,4.5
+Archived_WindowSummary_EB_eProcess (Amoukou-inspired summary),Archived_Summary_Baseline,archived_window_5quantiles_and_class_means,1,0/69,0/81,0,0.0,2,0.0256,-0.0256,0.0,0.0
+Archived_Unlabeled_ProxyLoss_ONS (adapted from Timans et al. 2025),Archived_Summary_Baseline,archived_window_5quantiles_and_class_means,1,0/69,0/81,0,0.0,0,0.0,0.0,0.0,0.0
+L1_Static_Marginals (7 ch),Nested_Ablation_C0.03,archived_window_5quantiles_and_class_means,7,48/69,6/81,43,0.5972,3,0.0385,0.5588,4.0,3.953
+L2_Mean_Dynamics (15 ch),Nested_Ablation_C0.03,archived_window_5quantiles_and_class_means,15,54/69,6/81,72,1.0,3,0.0385,0.9615,2.0,3.278
+L3_LowerTail_Quantiles (22 ch),Nested_Ablation_C0.03,archived_window_5quantiles_and_class_means,22,60/69,6/81,72,1.0,3,0.0385,0.9615,2.0,3.444
+L4_Canonical_OT_PHCM (26 ch),Nested_Ablation_C0.03,archived_window_5quantiles_and_class_means,26,61/69,6/81,72,1.0,3,0.0385,0.9615,2.0,3.486
+4Ch_Tail_Quantiles_Only (C=0.10),Matched_4Ch_HeadToHead,archived_window_5quantiles_and_class_means,4,24/69,6/81,17,0.2361,2,0.0256,0.2105,5.0,4.647
+4Ch_OT_PHCM_Only (C=0.10),Matched_4Ch_HeadToHead,archived_window_5quantiles_and_class_means,4,35/69,6/81,43,0.5972,10,0.1282,0.469,3.0,3.419
+Archived_ATC_3Lag_LR (Garg et al. 2022 summary),Archived_Summary_3Lag_LR,archived_window_5quantiles_and_class_means,3,38/69,6/81,47,0.6528,5,0.0641,0.5887,3.0,3.532
+Archived_DoC_3Lag_LR (Guillory et al. 2021 summary),Archived_Summary_3Lag_LR,archived_window_5quantiles_and_class_means,3,27/69,6/81,23,0.3194,3,0.0385,0.281,5.0,5.043

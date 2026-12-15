@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "manuscript_version": "v9",
+  "entries": [
+    {
+      "id": "v9_monitor_complete",
+      "title": "Complete-coverage monitor comparisons",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "monitors"
+      ],
+      "scope": "existing-record aggregation",
+      "required_inputs": [
+        "data/v5/stage2_pre_outcome_regime_master_summary.csv",
+        "data/v5/stage2_controlled_2x2_phcm_vs_tail.csv",
+        "data/v5/stage2_rf_eulerian_warning.csv",
+        "data/v5/stage2_avgfp_raw_softmax_regime_warning.csv",
+        "data/v5/stage2_blind_holdout_confirmation.csv"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_monitor_complete --help",
+      "command_check": "python scripts/reproduce.py experiment v9_monitor_complete --check",
+      "command_run": "python scripts/reproduce.py experiment v9_monitor_complete --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": true,
+        "numeric_reconstruction": [
+          {
+            "file": "monitor_all_seed_records.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "a33fb6e948154b87f4162a69c00ef02ba1dc52f58b8a00acf63b87524e88bda8"
+          },
+          {
+            "file": "monitor_complete_family_contrasts.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "40cb86975baa0f4a6abc6f3c4efcbd2c141213be0437504e707ca0d5e3339597"
+          },
+          {
+            "file": "monitor_complete_family_differences.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "41f7cef933f92c4f26c6cecbe9b8da917d16cbc965bd54360151a8780c58d0f5"
+          },
+          {
+            "file": "monitor_environment_summary.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "3583e6c7730cd8dd9629ceac44888e3e29cda28f5471e64224435b54839a95ee"
+          },
+          {
+            "file": "monitor_gamma_seed_records.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "ef8f247689a2bd67ce8f7b85cdb0ceed520077830ebe6c0c668a9f510d036cd5"
+          },
+          {
+            "file": "monitor_holdout_family_summary.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "d3e5f5717f063c344b9871ba52b04febfe7a76334d6097585ce0995390f0768b"
+          },
+          {
+            "file": "monitor_holdout_paired_rows.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "7d58a8d22a51c6b2d047579f2bb1bce15e4dbef1130bd496b6bf153554cb7c15"
+          },
+          {
+            "file": "monitor_scope_summary.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "77437e017a4b744bfb260460aa61b455c103a3081a6d9e845930e2eb10d15627"
+          },
+          {
+            "file": "monitor_within_environment_rankings.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "e195ae62e421818879aeff36601eac1796fa7e30de504a62973cc30a4fda9f44"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v9_gate_rf",
+      "title": "RF acquisition component and confirmation experiment",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "gate",
+        "--dataset",
+        "rf"
+      ],
+      "scope": "selection and model training",
+      "required_inputs": [
+        "data/v9/inputs/rf/benchmark_arrays.npz"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_gate_rf --help",
+      "command_check": "python scripts/reproduce.py experiment v9_gate_rf --check",
+      "command_run": "python scripts/reproduce.py experiment v9_gate_rf --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": false,
+        "experiment_execution": "The corresponding source runner completed the declared publication runs; the portable entry retains its numerical algorithm. This packaging validation did not repeat those model fits."
+      }
+    },
+    {
+      "id": "v9_gate_his7",
+      "title": "HIS7 acquisition component and confirmation experiment",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "gate",
+        "--dataset",
+        "his7"
+      ],
+      "scope": "selection and model training",
+      "required_inputs": [
+        "data/v9/inputs/his7/benchmark_arrays.npz",
+        "data/v9/inputs/his7/substitutions.json",
+        "data/v9/inputs/his7/run_manifest.json"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_gate_his7 --help",
+      "command_check": "python scripts/reproduce.py experiment v9_gate_his7 --check",
+      "command_run": "python scripts/reproduce.py experiment v9_gate_his7 --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": false,
+        "experiment_execution": "The corresponding source runner completed the declared publication runs; the portable entry retains its numerical algorithm. This packaging validation did not repeat those model fits."
+      }
+    },
+    {
+      "id": "v9_gate_tables",
+      "title": "Both gate batches: complete descriptive summaries",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "gate-tables"
+      ],
+      "scope": "existing-record aggregation",
+      "required_inputs": [
+        "data/v9/gate/results",
+        "data/v9/gate/confirmation"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_gate_tables --help",
+      "command_check": "python scripts/reproduce.py experiment v9_gate_tables --check",
+      "command_run": "python scripts/reproduce.py experiment v9_gate_tables --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": true,
+        "numeric_reconstruction": [
+          {
+            "file": "gate_all_seed_means.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "9793e7387030dfe34bbda34bdf3f31b86cc1b17bfd8c3a59d9ec659193230110"
+          },
+          {
+            "file": "gate_condition_vs_fixed.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "d6049f7ca46d69daa04337eed3f34a483781417d41a10eae485af7988d46ae40"
+          },
+          {
+            "file": "gate_pooled_descriptive.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "403fac7e9d13f3374849f133aeb38dd0338105abf6046142b2efb8cb604949b3"
+          },
+          {
+            "file": "gate_query_allocation_by_condition.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "d1ea4675720dc5667e4d73f2025b476eb6efb26ec387498b1ba0b10da9c35b02"
+          },
+          {
+            "file": "his7_error_and_top80_by_stage.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "a31e808b51e4de5c20d426f2125d8d919772fa7e3b1d5434af74dec7ae44c0d9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v9_protein_transfer",
+      "title": "Five-seed transfer with complete cohort records",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "protein-transfer"
+      ],
+      "scope": "base-model training and bounded readout fitting",
+      "required_inputs": [
+        "data/external/proteingym/proteingym_dms_avGFP.parquet",
+        "data/external/proteingym/proteingym_dms_AAV2.parquet"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_protein_transfer --help",
+      "command_check": "python scripts/reproduce.py experiment v9_protein_transfer --check",
+      "command_run": "python scripts/reproduce.py experiment v9_protein_transfer --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": false,
+        "experiment_execution": "The corresponding source runner completed the declared publication runs; the portable entry retains its numerical algorithm. This packaging validation did not repeat those model fits."
+      }
+    },
+    {
+      "id": "v9_protein_readouts",
+      "title": "Reconstruct transfer readouts from retained base predictions",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "protein-readouts"
+      ],
+      "scope": "readout fitting without base-model training",
+      "required_inputs": [
+        "data/external/proteingym/proteingym_dms_avGFP.parquet",
+        "data/external/proteingym/proteingym_dms_AAV2.parquet",
+        "--cache-dir with transfer_metrics_reexecuted.csv and prediction_cache/"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_protein_readouts --help",
+      "command_check": "python scripts/reproduce.py experiment v9_protein_readouts --check",
+      "command_run": "python scripts/reproduce.py experiment v9_protein_readouts --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": true,
+        "numeric_reconstruction": [
+          {
+            "file": "transfer_cohort_predictions.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "a312d010f51f01ea1acc97ec475d444cdf8cd6ea6a584bdc3ba3d29bc9470f8d"
+          },
+          {
+            "file": "transfer_inference_reexecuted.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "8cdefad89b2933f6b8aef36cae751a38892ceb44778fddbbed25691296c598a4"
+          },
+          {
+            "file": "transfer_summary_reexecuted.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "50107d8de19eec3a23993270df77e234123164d894c466f032bc3a688b5ebc13"
+          },
+          {
+            "file": "transfer_task_denominators.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "57e8541f0ac089e1bb040182662ae40c0feab358df2b92ee82573acb4202dbee"
+          }
+        ]
+      }
+    },
+    {
+      "id": "v9_protein_counts",
+      "title": "Four-protein retained/split/screening denominators",
+      "script": "experiments/v9/run.py",
+      "default_arguments": [
+        "protein-counts"
+      ],
+      "scope": "raw-assay reconstruction without training",
+      "required_inputs": [
+        "data/external/proteingym",
+        "data/v5/stage3_layernorm_2x2_and_k_decodability.csv"
+      ],
+      "supports_check": true,
+      "downloads_automatically": false,
+      "command_help": "python scripts/reproduce.py experiment v9_protein_counts --help",
+      "command_check": "python scripts/reproduce.py experiment v9_protein_counts --check",
+      "command_run": "python scripts/reproduce.py experiment v9_protein_counts --run",
+      "validation": {
+        "help": "passed from a separate working directory",
+        "readiness": "passed with explicit local publication inputs; no training/download",
+        "formal_entry_executed": true,
+        "numeric_reconstruction": [
+          {
+            "file": "protein_mutation_shell_counts.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "11243a795e12c7816eb68bd75c322bc00559237f651aca6de7c1948a1ca65577"
+          },
+          {
+            "file": "protein_probability_threshold_selection_counts.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "118b7e80e704fff599179241d147320d17a96680f29c1eb63ea5bda33f6bc039"
+          },
+          {
+            "file": "protein_sample_counts.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "ccf1e25039a53c93d1981da584d5ba76c5a196c94ecd55ec02c7af8012a6f551"
+          },
+          {
+            "file": "protein_split_counts_by_seed.csv",
+            "reference_present": true,
+            "byte_identical": true,
+            "sha256": "c3d8d1705bc5659335ba279181cba96be3953d158c75a20cf70deaadc0041980"
+          },
+          {
+            "file": "protein_split_indices.npz",
+            "reference_present": true,
+            "arrays_identical": true,
+            "arrays": 60
+          }
+        ]
+      }
+    }
+  ]
+}

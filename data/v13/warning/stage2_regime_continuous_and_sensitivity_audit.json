@@ -1,0 +1,208 @@
+{
+  "frozen_tau_int": 1.25,
+  "frozen_tau_strat": 1.75,
+  "frozen_symmetric_equiv_margin_eps_J": 0.05,
+  "continuous_and_symmetric_concordance": {
+    "Development_9Env": {
+      "n_environments": 9,
+      "symmetric_eps0p05_concordant": 8,
+      "spearman_rho_composite_vs_deltaJ": 0.9288784237188525,
+      "spearman_p": 0.0002945257641989605,
+      "pearson_r_log_composite_vs_deltaJ": 0.8901276570055969,
+      "pearson_p": 0.00129813255643765
+    },
+    "Blind_Holdout_8Env": {
+      "n_environments": 8,
+      "symmetric_eps0p05_concordant": 6,
+      "spearman_rho_composite_vs_deltaJ": 0.5952380952380953,
+      "spearman_p": 0.11952980613879269,
+      "pearson_r_log_composite_vs_deltaJ": 0.4909117611878361,
+      "pearson_p": 0.21673241166479798
+    },
+    "Combined_17Env": {
+      "n_environments": 17,
+      "symmetric_eps0p05_concordant": 14,
+      "spearman_rho_composite_vs_deltaJ": 0.6707542646393072,
+      "spearman_p": 0.0032062641493485187,
+      "pearson_r_log_composite_vs_deltaJ": 0.6017750229264233,
+      "pearson_p": 0.010596168971313647
+    }
+  },
+  "threshold_sensitivity_grid_5x5": [
+    {
+      "tau_int": 1.05,
+      "tau_strat": 1.55,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.05,
+      "tau_strat": 1.65,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.05,
+      "tau_strat": 1.75,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.05,
+      "tau_strat": 1.85,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.05,
+      "tau_strat": 2.0,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.15,
+      "tau_strat": 1.55,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.15,
+      "tau_strat": 1.65,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.15,
+      "tau_strat": 1.75,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.15,
+      "tau_strat": 1.85,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.15,
+      "tau_strat": 2.0,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.25,
+      "tau_strat": 1.55,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.25,
+      "tau_strat": 1.65,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.25,
+      "tau_strat": 1.75,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.25,
+      "tau_strat": 1.85,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.25,
+      "tau_strat": 2.0,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.35,
+      "tau_strat": 1.55,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.35,
+      "tau_strat": 1.65,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.35,
+      "tau_strat": 1.75,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.35,
+      "tau_strat": 1.85,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.35,
+      "tau_strat": 2.0,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.5,
+      "tau_strat": 1.55,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.5,
+      "tau_strat": 1.65,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.5,
+      "tau_strat": 1.75,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.5,
+      "tau_strat": 1.85,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    },
+    {
+      "tau_int": 1.5,
+      "tau_strat": 2.0,
+      "dev_9_sym_concordant": 8,
+      "holdout_8_sym_concordant": 6,
+      "combined_17_sym_concordant": 14
+    }
+  ]
+}

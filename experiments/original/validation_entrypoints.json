@@ -1,0 +1,128 @@
+[
+  {
+    "script": "run_cifar_coupling.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_cifar_coupling.py [-h] [--check] [--out OUT] [--input INPUT]\n\nRecompute class-preserving coupling-null summaries from stored randomization\narrays.\n\noptions:\n  -h, --help     show this help message and exit\n  --check        Report inputs/dependencies only; no training, downloads, or\n                 output writes.\n  --out OUT      New output directory; supplied evidence is never overwritten.\n  --input INPUT\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_coupling.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_cifar_coupling_summary\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cifar_coupling/all_null_metrics.npz\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Reuses 200 stored null draws. Raw paired_outputs.npz is absent, so new identity permutations are not generated.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_forecast.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_cifar_forecast.py [-h] [--check] [--out OUT] [--input INPUT]\n\nRecompute future-risk readout errors from cached cross-validated predictions.\n\noptions:\n  -h, --help     show this help message and exit\n  --check        Report inputs/dependencies only; no training, downloads, or\n                 output writes.\n  --out OUT      New output directory; supplied evidence is never overwritten.\n  --input INPUT\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_forecast.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_cifar_forecast_summary\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cifar_forecast/predictions.csv\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Cached forecast outputs only; original base classifiers and ridge readouts are not refitted.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_identity.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_cifar_identity.py [-h] [--check] [--out OUT]\n                             [--cache-dir CACHE_DIR]\n\nRecompute identity-history readout metrics from archived out-of-fold\npredictions.\n\noptions:\n  -h, --help            show this help message and exit\n  --check               Report inputs/dependencies only; no training,\n                        downloads, or output writes.\n  --out OUT             New output directory; supplied evidence is never\n                        overwritten.\n  --cache-dir CACHE_DIR\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_identity.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_cifar_identity_metrics\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cifar_identity/predictions_seed31.npz\",\n      \"exists\": true\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cifar_identity/predictions_seed47.npz\",\n      \"exists\": true\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cifar_identity/predictions_seed61.npz\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    },\n    {\n      \"module\": \"sklearn\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"These NPZs contain binary targets and OOF readout predictions, not raw CIFAR logits or severity trajectories. Base classifiers and readouts are not fitted.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_pipeline.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_cifar_pipeline.py [-h] [--check] [--out OUT]\n                             [--stage {train,evaluate}]\n                             [--data-root DATA_ROOT] [--archive ARCHIVE]\n                             [--checkpoint-dir CHECKPOINT_DIR] [--run]\n                             [--epochs EPOCHS]\n\nTrain the archived small CNNs or evaluate them on locally supplied official\nCIFAR-10-C.\n\noptions:\n  -h, --help            show this help message and exit\n  --check               Report inputs/dependencies only; no training,\n                        downloads, or output writes.\n  --out OUT             New output directory; supplied evidence is never\n                        overwritten.\n  --stage {train,evaluate}\n  --data-root DATA_ROOT\n  --archive ARCHIVE\n  --checkpoint-dir CHECKPOINT_DIR\n  --run\n  --epochs EPOCHS\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cifar_pipeline.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_cifar_evaluate\",\n  \"ready\": false,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/labels.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/CIFAR-10-C.tar\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar-10-batches-py/test_batch\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/gaussian_noise.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/shot_noise.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/impulse_noise.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/defocus_blur.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/glass_blur.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/motion_blur.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/zoom_blur.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/snow.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/frost.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/fog.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/brightness.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/contrast.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/elastic_transform.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/pixelate.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/external_data/cifar/jpeg_compression.npy\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/outputs/original/cifar_training/model_seed31.pt\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/outputs/original/cifar_training/model_seed47.pt\",\n      \"exists\": false\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/outputs/original/cifar_training/model_seed61.pt\",\n      \"exists\": false\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"torch\",\n      \"available\": true\n    },\n    {\n      \"module\": \"torchvision\",\n      \"available\": false\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"No data are downloaded. Original image archives and checkpoints are not bundled. Training/evaluation was not run during packaging.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cure_repair_summary.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_cure_repair_summary.py [-h] [--check] [--out OUT] [--input INPUT]\n\nSummarize recorded gated CURE repair effects, retaining the abstaining head.\n\noptions:\n  -h, --help     show this help message and exit\n  --check        Report inputs/dependencies only; no training, downloads, or\n                 output writes.\n  --out OUT      New output directory; supplied evidence is never overwritten.\n  --input INPUT\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cure_repair_summary.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_cure_repair_summary\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/original/cure_or_seed_level_results.csv\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Only seed-level effects are provided. Missing features.npz and blind_predictions.npz prevent reproducing per-path repair predictions or revalidating the historical commitment.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cure_warning.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_cure_warning.py [-h] [--check] [--out OUT] [--paths PATHS]\n                           [--scores SCORES] [--refit-readouts]\n\nReplay original registered and nested CURE warning readouts from archived\ntelemetry/scores.\n\noptions:\n  -h, --help        show this help message and exit\n  --check           Report inputs/dependencies only; no training, downloads,\n                    or output writes.\n  --out OUT         New output directory; supplied evidence is never\n                    overwritten.\n  --paths PATHS\n  --scores SCORES\n  --refit-readouts  Refit the archived logistic readouts on calibration\n                    telemetry; no base classifier training. This mode was not\n                    run during packaging.\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_cure_warning.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_cure_warning\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cure/reconstructed_paths.json.gz\",\n      \"exists\": true\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/cached/original/cure/fitted_scores.json.gz\",\n      \"exists\": true\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/experiments/original/cure/config/hybrid25_warning_model_frozen.json\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    },\n    {\n      \"module\": \"sklearn\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Default reuses fitted scores, reselects thresholds on calibration only, and evaluates confirmation. Cache has 150 calibration and 150 confirmation paths; not raw images or per-instance logits.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_round10.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_round10.py [-h] [--check] [--out OUT] [--config CONFIG] [--run]\n                      [--calibration-only]\n\nRe-run the four-arm shared-stream RF training intervention from generated\nwaveforms.\n\noptions:\n  -h, --help          show this help message and exit\n  --check             Report inputs/dependencies only; no training, downloads,\n                      or output writes.\n  --out OUT           New output directory; supplied evidence is never\n                      overwritten.\n  --config CONFIG\n  --run               Explicitly start waveform generation and ExtraTrees\n                      training.\n  --calibration-only\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_round10.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_round10_training\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/experiments/original/rf/configs/formal_round10_training_intervention_v1.json\",\n      \"exists\": true\n    },\n    {\n      \"path\": \"${REPOSITORY_ROOT}/vendor/torchsig_source_runtime/torchsig_official_source_numpy_runtime.py\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    },\n    {\n      \"module\": \"scipy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"sklearn\",\n      \"available\": true\n    },\n    {\n      \"module\": \"matplotlib\",\n      \"available\": true\n    },\n    {\n      \"module\": \"torch\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Five seeds \\u00d7 four arms; 2,000 training examples; 240 trees; 21-window shared evaluation. No data download. Full training was not run during packaging.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_round10_summary.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_round10_summary.py [-h] [--check] [--out OUT] [--input INPUT]\n\nRecompute shared-stream support effects and their descriptive gain\ndecomposition.\n\noptions:\n  -h, --help     show this help message and exit\n  --check        Report inputs/dependencies only; no training, downloads, or\n                 output writes.\n  --out OUT      New output directory; supplied evidence is never overwritten.\n  --input INPUT\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_round10_summary.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_round10_summary\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/original/torchsig_round10_trajectory_summary.csv\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Uses 40 recorded seed\\u2013arm\\u2013path endpoints, not a new training run.\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_temporal_order.py",
+    "flag": "--help",
+    "returncode": 0,
+    "stdout": "usage: run_temporal_order.py [-h] [--check] [--out OUT] [--input INPUT]\n                             [--telemetry-dir TELEMETRY_DIR]\n\nSummarize stored fixed-terminal RF order contrasts, or replay supplied\noriginal telemetry.\n\noptions:\n  -h, --help            show this help message and exit\n  --check               Report inputs/dependencies only; no training,\n                        downloads, or output writes.\n  --out OUT             New output directory; supplied evidence is never\n                        overwritten.\n  --input INPUT\n  --telemetry-dir TELEMETRY_DIR\n                        Optional original source run with sealed risk\n                        coordinates, outcomes and frozen pretarget gate;\n                        absent from the supplied deposit.\n",
+    "stderr": ""
+  },
+  {
+    "script": "run_temporal_order.py",
+    "flag": "--check",
+    "returncode": 0,
+    "stdout": "{\n  \"entry\": \"original_temporal_order\",\n  \"ready\": true,\n  \"inputs\": [\n    {\n      \"path\": \"${REPOSITORY_ROOT}/data/original/torchsig_temporal_order_pairs.csv\",\n      \"exists\": true\n    }\n  ],\n  \"dependencies\": [\n    {\n      \"module\": \"numpy\",\n      \"available\": true\n    },\n    {\n      \"module\": \"pandas\",\n      \"available\": true\n    },\n    {\n      \"module\": \"matplotlib\",\n      \"available\": true\n    }\n  ],\n  \"scope\": \"presence check only; no numerical or training validation implied\",\n  \"notes\": [\n    \"Default summarizes archived event-pair outcomes; it does not regenerate 28,800 permutations. Full permutation replay requires the three original telemetry inputs.\"\n  ]\n}\n",
+    "stderr": ""
+  }
+]

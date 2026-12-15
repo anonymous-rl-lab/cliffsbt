@@ -1,0 +1,16 @@
+bt-monitor
+Copyright 2026 [attribution withheld for double-blind review]
+
+This product includes software developed for research on signed boundary transport and classifier deployment cliffs. No safety certification is provided.
+
+The bt_monitor package is distributed under the Apache License, Version 2.0.
+It includes the numerical certificate reference, boundary monitoring and
+support-aware sample selection.
+
+The repository also contains third-party TorchSig source runtime material in
+vendor/torchsig_source_runtime. That material retains its own MIT license and
+upstream attribution in vendor/torchsig_source_runtime/LICENSE.md and the
+accompanying provenance files. It is not included in the bt-monitor wheel.
+
+Dataset and benchmark licenses remain with their respective providers. The
+software license does not replace the terms attached to external datasets.

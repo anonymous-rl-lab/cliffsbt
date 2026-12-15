@@ -1,0 +1,5 @@
+cell,1Scalar_L3_Q10Drop,1Scalar_ScaleNorm_Q10Drop,1Scalar_ClassStrat_ScaleNorm_Q15Drop,1Scalar_Unstratified_OT_PHCM,1Scalar_Stratified_OT_PHCM
+Low_Interior_Jitter__Symmetric_AllClass_Shear,0.91,0.87,0.97,0.95,0.95
+Low_Interior_Jitter__Asymmetric_SingleClass_Cliff,0.68,0.71,0.92,0.96,0.9
+High_Interior_Jitter__Symmetric_AllClass_Shear,0.18,0.78,0.86,0.95,0.93
+High_Interior_Jitter__Asymmetric_SingleClass_Cliff,0.05,0.11,0.19,0.94,0.81

@@ -1,0 +1,59 @@
+\begin{table}[!htbp]\centering
+\caption{\textbf{Matched gate-by-occupancy factorial follow-up in the HIS7 measured landscape.} Two initially empty blocks are retained at both $N_0=300$ and $N_0=500$, with a fixed $B=48$ query budget and class balance. The total-count gate or actual-local-support gate is crossed with a uniform or actual occupancy prior. All four policies share the initial model, candidate pool and test set within each seed and rotation. Five cyclic rotations are averaged within each of ten previously studied seeds; the follow-up is conditional on this assay and seed set. These four-arm outcomes estimate component effects; Supplementary Table 46 reports the full support-allocation grid.}\label{tab:s47}
+\textbf{a. Policy outcomes and query allocation}\par\smallskip
+\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.048140\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.221375\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.143360\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.134599\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.226019\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.226507\PublicationTableWidth}@{}}\toprule
+$N_0$ & Gate; occupancy prior & Before query (\%) & After query (\%) & Update benefit [95\% CI], pp & Queries from empty blocks (\%) \\
+\midrule
+300 & Global gate; uniform prior & 22.630 $\pm$ 1.024 & 20.471 $\pm$ 0.807 & +2.159 [+1.727,\allowbreak +2.590] & 15.29 $\pm$ 2.90 \\
+300 & Local gate; uniform prior & 22.630 $\pm$ 1.024 & 20.208 $\pm$ 1.561 & +2.422 [+1.641,\allowbreak +3.202] & 49.75 $\pm$ 1.20 \\
+300 & Global gate; actual prior & 22.630 $\pm$ 1.024 & 20.046 $\pm$ 1.195 & +2.584 [+2.092,\allowbreak +3.076] & 47.50 $\pm$ 3.04 \\
+300 & Local gate; actual prior & 22.630 $\pm$ 1.024 & 19.605 $\pm$ 1.139 & +3.025 [+2.673,\allowbreak +3.377] & 100.00 $\pm$ 0.00 \\
+500 & Global gate; uniform prior & 20.935 $\pm$ 0.719 & 23.386 $\pm$ 2.382 & -2.451 [-4.340,\allowbreak -0.563] & 5.42 $\pm$ 1.55 \\
+500 & Local gate; uniform prior & 20.935 $\pm$ 0.719 & 18.891 $\pm$ 1.376 & +2.043 [+1.436,\allowbreak +2.651] & 58.71 $\pm$ 1.25 \\
+500 & Global gate; actual prior & 20.935 $\pm$ 0.719 & 20.261 $\pm$ 2.012 & +0.674 [-0.784,\allowbreak +2.132] & 15.00 $\pm$ 3.36 \\
+500 & Local gate; actual prior & 20.935 $\pm$ 0.719 & 17.949 $\pm$ 0.868 & +2.986 [+2.597,\allowbreak +3.376] & 100.00 $\pm$ 0.00 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Errors and query fractions are mean $\pm$ seed s.d. Update benefit is initial minus post-query error on the shared test set; intervals use ten seed-level differences. Query fractions divide the number of acquired variants from initially empty blocks by 48, not by the number of blocks.
+\end{table}\begin{table}[!htbp]\ContinuedFloat\centering
+\caption[]{\textbf{Matched gate-by-occupancy factorial follow-up (continued).} The complete primary family comprises four simple component effects and one interaction at each initial total. All ten tests are retained. Two-sided paired $t$ tests use ten seed means. Benjamini--Hochberg $q$ and Holm-adjusted $p$ values each use the complete ten-test family.}
+\textbf{b. Planned component contrasts}\par\smallskip
+\PublicationTableSetup{10}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.062286\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.305286\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.325585\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.125336\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.089182\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.092325\PublicationTableWidth}@{}}\toprule
+$N_0$ & Component contrast & Error reduction [95\% CI], pp & Nominal $p$ & BH $q$ & Holm $p$ \\
+\midrule
+300 & Local gate, uniform prior & +0.263 [-0.533,\allowbreak +1.058] & 0.474 & 0.526 & 0.948 \\
+300 & Local gate, actual prior & +0.441 [-0.160,\allowbreak +1.043] & 0.131 & 0.188 & 0.526 \\
+300 & Actual prior, global gate & +0.425 [-0.224,\allowbreak +1.075] & 0.173 & 0.216 & 0.526 \\
+300 & Actual prior, local gate & +0.603 [-0.135,\allowbreak +1.342] & 0.0975 & 0.163 & 0.488 \\
+300 & Gate by prior interaction & -0.178 [-1.345,\allowbreak +0.988] & 0.737 & 0.737 & 0.948 \\
+500 & Local gate, uniform prior & +4.495 [+2.138,\allowbreak +6.852] & 0.00195 & 0.0084 & 0.0175 \\
+500 & Local gate, actual prior & +2.312 [+0.687,\allowbreak +3.937] & 0.0105 & 0.0263 & 0.0736 \\
+500 & Actual prior, global gate & +3.126 [+1.418,\allowbreak +4.833] & 0.00252 & 0.0084 & 0.0202 \\
+500 & Actual prior, local gate & +0.943 [+0.495,\allowbreak +1.391] & 0.00103 & 0.0084 & 0.0103 \\
+500 & Gate by prior interaction & +2.183 [+0.250,\allowbreak +4.115] & 0.0309 & 0.0619 & 0.186 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright Positive simple effects denote error reduction after replacing the global gate with the local gate, or the uniform occupancy prior with the actual prior, while holding the other factor fixed. The interaction is $(G_U-L_U)-(G_A-L_A)$: positive values mean the local-gate benefit is larger under the uniform prior. The combined diagonal contrast, selection identities, regional errors and secondary update tests remain available in Source Data; all summaries reuse the matched cases defined above.
+\end{table}
+
+% Component sensitivity section
+\begin{table}[!htbp]\ContinuedFloat\centering
+\caption[]{\textbf{Matched gate-by-occupancy factorial follow-up (continued).} Sensitivity to the small-sample inference method. The paired $t$ analysis remains primary. The sign-flip analysis enumerates all $2^{10}=1{,}024$ reversals of the ten seed-level differences and applies Holm correction to the same complete ten-comparison family.}
+\textbf{c. Complete-family inference sensitivity}\par\smallskip
+\PublicationTableSetup{8}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.061098\PublicationTableWidth}>{\raggedright\arraybackslash}p{0.299461\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.236198\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.200067\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.203176\PublicationTableWidth}@{}}\toprule
+$N_0$ & Component contrast & Mean reduction (pp) & Paired $t$: Holm $p$ & Sign flip: Holm $p$ \\
+\midrule
+300 & Local gate, uniform prior & +0.263 & 0.9475 & 0.9336 \\
+300 & Local gate, actual prior & +0.441 & 0.526 & 0.5547 \\
+300 & Actual prior, global gate & +0.425 & 0.526 & 0.5547 \\
+300 & Actual prior, local gate & +0.603 & 0.4877 & 0.5078 \\
+300 & Gate by prior interaction & -0.178 & 0.9475 & 0.9336 \\
+500 & Local gate, uniform prior & +4.495 & 0.01754 & 0.05273 \\
+500 & Local gate, actual prior & +2.312 & 0.07363 & 0.05469 \\
+500 & Actual prior, global gate & +3.126 & 0.02016 & 0.05273 \\
+500 & Actual prior, local gate & +0.943 & 0.01025 & 0.01953 \\
+500 & Gate by prior interaction & +2.183 & 0.1856 & 0.1875 \\
+\bottomrule\end{tabular}
+\smallskip\par\raggedright The sign-flip null assumes symmetric independent seed differences. The calculation measures sensitivity to this assumption and the finite permutation grid; it is not an unconditional treatment-randomization test. All comparisons use the same ten seed means as the primary analysis.
+\end{table}

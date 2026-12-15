@@ -1,0 +1,31 @@
+{
+  "complete_design": {
+    "matched_cases": 100,
+    "policy_rows": 400,
+    "query_records": 19200,
+    "seeds": 10,
+    "rotations_per_seed": 5,
+    "initial_totals": [
+      300,
+      500
+    ],
+    "query_budget": 48
+  },
+  "primary_test_family_size": 10,
+  "secondary_update_test_family_size": 8,
+  "diagonal_reproduction": {
+    "rows_compared": 200,
+    "max_abs_baseline_error_difference_pp": 0.0,
+    "max_abs_post_error_difference_pp": 1.028571428571432,
+    "post_error_rows_equal_at_1e_9": 190,
+    "top80_rows_differing": 130
+  },
+  "top80_note": "The primary endpoint is classification error. Top-80 hits are retained as secondary descriptive records, but saturated probabilities create cutoff ties and ranking sensitivity. No mechanistic conclusion is based on them.",
+  "tie_sensitive_top80_rows": 370,
+  "analysis_status": "Conditional mechanistic follow-up using previously studied seeds and assay. All planned contrasts and outcomes are retained.",
+  "effect_signs": "Positive simple contrasts mean lower error after replacing the named global/uniform component with its local/actual counterpart. Positive interaction means the gate benefit is larger under a uniform than an actual occupancy prior.",
+  "inputs": {
+    "protocol_sha256": "f8b4defe5390266bf2a7ba8d84e6ed55c5aa8f804686cbf13b5bd2a0a490a6fc",
+    "factorial_rows_sha256": "00eaa51ddf2e7fce1414de3b4204992f5fdcf89bad8568202ea3e705f06e555c"
+  }
+}

@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\caption{\textbf{Small-sample calibration efficiency ($N_{\mathrm{cal}}\in\{8,\dots,150\}$, $30$ stratified draws from draw seed \texttt{20260411}) and paired lead-time distribution on CURE-OR v2 ($72$ jointly detected confirmation cliffs).}}\label{tab:s19}
+\normalsize\setlength{\tabcolsep}{2.7pt}\PublicationTableSetup{12}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.451916\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.080261\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.091347\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.091347\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.091347\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.091347\PublicationTableWidth}>{\raggedleft\arraybackslash}p{0.102435\PublicationTableWidth}@{}}
+\toprule
+Monitor family (Confirmation Youden's $J$) & $N_{\mathrm{cal}}=8$ & $N_{\mathrm{cal}}=12$ & $N_{\mathrm{cal}}=20$ & $N_{\mathrm{cal}}=36$ & $N_{\mathrm{cal}}=72$ & $N_{\mathrm{cal}}=150$ \\
+\midrule
+26-Channel \texttt{L4} (+ Canonical \texttt{OT-PHCM}, $C=0.03$) & $0.5421$ & $0.4560$ & $0.5179$ & $0.5881$ & $0.6216$ & $0.9615$ \\
+22-Channel \texttt{L3} (+ Lower-Tail Quantiles, $C=0.03$) & $0.5469$ & $0.4552$ & $0.5033$ & $0.5848$ & $0.6241$ & $0.9615$ \\
+15-Channel \texttt{L2} (Mean/Dispersion Dynamics, $C=0.03$) & $0.5295$ & $0.4682$ & $0.4876$ & $0.5551$ & $0.6126$ & $0.9615$ \\
+Marginal-summary \texttt{ATC} 3-Lag LR (3 reg weights) & $0.5296$ & $0.4775$ & $0.4415$ & $0.5038$ & $0.5045$ & $0.5887$ \\
+\midrule
+\textbf{1-Scalar \texttt{OT-PHCM} (0 reg wt, 1 threshold)} & $0.4855$ & $0.4461$ & $0.4406$ & $0.4588$ & $0.4745$ & $0.4637$ \\
+\textbf{Standalone 4-Channel \texttt{OT-PHCM} (\texttt{PHCM4}, $C=0.10$)} & $0.4281$ & $0.3844$ & $0.4082$ & $0.4163$ & $0.4402$ & $0.4690$ \\
+Standalone 4-Channel Lower-Tail Quantiles (\texttt{L3}, $C=0.10$) & $0.3111$ & $0.2547$ & $0.2078$ & $0.1980$ & $0.1899$ & $0.2105$ \\
+1-Scalar Scale-Normalized $-H\Delta Q_{0.10}/\max(Q_{0.10},\varepsilon)$ (0 reg wt) & $0.1326$ & $0.0920$ & $0.0747$ & $0.0711$ & $0.0453$ & $0.0491$ \\
+1-Scalar \texttt{L3} $-\Delta Q_{0.10}$ (0 reg wt, 1 threshold) & $0.0384$ & $0.0104$ & $0.0111$ & $0.0025$ & $0.0015$ & $0.0000$ \\
+\midrule
+\multicolumn{7}{@{}>{\raggedright\arraybackslash}p{\linewidth}@{}}{\textbf{Paired lead-time comparison ($72$ jointly detected cliffs at $C=0.03$):} \texttt{L4 vs.\ L2}: $12$ earlier, $59$ tied, $1$ later ($+0.208$w, exact two-sided sign $p=0.0034$, seed-cluster $t=6.08, p=0.0037$); \texttt{L4 vs.\ L3}: $4:66:2$ ($p=0.69$).} \\
+
+\bottomrule
+\end{tabular}
+\end{table}
